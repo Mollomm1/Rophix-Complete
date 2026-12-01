@@ -1,0 +1,22 @@
+/* phones: nothing in a page may make the whole site scroll sideways. the create page's hero video is 260% wide
+   on purpose, game carousels hang their arrows and next card outside the column, and once the document is wider
+   than the screen the fixed header stretches with it and its right side (robux, settings) ends up off screen */
+@media (max-width: 767px) {
+  #container-main > .content {
+    overflow-x: hidden;
+  }
+  @supports (overflow-x: clip) {
+    #container-main > .content {
+      overflow-x: clip;
+    }
+  }
+  .scroller.prev {
+    left: 0;
+  }
+  .scroller.next {
+    right: 0;
+  }
+  .people-list .section-content-off {
+    white-space: normal;
+  }
+}

@@ -1,0 +1,15 @@
+{
+ "(no such user)": "(no such user)",
+ "Drop an image here, paste it, or click to choose a file.": "Drop an image here, paste it, or click to choose a file.",
+ "Every page of the panel carries the viewing admin's user id in an invisible pattern. Drop a screenshot, or any crop of one at least 30 x 30 px, to read it back.": "Every page of the panel carries the viewing admin's user id in an invisible pattern. Drop a screenshot, or any crop of one at least 30 x 30 px, to read it back.",
+ "Found in": "Found in",
+ "Image scale": "Image scale",
+ "Match": "Match",
+ "No watermark found in this {w} x {h} image. Very small crops of text, heavily compressed or shrunk images can lose it; use the largest, least edited copy you have.": "No watermark found in this {w} x {h} image. Very small crops of text, heavily compressed or shrunk images can lose it; use the largest, least edited copy you have.",
+ "Open user": "Open user",
+ "Reading the watermark...": "Reading the watermark...",
+ "Screenshot": "Screenshot",
+ "That file could not be read as an image.": "That file could not be read as an image.",
+ "Usable area": "Usable area",
+ "Watermark": "Watermark"
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>ROPHIX</title>
+<style>
+	html, body { margin: 0; height: 100%; background: #18181a; color: #fafafa; font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; overflow: hidden; }
+	#canvas { position: fixed; left: 0; top: 0; width: 100%; height: 100%; display: block; touch-action: none; outline: none; }
+	#overlay { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); max-width: min(30rem, 88vw); text-align: center; white-space: pre-wrap; pointer-events: none; }
+	#overlay::before { content: ""; display: block; width: 26px; height: 26px; margin: 0 auto 12px; border: 3px solid rgba(255,255,255,.15); border-top-color: #fafafa; border-radius: 50%; animation: s .8s linear infinite; }
+	#overlay.idle::before { display: none; }
+	#overlay button { margin: 10px 4px 0; padding: 7px 14px; font: inherit; color: #18181a; background: #fafafa; border: 0; border-radius: 6px; cursor: pointer; pointer-events: auto; }
+	@keyframes s { to { transform: rotate(360deg); } }
+	#textinput { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); width: min(560px, 90vw); display: none; padding: 8px 12px; font: 16px system-ui, sans-serif; color: #fff; background: rgba(0,0,0,.8); border: 1px solid #888; border-radius: 6px; outline: none; }
+	#log { position: fixed; left: 8px; bottom: 8px; right: 8px; max-height: 30vh; overflow: auto; margin: 0; padding: 6px 10px; background: rgba(0,0,0,.55); border-radius: 6px; font: 11px/1.3 ui-monospace, monospace; white-space: pre-wrap; display: none; pointer-events: none; }
+</style>
+</head>
+<body>
+<canvas id="canvas" tabindex="0"></canvas>
+<div id="overlay">Loading…</div>
+<input id="textinput" type="text" autocomplete="off" spellcheck="false">
+<pre id="log"></pre>
+<script src="play.js"></script>
+</body>
+</html>

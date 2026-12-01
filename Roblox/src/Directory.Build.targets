@@ -1,0 +1,13 @@
+<Project>
+	<!-- the csprojs ask for 8.*, which resolves to whatever was newest when each one last restored.
+	     a new patch then splits the solution (CS1705), so pin them all here. bump the version in one place -->
+	<PropertyGroup>
+		<EfCoreVersion>8.0.34</EfCoreVersion>
+	</PropertyGroup>
+	<ItemGroup>
+		<PackageReference Update="Microsoft.EntityFrameworkCore.Design" Version="$(EfCoreVersion)" />
+		<PackageReference Update="Microsoft.EntityFrameworkCore.SqlServer" Version="$(EfCoreVersion)" />
+		<PackageReference Update="Microsoft.EntityFrameworkCore.Relational" Version="$(EfCoreVersion)" />
+		<PackageReference Update="System.Drawing.Common" Version="8.0.33" />
+	</ItemGroup>
+</Project>

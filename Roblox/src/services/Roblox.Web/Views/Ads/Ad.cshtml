@@ -1,0 +1,38 @@
+@model Roblox.Web.Controllers.AdModel
+@{
+	Layout = null;
+}
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>@Model.Text.Ad</title>
+	<link rel="stylesheet" href="/static/css/ad.css">
+	<style>
+		html, body { background: transparent; margin: 0; }
+		.dark-theme .ad-identification-text, .dark-theme .BadAdButton { color: #bdbebe; }
+		.ad img { display: block; }
+	</style>
+</head>
+<body class="@Model.BodyClass">
+	<a class="ad" title="@Model.Title" href="@Model.Href" target="_top">
+		@if (Model.WebpUrl != null)
+		{
+			<picture>
+				<source srcset="@Model.WebpUrl" type="image/webp">
+				<img src="@Model.ImageUrl" alt="@Model.Title" height="@Model.Height" width="@Model.Width">
+			</picture>
+		}
+		else
+		{
+			<img src="@Model.ImageUrl" alt="@Model.Title" height="@Model.Height" width="@Model.Width">
+		}
+	</a>
+	<div class="ad-annotations" style="width: @(Model.Width)px">
+		<span class="ad-identification">
+			<span class="ad-identification-text">@Model.Text.Ad</span>
+		</span>
+		<a class="BadAdButton" target="_top" href="@Model.ReportUrl" title="@Model.Text.ReportTitle">@Model.Text.Report</a>
+	</div>
+</body>
+</html>

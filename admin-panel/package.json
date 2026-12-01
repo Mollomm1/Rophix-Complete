@@ -1,0 +1,18 @@
+{
+  "name": "rophix-admin",
+  "private": true,
+  "version": "1.0.0",
+  "description": "ROPHIX admin panel, served by Roblox.Admin at admin.zegs32.com",
+  "scripts": {
+    "build": "node build.js",
+    "watch": "node build.js --watch"
+  },
+  "dependencies": {
+    "qrcode-generator": "1.4.4",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.0"
+  }
+}

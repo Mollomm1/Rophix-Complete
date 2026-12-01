@@ -1,0 +1,27 @@
+/* sidenav Download icon. The 2018 navigation sprite has none, so it's drawn like the sprite's icons (2px rounded
+   outline in a 28px box) as a mask, with the sprite's colors: dark #BDBEBE -> #FFFFFF, light #767879 -> #393B3D */
+.icon-nav-download {
+    width: 28px;
+    height: 28px;
+    display: inline-block;
+    vertical-align: middle;
+    background-color: #bdbebe;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 3v15M7.5 11.5L14 18l6.5-6.5M4 18v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4'/%3E%3C/svg%3E") center / 28px 28px no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 3v15M7.5 11.5L14 18l6.5-6.5M4 18v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4'/%3E%3C/svg%3E") center / 28px 28px no-repeat;
+}
+
+.icon-nav-download:hover,
+a:hover .icon-nav-download,
+button:hover .icon-nav-download {
+    background-color: #fff;
+}
+
+.light-theme .icon-nav-download {
+    background-color: #767879;
+}
+
+.light-theme .icon-nav-download:hover,
+.light-theme a:hover .icon-nav-download,
+.light-theme button:hover .icon-nav-download {
+    background-color: #393b3d;
+}

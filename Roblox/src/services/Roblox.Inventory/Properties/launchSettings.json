@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Roblox.Inventory": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:30577;http://localhost:30585"
+    }
+  }
+}

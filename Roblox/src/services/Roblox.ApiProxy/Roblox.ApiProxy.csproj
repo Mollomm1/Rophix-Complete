@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.*" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\shared\Roblox.ServiceDiscovery\Roblox.ServiceDiscovery.csproj" />
+    <ProjectReference Include="..\..\clients\Roblox.Authentication.Client\Roblox.Authentication.Client.csproj" />
+    <ProjectReference Include="..\..\clients\Roblox.Users.Client\Roblox.Users.Client.csproj" />
+  </ItemGroup>
+
+</Project>

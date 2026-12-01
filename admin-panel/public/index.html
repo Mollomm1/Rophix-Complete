@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="robots" content="noindex">
+	<title>ROPHIX Admin</title>
+	<link href="favicon.ico" rel="icon" sizes="16x16 32x32 48x48">
+	<link href="favicon.svg" rel="icon" type="image/svg+xml">
+	<script>
+		// last used look before the preferences load, avoids a flash of the default theme
+		window.__ADMIN_BUILD__ = "__BUILD__";
+		try {
+			var s = JSON.parse(localStorage.getItem("admin-look") || "null");
+			if (s && s.theme) {
+				var h = document.documentElement;
+				h.dataset.theme = s.theme; h.dataset.family = s.family; h.dataset.mode = s.mode; h.dataset.density = s.density || "comfortable";
+				if (s.accent) { h.style.setProperty("--accent", s.accent); h.style.setProperty("--accent-ink", s.ink); }
+			}
+		} catch (e) { }
+	</script>
+	<link rel="stylesheet" href="/app.css?v=__BUILD__">
+</head>
+<body>
+	<div id="root"></div>
+	<script src="/app.js?v=__BUILD__"></script>
+</body>
+</html>

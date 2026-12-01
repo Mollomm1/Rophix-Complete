@@ -1,0 +1,228 @@
+:where(.messages-page) .messages-container{
+  min-width:762px
+}@media (max-width:1174px){:where(.messages-page) .messages-container{
+    min-width:100%
+  }
+}:where(.container-main.messages-mode) .content{
+  max-width:970px
+}:where(.messages-page) .messages-nav{
+  margin:12px 0
+}:where(.messages-page) .messageDivider .roblox-system-image{
+  float:left;
+  margin-right:12px
+}@media (max-width:767px){:where(.messages-page) .messageDivider .roblox-system-image{
+    display:none
+  }
+}:where(.messages-page) .messageDivider .roblox-system-image .icon-logo-notification,:where(.messages-page) .messageDivider .roblox-system-image .icon-logo-r{
+  width:48px;
+  height:48px;
+  background-size:48px 48px
+}:where(.messages-page) .rbx-tab-heading{
+  height:40px
+}:where(.messages-page) .system-card-image{
+  width:48px;
+  height:48px;
+  background-size:48px 48px
+}:where(.messages-page) .messages-container{
+  float:left;
+  max-width:970px;
+  padding:0 15px;
+  width:100%
+}@media (max-width:1174px){:where(.messages-page) .messages-container{
+    float:none;
+    margin:0 auto
+  }
+}:where(.messages-page) .messages-container h1{
+  margin-bottom:12px
+}:where(.messages-page) .messages-container .rbx-tab{
+  min-width:25%
+}:where(.messages-page) .messages .messageDivider{
+  background-color:#f2f2f2
+}:where(.messages-page) .messages .messageDivider.light-theme{
+  background-color:#fff;
+  color:#393b3d
+}:where(.messages-page) .messages .messageDivider.light-theme.remove-panel{
+  background-color:transparent
+}.light-theme :where(.messages-page) .messages .messageDivider{
+  background-color:#fff;
+  color:#393b3d
+}.light-theme :where(.messages-page) .messages .messageDivider.remove-panel{
+  background-color:transparent
+}:where(.messages-page) .messages .messageDivider.dark-theme{
+  background-color:#393b3d;
+  color:#fff
+}:where(.messages-page) .messages .messageDivider.dark-theme.remove-panel{
+  background-color:transparent
+}.dark-theme :where(.messages-page) .messages .messageDivider{
+  background-color:#393b3d;
+  color:#fff
+}.dark-theme :where(.messages-page) .messages .messageDivider.remove-panel{
+  background-color:transparent
+}:where(.messages-page) .messages .messageDivider.unread{
+  background-color:#fff
+}:where(.messages-page) .messages .messageDivider.unread.light-theme{
+  background-color:#bdbebe
+}:where(.messages-page) .messages .messageDivider.unread.light-theme.remove-panel{
+  background-color:transparent
+}.light-theme :where(.messages-page) .messages .messageDivider.unread{
+  background-color:#bdbebe
+}.light-theme :where(.messages-page) .messages .messageDivider.unread.remove-panel{
+  background-color:transparent
+}:where(.messages-page) .messages .messageDivider.unread.dark-theme{
+  background-color:#656668
+}:where(.messages-page) .messages .messageDivider.unread.dark-theme.remove-panel{
+  background-color:transparent
+}.dark-theme :where(.messages-page) .messages .messageDivider.unread{
+  background-color:#656668
+}.dark-theme :where(.messages-page) .messages .messageDivider.unread.remove-panel{
+  background-color:transparent
+}:where(.messages-page) .messages .news-body a,:where(.messages-page) .messages .news-body a:active,:where(.messages-page) .messages .news-body a:hover,:where(.messages-page) .messages .news-body a:link,:where(.messages-page) .messages .news-body a:visited{
+  color:#00a2ff
+}:where(.messages-page) .messages .news-body a:focus,:where(.messages-page) .messages .news-body a:hover{
+  text-decoration:underline
+}:where(.messages-page) .messages{
+  margin:9px 0
+}:where(.messages-page) .messages .messageDivider{
+  overflow:hidden;
+  position:relative;
+  padding:9px 15px
+}:where(.messages-page) .messages .messageDivider.opened{
+  height:auto
+}:where(.messages-page) .messages .messageDivider:hover{
+  cursor:pointer;
+  box-shadow:inset 4px 0 0 0 #00a2ff
+}:where(.messages-page) .messages .messageDivider .messageCheckbox{
+  float:left;
+  margin:14px 12px 0 0
+}:where(.messages-page) .messages .messageDivider .avatar{
+  float:left;
+  margin-right:12px;
+  box-shadow:none
+}@media screen and (max-width:767px){:where(.messages-page) .messages .messageDivider .avatar{
+    display:none
+  }
+}:where(.messages-page) .messages .messageDivider .roblox-message-summary{
+  width:85%;
+  width:calc(100% - 92px);
+  position:relative;
+  float:left
+}@media (max-width:991px){:where(.messages-page) .messages .messageDivider .roblox-message-summary{
+    width:84%;
+    width:calc(100% - 104px)
+  }
+}@media (max-width:767px){:where(.messages-page) .messages .messageDivider .roblox-message-summary{
+    width:90%;
+    width:calc(100% - 44px)
+  }
+}@media (max-width:543px){:where(.messages-page) .messages .messageDivider .roblox-message-summary{
+    width:84%;
+    width:calc(100% - 44px)
+  }
+}:where(.messages-page) .messages .messageDivider .roblox-message-summary .message-summary-body .message-summary-username{
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+  display:block;
+  padding:3px 120px 0 0
+}:where(.messages-page) .messages .messageDivider .message-summary-date{
+  position:absolute;
+  top:0;
+  right:0
+}:where(.messages-page) .messages .messageDivider .roblox-message-title{
+  padding-bottom:9px
+}:where(.messages-page) .messages .messageDivider .roblox-message-title .roblox-message-subject{
+  padding-top:4px;
+  display:block
+}:where(.messages-page) .inbox-buttons{
+  padding:0;
+  overflow:hidden
+}:where(.messages-page) .message-detail{
+  background-color:#fff
+}:where(.messages-page) .message-detail.light-theme{
+  background-color:#fff;
+  color:#393b3d
+}:where(.messages-page) .message-detail.light-theme.remove-panel{
+  background-color:transparent
+}.light-theme :where(.messages-page) .message-detail{
+  background-color:#fff;
+  color:#393b3d
+}.light-theme :where(.messages-page) .message-detail.remove-panel{
+  background-color:transparent
+}:where(.messages-page) .message-detail{
+  padding:15px;
+  position:relative;
+  margin:9px 0;
+  word-break:break-word
+}:where(.messages-page) .message-summary-content{
+  margin:3px 0 0
+}@media (max-width:767px){:where(.messages-page) .message-summary-content .subject,:where(.messages-page) .message-summary-content .text-preview{
+    display:block
+  }
+}@media (max-width:767px){:where(.messages-page) .message-summary-content .subject{
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+    height:20px
+  }
+}:where(.messages-page) .message-summary-content .text-preview{
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+  height:18px;
+  padding:0 5px
+}:where(.messages-page) .message-summary-content .text-preview:before{
+  content:"- "
+}:where(.messages-page) .rbx-tabs-horizontal .nav-tabs{
+  overflow-y:hidden;
+  margin-bottom:9px
+}:where(.messages-page) .rbx-tab-content{
+  margin:0
+}:where(.messages-page) .inbox-buttons .message-detail-mark-archive{
+  float:left;
+  margin-right:6px
+}:where(.messages-page) .inbox-buttons .roblox-message-back-btn{
+  padding:5px;
+  margin:0 12px 0 0;
+  float:left
+}
+
+
+:where(.messages-page) .messages-header-actions{overflow:hidden;margin:0 0 9px}
+:where(.messages-page) .messages-header-actions .messageCheckbox{float:left;margin:6px 12px 0 15px}
+:where(.messages-page) .messages-header-actions .action-buttons{float:left}
+:where(.messages-page) .messages-header-actions .action-buttons .btn-control-sm{margin-right:6px}
+:where(.messages-page) .messages-header-actions .pager-holder{float:right}
+:where(.messages-page) .messages-header-actions .pager{margin:0}
+:where(.messages-page) .messageDivider .avatar{width:48px;height:48px}
+:where(.messages-page) .messageDivider .message-summary-date{font-size:12px}
+:where(.messages-page) .message-detail .roblox-message-title{overflow:hidden;border-bottom:1px solid #e3e3e3;margin-bottom:12px}
+:where(.messages-page) .message-detail .roblox-message-title .avatar{float:left;width:48px;height:48px;margin-right:12px}
+:where(.messages-page) .message-detail .message-detail-sender{font-weight:500}
+:where(.messages-page) .message-detail .message-detail-date{float:right;font-size:12px}
+:where(.messages-page) .message-detail .message-detail-body{white-space:pre-wrap;margin:0 0 15px}
+:where(.messages-page) .message-detail .messages-reply-box{width:100%;min-height:90px;margin-bottom:9px}
+:where(.messages-page) .message-detail .message-reply-footer{overflow:hidden}
+:where(.messages-page) .message-detail .message-reply-footer .btn-secondary-md{float:right}
+:where(.messages-page) .message-detail .abuse-report-link{float:right;font-size:12px}
+:where(.messages-page) .inbox-buttons{margin-bottom:12px}
+@media (max-width:767px){
+	:where(.messages-page) .messages-header-actions .pager-holder{float:none;clear:both;padding-top:9px}
+	:where(.messages-page) .messages-header-actions .action-buttons .btn-control-sm{margin-bottom:6px}
+}
+.messages-page .rbx-tab-heading .notification-blue{margin-left:6px}
+.messages-page .message-detail .roblox-message-title{padding-bottom:12px}
+.messages-page .message-detail .roblox-message-title .roblox-system-image{float:left;margin-right:12px}
+.messages-page .message-detail .roblox-message-title .roblox-system-image .icon-logo-r{width:48px;height:48px;background-size:48px 48px}
+.messages-page .message-detail .message-detail-heading{overflow:hidden}
+.messages-page .message-detail .roblox-message-subject{display:block;padding-top:4px}
+/* dark: opened message + reply box */
+.dark-theme .messages-page .message-detail{background-color:#393b3d;color:#fff}
+.dark-theme .messages-page .message-detail .roblox-message-title{border-bottom-color:#4b4d4f}
+.dark-theme .messages-page .message-detail .message-detail-sender,.dark-theme .messages-page .message-detail .roblox-message-subject{color:#fff}
+.dark-theme .messages-page .message-detail .messages-reply-box{background-color:#191919;border-color:#656668;color:#fff}
+.dark-theme .messages-page .roblox-message-back-btn{background-color:#393b3d;border-color:#656668}
+.dark-theme .messages-page .roblox-message-back-btn .icon-left{filter:invert(1)}
+
+#horizontal-tabs .rbx-tab-heading .notification-blue{vertical-align:middle;margin:-3px 0 -3px 6px}
+
+:where(.messages-page) .messages-container{float:none;margin:0 auto}

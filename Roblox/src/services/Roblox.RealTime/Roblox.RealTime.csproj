@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="StackExchange.Redis" Version="2.8.16" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\shared\Roblox.ServiceDiscovery\Roblox.ServiceDiscovery.csproj" />
+    <ProjectReference Include="..\..\clients\Roblox.Authentication.Client\Roblox.Authentication.Client.csproj" />
+  </ItemGroup>
+
+</Project>

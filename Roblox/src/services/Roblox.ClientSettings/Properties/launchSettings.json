@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Roblox.ClientSettings": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:30587;http://localhost:30595"
+    }
+  }
+}

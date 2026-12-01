@@ -1,0 +1,11 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>ROPHIX</title>
+<style>html,body{height:100%;margin:0;background:#18181a}</style>
+<script>
+// served without the isolation headers: passing through here makes the browser close the game's process (and its memory) before the next page
+addEventListener("unload", () => {});
+let next = "/";
+try { const u = new URL(new URLSearchParams(location.search).get("next") || "/", location.href); if (u.origin === location.origin) next = u.pathname + u.search; } catch (e) {}
+setTimeout(() => location.replace(next), 300);
+</script>

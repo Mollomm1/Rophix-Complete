@@ -1,0 +1,479 @@
+# Chat filter list. Case, accents, unicode lookalikes, leetspeak (sh1t, a$$, f*ck, phuck), stretched letters
+# (shiiit) and split words (f u c k, fu ck, f.u.c.k) are all handled, so list the plain spelling once.
+#
+#   word       whole word, plus plural and -ed/-er/-ing/-y endings
+#   *word*     anywhere inside a word (only for words that never show up inside normal ones)
+#   word*      words starting with it      *word   words ending with it
+#   two words  a phrase, any spacing or punctuation between the words
+#   !entry     under 13 only
+#   @entry     contact alias: only blocked after add/my/dm/on/user... or when followed by ":"
+#   +word      allowed, never filtered (fixes false positives from *word* entries)
+#   +two words allowed join: those words side by side aren't a split word ("pen is" isn't "penis")
+#   ?entry     score only: adds to the message's risk score but isn't hashed by itself
+#   %weight N label    weight and label for the entries below it (default 2)
+#
+# Risk score: each catch adds its weight, split words +1, unicode/invisible tricks +2. A message at or over the
+# threshold is hashed whole. Links 5, invites 6, emails/phone numbers 7, @handles 3 are fixed in code.
+%threshold 8
+%threshold-kid 5
+#
+# Links, emails, @handles, discord invites/tags and phone numbers are blocked in code, not here.
+# Edits apply without a restart.
+
+# ---- profanity
+%weight 2 profanity
+*fuck*
+*fuk*
+*fuq*
+*fck*
+*phuk*
+*fvck*
+*fucc*
+fk
+fking
+fkn
+stfu
+gtfo
+*motherf*
+*shit*
+sht
+*bullsh*
+*bitch*
+*btch*
+biatch
+bish
+*cunt*
+*asshole*
+*ashole*
+ass
+arse
+*arsehole*
+*dumbass*
+*jackass*
+*fatass*
+*smartass*
+*kickass*
+*badass*
+*lardass*
+*asshat*
+*asswipe*
+*assface*
+*asslick*
+*assclown*
+*buttfuck*
+*butthole*
+*bastard*
+*bollock*
+*wanker*
+wank
+*twat*
+*prick*
+douche
+*douchebag*
+dick
+dik
+*dickhead*
+dickface
+*dicksuck*
+cock
+cocks
+*cocksuck*
+pussy
+pussies
+*piss*
+*whore*
+*slut*
+skank
+hoe
+thot
+%weight 3 sexual
+*jizz*
+cum
+cumming
+cumshot
+*cumslut*
+*dildo*
+*vibrator*
+*blowjob*
+*handjob*
+*rimjob*
+*boobjob*
+*titjob*
+*footjob*
+boob
+boobies
+tit
+titty
+titties
+tiddies
+nipple
+penis
+*penis*
+vagina
+*vagina*
+clit
+*clitoris*
+anal
+anus
+*porn*
+*hentai*
+*rule34*
+nsfw
+xxx
+sex
+sexy
+sexual
+*sexting*
+sext
+horny
+nude
+nudes
+naked
+*orgasm*
+*masturbat*
+*erection*
+boner
+milf
+dilf
+*onlyfans*
+*pornhub*
+*xvideos*
+*xhamster*
+*brazzers*
+%weight 5 sexual abuse
+rape
+raped
+rapist
+raping
+pedo
+pedos
+paedo
+*pedophil*
+*paedophil*
+*molest*
+pedophile
+*incest*
+*bestiality*
+*necrophil*
+%weight 3 sexual
+*cuck*
+smd
+suck my
+blow me
+
+# ---- slurs and hate
+%weight 6 hate
+*nigg*
+*nig*
+*nigga*
+*nibba*
+*nigr*
+negro
+*niglet*
+*faggot*
+fag
+fags
+*fagot*
+*retard*
+tranny
+*shemale*
+dyke
+chink
+gook
+spic
+kike
+*wetback*
+beaner
+coon
+*raghead*
+*towelhead*
+*sandnigg*
+*porchmonkey*
+*junglebunny*
+nazi
+*hitler*
+kkk
+heil
+1488
+*whitepower*
+white power
+*siegheil*
+
+# ---- self harm and threats
+%weight 4 self harm
+kys
+kill yourself
+kill urself
+kill ur self
+kill your self
+go die
+hang yourself
+neck yourself
+end yourself
+an hero
+slit your wrists
+
+# ---- under 13 only
+%weight 1 mild
+!damn
+!*goddamn*
+!dammit
+!damnit
+!hell
+!crap
+!crappy
+!wtf
+!wth
+!omfg
+!lmfao
+!lmao
+!butt
+%weight 3 dating
+!kiss
+!69
+!date me
+!e date
+!edate
+!odate
+!be my gf
+!be my bf
+!be my girlfriend
+!be my boyfriend
+!oder
+
+# ---- off platform contact (blocked for everyone)
+%weight 5 off platform
+*discor*
+*dicord*
+*dscord*
+*discrod*
+*dicsord*
+*diskord*
+*dyscord*
+*discrd*
+*dscrd*
+*discordapp*
+*instagram*
+*instagr*
+*stagram*
+*instgram*
+*instagrm*
+*snapch*
+*snpchat*
+*snapcht*
+*tiktok*
+*telegr*
+*whatsap*
+watsapp
+*skype*
+kik
+zelle
+*facebook*
+*facebk*
+*twiter*
+*guilded*
+*omegle*
+*ometv*
+*monkeyapp*
+*wechat*
+*linktree*
+*linktr*
+*gmail*
+*hotmail*
+*icloud*
+*protonmail*
+*paypal*
+*cashapp*
+*venmo*
+*grabify*
+*iplogger*
+*bitly*
+*tinyurl*
+
+# contact aliases: only when something like "add me on", "my", "dm", "user" comes before, or ":" after
+%weight 4 contact app
+@ig
+@insta
+@sc
+@snap
+@dc
+@disc
+@disco
+@discs
+@gram
+@tele
+@dsc
+@cord
+@tg
+@wa
+@fb
+@tt
+@yt
+@youtube
+@twitch
+@reddit
+@steam
+@xbox
+@psn
+@xbl
+@twt
+@bsky
+@bluesky
+@qq
+@vk
+@yahoo
+@outlook
+
+# ---- intent: not hashed by themselves, they only raise the score ("add me on discord" goes whole).
+# Write these in plain english: slang is spelled out before phrases are matched, so "how old are you" also catches
+# "how old r u", "hw old ru", and "do not tell your parents" catches "dnt tell ur mom".
+%weight 3 contact intent
+?add me
+?add my
+?add you
+?dm me
+?text me
+?call me
+?message me
+?email me
+?mail me
+?snap me
+?my email
+?my gmail
+?my user
+?my username
+?your user
+?your username
+?hit me up
+?give me your
+?drop your
+?send me your
+?send your
+?let me get your
+?can i get your
+?my number
+?your number
+?off roblox
+?off rophix
+?off platform
+?outside the game
+?outside roblox
+?other app
+?different app
+?another app
+?somewhere else
+
+%weight 2 personal
+?where are you from
+?what is your name
+?what is your real name
+?your real name
+?your last name
+?what city
+?what state
+?what country
+?what grade
+?what grade are you in
+?where are you at
+?voice chat
+
+%weight 5 grooming
+?how old are you
+?what is your age
+?what age are you
+?your age
+?asl
+?where do you live
+?what school
+?which school
+?what school do you go to
+?send pic
+?send me pic
+?send me a pic
+?send a pic
+?pic of you
+?show me you
+?show yourself
+?what do you look like
+?are you alone
+?home alone
+?are your parents home
+?meet in real life
+?meet up in real life
+?your address
+?turn on your camera
+?do you have a camera
+?facetime
+?do you have a boyfriend
+?do you have a girlfriend
+
+%weight 9 grooming
+?do not tell your parents
+?do not tell anyone
+?do not tell no one
+?keep it a secret
+?keep this a secret
+?our little secret
+?our secret
+?no one has to know
+?delete this chat
+?delete our chat
+?delete the messages
+
+# ---- account theft: hidden on sight, and over the threshold by itself
+%weight 9 account theft
+give me your password
+what is your password
+tell me your password
+send me your password
+send your password
+your 2fa
+*roblosecurity*
+
+%weight 5 account theft
+?your password
+?your cookie
+?your login
+
+%weight 3 scam
+?free robux
+?robux generator
+?give you robux
+?robux for free
+?free premium
+?free limited
+
+# ---- allowed (false positives of the *word* entries above)
++scunthorpe
++shitake
++shiitake
++mishit
++snigger
++sniggle
++niggle
++niggling
++niggard
++retardant
++prickly
++prickle
++cuckoo
++cumin
++fukushima
++fukuoka
++phuket
++skyped
++pen is
++the rapist
++as so
++as sign
++as sess
++mass
++discordant
++discordance
++night
++nite
++benign
++nigel
++nigiri
++gnight
++nighty

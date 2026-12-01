@@ -1,0 +1,12 @@
+.item-page #AssetThumbnail{position:relative}
+.item-page .related-asset-container{background-color:#191919;background-color:rgba(25,25,25,0.25);position:absolute;bottom:0;left:0;right:0}
+.item-page .related-asset-container:before,.item-page .related-asset-container:after{content:" ";display:table}
+.item-page .related-asset-container:after{clear:both}
+.item-page .related-asset-container .asset-info{max-width:72%;max-width:calc(100% - 50px - 18px);float:left;text-align:left;margin:12px 0 0 6px}
+.item-page .related-asset-container .asset-thumbnail{display:block;margin:6px;float:right}
+.item-page .related-asset-container .asset-thumbnail img,.item-page .related-asset-container .asset-thumbnail .thumbnail-state{height:50px;width:50px;display:block}
+@media(max-width:767px){
+.item-page .related-asset-container{position:relative;background:none;color:inherit}
+.item-page .related-asset-container .asset-info{max-width:none;margin-left:0;width:100%;text-align:center;margin-top:10px}
+.item-page .related-asset-container .asset-thumbnail{display:none}
+}

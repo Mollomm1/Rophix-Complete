@@ -1,0 +1,148 @@
+/* "not affiliated" notices, same look as neocord's: an early-2000s yellow warning bar and a Windows XP message box.
+   No gradients, no radius, no soft shadows. IE11-safe (no inset/vars). */
+
+#rophix-warning-strip {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	z-index: 2147483646;
+	background: #FFFFCC;
+	border-bottom: 2px solid #000000;
+	font-family: Verdana, Arial, sans-serif;
+	font-size: 11px;
+	line-height: 1.35;
+	color: #000000;
+	text-align: left;
+}
+#rophix-warning-strip table { width: 100%; border-collapse: collapse; }
+#rophix-warning-strip td { padding: 4px 6px; vertical-align: middle; }
+#rophix-warning-strip .rv-ico { width: 26px; text-align: center; }
+#rophix-warning-strip .rv-tri { position: relative; display: inline-block; width: 18px; height: 16px; }
+#rophix-warning-strip .rv-tri i {
+	position: absolute; left: 0; bottom: 0; width: 0; height: 0;
+	border-left: 9px solid transparent; border-right: 9px solid transparent; border-bottom: 16px solid #FFCC00;
+}
+#rophix-warning-strip .rv-tri em {
+	position: absolute; left: 0; bottom: 0; width: 18px; text-align: center;
+	font-style: normal; font-weight: bold; font-size: 11px; color: #000000;
+}
+#rophix-warning-strip b { color: #CC0000; }
+#rophix-warning-strip .rv-x { width: 1%; white-space: nowrap; }
+#rophix-warning-strip .rv-x input {
+	font-family: Verdana, sans-serif; font-size: 11px; line-height: normal; height: auto;
+	background: #ECE9D8; border: 2px outset #FFFFFF; border-radius: 0; padding: 1px 8px; margin: 0 0 0 4px;
+	cursor: pointer; color: #000000;
+}
+#rophix-warning-strip .rv-x input:active { border-style: inset; }
+
+#rophix-warning-gate {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	z-index: 2147483647;
+	display: -ms-flexbox;
+	display: flex;
+	-ms-flex-align: center;
+	align-items: center;
+	-ms-flex-pack: center;
+	justify-content: center;
+	padding: 16px;
+	background: #004E98; /* xp default solid desktop colour, page fully hidden */
+	font-family: Tahoma, Verdana, "Segoe UI", sans-serif;
+	font-size: 11px;
+	color: #000000;
+	text-align: left;
+}
+#rophix-warning-gate .rv-win {
+	width: 100%;
+	max-width: 452px;
+	background: #0831D9;
+	padding: 0 3px 3px;
+	border: 1px solid #001EA0;
+	border-radius: 8px 8px 0 0;
+	box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+/* luna caption */
+#rophix-warning-gate .rv-title {
+	display: -ms-flexbox;
+	display: flex;
+	-ms-flex-align: center;
+	align-items: center;
+	height: 29px;
+	margin: 0 -3px;
+	padding: 0 5px 0 8px;
+	border-radius: 7px 7px 0 0;
+	background: linear-gradient(to bottom, #0997FF 0%, #0053EE 8%, #0050EE 40%, #0066FF 88%, #0066FF 93%, #005BFF 95%, #003DD7 96%, #003DD7 100%);
+	color: #FFFFFF;
+	font-family: "Trebuchet MS", Tahoma, sans-serif;
+	font-size: 13px;
+	font-weight: bold;
+	text-shadow: 1px 1px #0F1089;
+	white-space: nowrap;
+	overflow: hidden;
+}
+#rophix-warning-gate .rv-title span { -ms-flex: 1; flex: 1; overflow: hidden; text-overflow: ellipsis; }
+#rophix-warning-gate .rv-title .rv-tbtn {
+	position: relative;
+	width: 21px;
+	height: 21px;
+	padding: 0;
+	margin-left: 6px;
+	border: 1px solid #FFFFFF;
+	border-radius: 3px;
+	background: radial-gradient(circle at 90% 90%, #CC4600 0%, #DC6527 55%, #CD7546 70%, #E57A4F 100%);
+	box-shadow: inset 0 -1px 2px 1px #DA4600;
+	color: #FFFFFF;
+	font-size: 0;
+	cursor: pointer;
+}
+#rophix-warning-gate .rv-title .rv-tbtn:hover { background: radial-gradient(circle at 90% 90%, #E5501F 0%, #F07A43 55%, #E9906A 70%, #F79D79 100%); }
+#rophix-warning-gate .rv-title .rv-tbtn:active { background: radial-gradient(circle at 10% 10%, #B23500 0%, #C24A14 60%, #D25E2C 100%); }
+/* the x */
+#rophix-warning-gate .rv-tbtn:before,
+#rophix-warning-gate .rv-tbtn:after {
+	content: "";
+	position: absolute;
+	left: 9px;
+	top: 3px;
+	width: 2px;
+	height: 13px;
+	background: #FFFFFF;
+}
+#rophix-warning-gate .rv-tbtn:before { transform: rotate(45deg); }
+#rophix-warning-gate .rv-tbtn:after { transform: rotate(-45deg); }
+
+#rophix-warning-gate .rv-body { background: #ECE9D8; padding: 16px 14px 12px; }
+#rophix-warning-gate .rv-body table { border-collapse: collapse; }
+#rophix-warning-gate .rv-body td { vertical-align: top; padding: 0; }
+#rophix-warning-gate .rv-icon { width: 48px; padding-top: 2px; }
+#rophix-warning-gate .rv-icon svg { display: block; width: 32px; height: 32px; }
+#rophix-warning-gate h1 { margin: 0 0 8px; font-family: Tahoma, Verdana, sans-serif; font-size: 11px; font-weight: bold; line-height: 1.4; color: #000000; }
+#rophix-warning-gate p { margin: 0 0 8px; font-size: 11px; line-height: 1.4; color: #000000; }
+#rophix-warning-gate .rv-fine { margin-bottom: 0; color: #444444; }
+#rophix-warning-gate .rv-foot { text-align: center; padding: 14px 0 0; }
+#rophix-warning-gate .rv-ok {
+	min-width: 75px;
+	height: 23px;
+	padding: 0 12px;
+	font-family: Tahoma, Verdana, sans-serif;
+	font-size: 11px;
+	color: #000000;
+	border: 1px solid #003C74;
+	border-radius: 3px;
+	background: linear-gradient(to bottom, #FFFFFF 0%, #ECEBE6 86%, #D6D0C5 100%);
+	box-shadow: inset -1px -1px 0 1px #98B8EA, inset 1px 1px 0 1px #CEE7FF;
+	cursor: pointer;
+}
+#rophix-warning-gate .rv-ok:hover { box-shadow: inset -1px -1px 0 1px #E5A01A, inset 1px 1px 0 1px #FFF0CF; }
+#rophix-warning-gate .rv-ok:active { background: linear-gradient(to bottom, #CDCAC3 0%, #E3E3DB 8%, #E5E5DE 94%, #F2F2F1 100%); box-shadow: none; }
+#rophix-warning-gate .rv-ok:focus { outline: 1px dotted #000000; outline-offset: -4px; }
+
+@media (max-width: 600px) {
+	#rophix-warning-strip .rv-ico { display: none; }
+	#rophix-warning-strip td { display: block; }
+	#rophix-warning-strip .rv-x { width: auto; padding-top: 0; text-align: right; }
+}

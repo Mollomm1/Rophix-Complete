@@ -1,0 +1,1070 @@
+0|(unnamed)
+1|...
+2|12-hour
+3|13 and over
+4|24-hour
+5|2D
+6|3D
+7|3D needs WebGL, which this browser has turned off.
+8|A .ROBLOSECURITY cookie, used when the Wayback Machine misses an asset.
+9|A .zip of the folder holding {exe}, already patched.
+10|A role with that name exists.
+11|Accent color
+12|Access
+13|Access denied
+14|Account
+15|Accounts
+16|Acknowledged
+17|Acquired
+18|Action
+19|Active
+20|Active only
+21|Active private servers
+22|Active punishments
+23|Activity
+24|Actual size
+25|Add
+26|Add admin
+27|Add and remove Robux
+28|Add flag
+29|Add row
+30|Add row to {table}
+31|Add {hash}
+32|Added
+33|Added.
+34|Address
+35|Adjust Robux
+36|Adjust funds
+37|Admin
+38|Admin actions
+39|Admin actions on this asset
+40|Admin actions on this game
+41|Admin actions on this group
+42|Admin actions on this user
+43|Admin actions, 24 hours
+44|Admin actions, 30 days
+45|Admin history
+46|Admin id
+47|Administrator
+48|Admins
+49|Advertises
+50|All
+51|All actions
+52|All games
+53|All groups
+54|All listings
+55|All roles
+56|All statuses
+57|All types
+58|All uploads
+59|Allowed
+60|Allowed clients
+61|Ally relationships
+62|Amount
+63|Animation
+64|Any review state
+65|Anyone can join
+66|Apply
+67|Apply to the images it uses ({ids})
+68|Apply {action} to {name}?
+69|Approval required
+70|Approve
+71|Approved
+72|Approved uploads
+73|Approved.
+74|Arbiter is not running.
+75|Asset
+76|Asset id
+77|Asset id is required.
+78|Asset review
+79|Asset storage
+80|Asset versions
+81|Asset {id}
+82|Asset {id} is not listed.
+83|Assets
+84|Assets and bundles
+85|Assets by review state
+86|Assets by type
+87|Assets reviewed
+88|Assets waiting for review: {n}
+89|Assets: {n}
+90|At least 8 characters.
+91|Audio
+92|Audit log
+93|Avatar
+94|Avatar shop
+95|Avatars by rig
+96|Average resale price
+97|Award Roblox badges
+98|Awarded
+99|Awarded {badge}.
+100|Back Accessory
+101|Back to review
+102|Back to the default.
+103|Bad origin.
+104|Badge
+105|Badges
+106|Badges awarded
+107|Badges by awards
+108|Balance is now {robux}.
+109|Ban ended, not reactivated
+110|Banned 1 day
+111|Banned 14 days
+112|Banned 3 days
+113|Banned 7 days
+114|Being played
+115|Best selling
+116|Bid
+117|Birthdate
+118|Blank for unlimited.
+119|Blank makes a new asset.
+120|Blocked words
+121|Blocks
+122|Blurb
+123|Body
+124|Breakdowns
+125|Browse the database
+126|Build
+127|Bullying
+128|Bundle not found.
+129|Bundle page snapshot
+130|Bundle purchases
+131|Bundle {id}
+132|Bundles
+133|Bundles: {n}
+134|Buyer
+135|By
+136|CPU time
+137|Cached renders
+138|Cancel
+139|Cancelled
+140|Catalog
+141|Catalog listings
+142|Change Premium
+143|Change group funds
+144|Change panel settings
+145|Change review settings
+146|Change usernames and display names
+147|Changed {when}.
+148|Chart
+149|Chat
+150|Chat conversations
+151|Chat filter
+152|Chat messages
+153|Chat messages sent
+154|Chat messages, 24 hours
+155|Claim
+156|Claim account
+157|Claimed {name}.
+158|Clear
+159|Clear shout
+160|Cleared, they render again on the next request.
+161|Clicks
+162|Client
+163|Client flags
+164|Climb Animation
+165|Clock
+166|Close
+167|Closed
+168|Closes the site and the API to everyone except this panel.
+169|Collaborators
+170|Column
+171|Comfortable
+172|Commit changes
+173|Committed
+174|Compact
+175|Comparison
+176|Completed trades
+177|Confirm
+178|Content
+179|Content hash
+180|Copy
+181|Copying
+182|Create a listing
+183|Create listing
+184|Created
+185|Creates the account with the same name and no password, with the items they wear. Claim it on the user page.
+186|Creating groups
+187|Creations
+188|Creator
+189|Creator of imports and uploads
+190|Creator {id}
+191|Current
+192|Current job
+193|Current: {version}
+194|Custom
+195|Dashboard
+196|Data store entries
+197|Database
+198|Date
+199|Dating
+200|Dead
+201|Decal
+202|Decision
+203|Decline
+204|Declined
+205|Declined.
+206|Default
+207|Degraded
+208|Delete
+209|Delete "{subject}"? It disappears from everyone's News tab.
+210|Delete bundle
+211|Delete post
+212|Delete role
+213|Delete row
+214|Delete the {role} role?
+215|Delete this row from {table}? This can not be undone.
+216|Delete this wall post?
+217|Delete version
+218|Delete {name}? Its items stay listed on their own.
+219|Delete {name}? Their data is purged after the hold period and can not be restored.
+220|Delete {version} from the setup server?
+221|Deleted
+222|Deleted, purged
+223|Deleted.
+224|Denied
+225|Denied admin actions
+226|Density
+227|Deploy history
+228|Deployments
+229|Description
+230|Details
+231|Developer product purchases
+232|Developer products
+233|Disable
+234|Disabled
+235|Discrimination
+236|Dismiss
+237|Display name
+238|Display name history
+239|Display names are 3 to 20 characters.
+240|Done
+241|Down
+242|Down: {names}
+243|Download
+244|Download again if already stored
+245|Download size
+246|Downvotes
+247|Drop every cached emote thumbnail so they all render again?
+248|Economy
+249|Edit
+250|Edit bundles
+251|Edit client flags
+252|Edit listings
+253|Edit row in {table}
+254|Edit site flags
+255|Edit the chat filter
+256|Edit the database
+257|Edit {role}
+258|Emblem
+259|Emote
+260|Emote calibration is disabled.
+261|Emote camera calibration
+262|Emote thumbnail camera
+263|Empty.
+264|Enable
+265|Enabled
+266|Ended
+267|Ends
+268|Ends {when}
+269|Enter a query.
+270|Enter a roblox username, user id or profile link.
+271|Enter a user, place or outfit id.
+272|Enter an amount.
+273|Entries: {n}
+274|Error
+275|Everyone
+276|Everything
+277|Exe md5
+278|Exploiting
+279|FPS
+280|Face
+281|Face Accessory
+282|Failed
+283|Failed and denied only
+284|Fall Animation
+285|False
+286|Favorites
+287|Featured
+288|Female
+289|Fetch
+290|Field of view
+291|File
+292|File is required.
+293|File version
+294|Files
+295|Filter
+296|First
+297|Fit to box
+298|Flag
+299|Flags
+300|Flags must be a JSON object.
+301|Flags: {n}
+302|Follow
+303|Followers
+304|Following
+305|Follows
+306|For sale
+307|Free
+308|Friend requests
+309|Friends
+310|Friends only
+311|Friendships
+312|From
+313|From uploads
+314|Front Accessory
+315|Funds
+316|Game
+317|Game Pass
+318|Game passes
+319|Game passes sold
+320|Game server processes
+321|Game servers
+322|Game updates
+323|Game {id}
+324|Games
+325|Games by favorites
+326|Games by genre
+327|Games by plays, 7 days
+328|Games by visits
+329|Games played
+330|Games: {n}
+331|Gear
+332|Gender
+333|General
+334|Genre
+335|Give
+336|Give and take items
+337|Give item
+338|Given.
+339|Granted asset {id} to {name}.
+340|Group
+341|Group audit log
+342|Group funds
+343|Group funds are now {robux}.
+344|Group id
+345|Group members only
+346|Group names are 2 to 50 characters.
+347|Group not found.
+348|Group only
+349|Group walls
+350|Group {id}
+351|Groups
+352|Groups by funds
+353|Groups by members
+354|Groups: {n}
+355|Hair Accessory
+356|Harassment
+357|Has Premium
+358|Has a password
+359|Hashes are 32 hex characters.
+360|Hat
+361|Head
+362|Healthy
+363|Heartbeat
+364|Held uploads show as in review on the site until approved. Game servers still load them.
+365|Hide
+366|Hide log
+367|Highest price
+368|Hold new uploads for review
+369|How many levels of meshes and textures an import follows.
+370|Icon
+371|Id
+372|Id or name
+373|Id, username or display name
+374|Idle
+375|Idle Animation
+376|Ids or links
+377|Image
+378|Impersonation
+379|Import
+380|Import ({n})
+381|Import Roblox assets
+382|Import Roblox users
+383|Import started. Items: {n}.
+384|Import user
+385|Imported assets
+386|Imported from Roblox
+387|Imported, no password
+388|Imported, unclaimed
+389|Impressions
+390|In game
+391|Inactive
+392|Inappropriate Content
+393|Inappropriate Username
+394|Include closed servers
+395|Include meshes and textures it uses
+396|Included
+397|Instances
+398|Invalid access key
+399|Inventory
+400|Item
+401|Item {id}
+402|Items
+403|Items being worn
+404|Items by owners
+405|Items by sales
+406|Items sold
+407|JSON
+408|Job id
+409|Job is not running.
+410|Job not found.
+411|Jobs
+412|Jobs done
+413|Joined
+414|Joining
+415|Joining games
+416|Jump Animation
+417|Keep the Roblox price
+418|Kick
+419|Kick from games
+420|Kick players
+421|Kicked.
+422|Kind
+423|Language
+424|Last
+425|Last seen
+426|Last {n} days
+427|Launcher
+428|Left Arm
+429|Left Leg
+430|Library
+431|Limited
+432|Limited U
+433|Lines
+434|Link
+435|List in the avatar shop
+436|Listed
+437|Listed.
+438|Listing
+439|Listings
+440|Listings by type
+441|Listings: {n}
+442|Live Roblox has no login set, so assets missing from the Wayback Machine fail. Set it in Settings.
+443|Live Roblox login
+444|Load more
+445|Loading...
+446|Location
+447|Lock
+448|Lock group
+449|Lock {name}? Members can't use it until it's unlocked.
+450|Locked
+451|Locked.
+452|Log
+453|Logging in
+454|Login
+455|Logs
+456|Look up users
+457|Lua
+458|Maintenance
+459|Maintenance is on.
+460|Maintenance message
+461|Make current
+462|Make version {v} the current version? This adds a new version with its content.
+463|Make {version} the current {product}? Launchers update to it on their next start.
+464|Male
+465|Manage admins and roles
+466|Manage the thumbnail cache
+467|Max players
+468|Measure
+469|Members
+470|Membership
+471|Memberships
+472|Memory
+473|Mesh
+474|Mesh Part
+475|Message
+476|Message sent.
+477|Metro Dark
+478|Metro Light
+479|Missing
+480|Model
+481|Moderate
+482|Moderate game
+483|Moderate games
+484|Moderate group
+485|Moderate groups
+486|Moderate {name}
+487|Moderated
+488|Moderated accounts
+489|Moderated now
+490|Moderation
+491|Moderation applied to {name}.
+492|Moderation history
+493|Moderation log
+494|Moderator
+495|Most Robux
+496|Most Robux earned
+497|Most Robux spent
+498|Most chat messages, 7 days
+499|Most followers
+500|Most friends
+501|Most items
+502|Most plays, 7 days
+503|Most render processes
+504|Most uploads
+505|Move this role's admins to another role first.
+506|Name
+507|Name or asset id
+508|Name or bundle id
+509|Name or group id
+510|Name, universe id or place id
+511|Names
+512|Neck Accessory
+513|Never
+514|Never changed.
+515|New friendships
+516|New games
+517|New groups
+518|New listing
+519|New password
+520|New post
+521|New role
+522|New version of
+523|New, 24 hours
+524|New, 30 days
+525|New, 7 days
+526|Newest first
+527|Newest users
+528|News
+529|News posts
+530|Next
+531|No admin actions recorded.
+532|No asset or bundle ids found.
+533|No assets match.
+534|No bundles match.
+535|No content.
+536|No data yet.
+537|No details.
+538|No filter
+539|No games match.
+540|No games.
+541|No groups match.
+542|No imports yet.
+543|No items.
+544|No listings match.
+545|No members.
+546|No moderation history.
+547|No owner
+548|No posts.
+549|No render processes, the first one starts on demand.
+550|No rows returned.
+551|No rows.
+552|No servers are running.
+553|No thumbnail.
+554|No trades.
+555|No transactions.
+556|No uploads yet.
+557|No users match.
+558|None
+559|None running.
+560|None yet.
+561|None.
+562|Not an admin.
+563|Not in a game right now.
+564|Not in any groups.
+565|Not logged in.
+566|Not reachable
+567|Not registered
+568|Not running
+569|Not set
+570|Note
+571|Note to user
+572|Nothing here.
+573|Nothing is waiting for review.
+574|Nothing posted.
+575|Nothing published.
+576|Nothing to change.
+577|Nothing to insert.
+578|Nothing yet.
+579|Nothing.
+580|Notifications
+581|OK
+582|Off
+583|Off sale
+584|Offensive item
+585|Offset X
+586|Offset Y
+587|Oldest first
+588|On
+589|On sale
+590|On sale, {price}
+591|On site
+592|One per line. Game servers turn away clients whose exe hash is not listed.
+593|One word or phrase per line. Lines starting with # are comments.
+594|Only lines containing
+595|Only owners can change owners.
+596|Only single SELECT queries are allowed without database edit permission.
+597|Open
+598|Open asset
+599|Open jobs
+600|Open resale listings
+601|Options
+602|Origin
+603|Other
+604|Other party
+605|Outfit id
+606|Outfits
+607|Overview
+608|Owned copies
+609|Owner
+610|Owners
+611|Package
+612|Page {page} of {pages}
+613|Paid access
+614|Panel access
+615|Pants
+616|Pardon
+617|Pardon this punishment? The user gets access back right away.
+618|Pardoned
+619|Pardoned.
+620|Password
+621|Password changed for {name}.
+622|Passwords are at least 8 characters.
+623|Pending
+624|Pending friend requests
+625|Pending join requests
+626|Pending review
+627|Period
+628|Permissions
+629|Permissions: {n}
+630|Personal Information
+631|Pick an emote.
+632|Ping
+633|Pitch
+634|Place
+635|Place id
+636|Place {id}
+637|Places
+638|Played a game, 7 days
+639|Player
+640|Player exe md5s
+641|Players
+642|Playing
+643|Playing now
+644|Plays
+645|Plays, 24 hours
+646|Plays, 7 days
+647|Plays, last 14 days
+648|Plugin
+649|Port
+650|Post
+651|Post news
+652|Post not found.
+653|Posted
+654|Posted.
+655|Preferences
+656|Preferences saved.
+657|Premium
+658|Premium off.
+659|Premium on.
+660|Premium since {when}
+661|Preview
+662|Previous
+663|Previous names
+664|Price
+665|Price (R$)
+666|Price can't be negative.
+667|Primary
+668|Private
+669|Private messages
+670|Private messages sent
+671|Private server
+672|Private servers
+673|Process
+674|Processes
+675|Product id
+676|Product purchases
+677|Product revenue
+678|Profanity
+679|Profile
+680|Public
+681|Publish client builds
+682|Publish even if nothing changed
+683|Publish jobs
+684|Published
+685|Publishing from Studio
+686|Punish and pardon users
+687|Punishments
+688|Punishments by type
+689|Punishments, 7 days
+690|Purchases
+691|Purchases, 24 hours
+692|Purged {when}
+693|Purges {when}
+694|Put on sale
+695|Query
+696|Queue
+697|Queued
+698|Rank
+699|Rating
+700|Read by
+701|Read service logs
+702|Ready
+703|Reason
+704|Reason: {reason}
+705|Receiver
+706|Receiver gives
+707|Recent admin actions
+708|Recent errors: {n}
+709|Recently updated
+710|Recurring payouts
+711|Redraw
+712|Redraw emote thumbnails
+713|Reference depth
+714|Refresh
+715|Reject
+716|Rejected
+717|Rejected.
+718|Relationships
+719|Remaining
+720|Reminder
+721|Remove
+722|Remove admin
+723|Removed {badge}.
+724|Removed.
+725|Rename, unlist and revert assets
+726|Render arbiter
+727|Render cache size
+728|Render failed.
+729|Render workers ready: {ready} of {all}. Open jobs: {jobs}
+730|Rendering
+731|Renders dropped: {n}.
+732|Renders in progress
+733|Renews
+734|Request failed ({status}).
+735|Resale
+736|Resale listings
+737|Resale purchases
+738|Resale volume
+739|Resellers
+740|Reset
+741|Restart
+742|Restart services
+743|Restart {name}
+744|Restart {name}? Requests to it fail for a few seconds.
+745|Restarting the arbiter also stops every running game server.
+746|Restarting {name}.
+747|Result
+748|Revenue
+749|Revert
+750|Reverted.
+751|Review
+752|Review assets
+753|Review settings
+754|Review user ads
+755|Reviewed by
+756|Right Arm
+757|Right Leg
+758|Roblox Dark
+759|Roblox Light
+760|Roblox badges
+761|Roblox import
+762|Roblox user
+763|Robux
+764|Robux added by admins
+765|Robux earned from sales
+766|Robux held by groups
+767|Robux held by users
+768|Robux in circulation
+769|Robux removed by admins
+770|Robux spent
+771|Role
+772|Role not found.
+773|Roles
+774|Rolled back after it runs unless Commit changes is ticked.
+775|Row added.
+776|Row not found.
+777|Row saved.
+778|Rows are written straight to the database. Services that cache this data may keep the old value until they restart.
+779|Rows per page
+780|Rows: {n}
+781|Rows: {rows}. Affected: {affected}. Time: {ms} ms
+782|Run
+783|Run Animation
+784|Run and commit
+785|Run script
+786|Run script on {job}
+787|Run scripts on game servers
+788|Run this against {db} and keep the changes?
+789|Running
+790|Running servers
+791|Running since
+792|Running: {servers}. Playing: {players}
+793|SQL
+794|Sale
+795|Sales
+796|Save
+797|Save flags
+798|Save price
+799|Save {file}? Clients pick it up on their next launch, game servers on their next start.
+800|Saved {when}
+801|Saved, emote thumbnails render again.
+802|Saved.
+803|Saved. Game servers started from now on use the new list.
+804|Saved. The filter reloads the list by itself.
+805|Saved. The site picks this up within a few seconds.
+806|Scamming
+807|Script
+808|Search
+809|Search details, paths and names
+810|Search flags
+811|Search in
+812|Sections
+813|See assets
+814|See deployments
+815|See flags
+816|See game servers
+817|See games
+818|See groups
+819|See listings
+820|See services
+821|See statistics
+822|See the audit log
+823|See the dashboard
+824|See transactions and trades
+825|Seller
+826|Send
+827|Send system message
+828|Send system messages
+829|Sender
+830|Sender gives
+831|Sent back to review.
+832|Serial
+833|Server shut down.
+834|Servers
+835|Servers by kind
+836|Servers kicked from: {n}.
+837|Servers shut down: {n}.
+838|Servers started
+839|Servers: {n}
+840|Service
+841|Service unavailable.
+842|Services
+843|Set
+844|Set password
+845|Set passwords and claim accounts
+846|Set, enter a new value to replace it
+847|Settings
+848|Shirt
+849|Shoulder Accessory
+850|Shout
+851|Shout cleared.
+852|Show all
+853|Show more
+854|Showing actions on {type} {id}.
+855|Shown in a bar at the top of every page while set.
+856|Shown: {n}
+857|Shows the emote thumbnail camera on the Rendering page.
+858|Shut down
+859|Shut down all
+860|Shut down all servers
+861|Shut down every server of {name}? Players see the developer shutdown message.
+862|Shut down server
+863|Shut down servers and kick players
+864|Shut down this server? Players in it: {n}.
+865|Sign in
+866|Sign in on the website first, the panel uses that session.
+867|Sign-ups
+868|Sign-ups, last 14 days
+869|Signing up
+870|Single SELECT statements only.
+871|Site
+872|Site alert
+873|Site flags
+874|Site theme
+875|Size
+876|Skip the Wayback Machine
+877|Social
+878|Sold
+879|Sort
+880|Source
+881|Spam
+882|Spare game server processes
+883|Spent
+884|Sponsored game runs
+885|Start place
+886|Started
+887|Starting
+888|State
+889|Statistics
+890|Status
+891|Stock
+892|Stop
+893|Store
+894|Stored as asset {id}.
+895|Studio
+896|Subject
+897|Subject and body are required.
+898|Subject and message are required.
+899|Support
+900|Swim Animation
+901|System
+902|System messages
+903|T-Shirt
+904|Table
+905|Tables
+906|Tables without a primary key can't be edited here, use the query console.
+907|Take
+908|Take item
+909|Take off sale
+910|Take panel access away from {name}?
+911|Take {item} away from {name}?
+912|Taken.
+913|Target
+914|Team Create
+915|Team Test
+916|Test
+917|Text
+918|Text is too long.
+919|Texture
+920|Textures
+921|That name is taken.
+922|That service can't be restarted from here.
+923|The 3D render is taking too long.
+924|The job stops after the current item.
+925|The message is too long.
+926|The owner role can't be changed.
+927|The owner role can't be deleted.
+928|The panel could not reach the server.
+929|The panel needs at least one owner.
+930|The row key is incomplete.
+931|The server did not run it.
+932|The server ran it.
+933|The universe does not exist.
+934|The user doesn't have that copy.
+935|Theme
+936|Theme default
+937|This account is not an admin.
+938|This group is locked.
+939|This image could not be loaded.
+940|This item has no 3D render.
+941|Threads
+942|Thumbnail
+943|Thumbnail cache
+944|To
+945|Today: {n}
+946|Top lists
+947|Torso
+948|Total {n}
+949|Totals
+950|Trades
+951|Trades by status
+952|Trading
+953|Transactions
+954|Transactions by type
+955|True
+956|Try again
+957|Turn maintenance on? Everyone but this panel loses access to the site.
+958|Turn on
+959|Type
+960|Type {id}
+961|Types
+962|Unavailable
+963|Unclaimed
+964|Under 13
+965|Universe id
+966|Unknown
+967|Unknown accent.
+968|Unknown clock.
+969|Unknown column.
+970|Unknown database.
+971|Unknown density.
+972|Unknown language.
+973|Unknown product.
+974|Unknown role.
+975|Unknown service.
+976|Unknown setting.
+977|Unknown table.
+978|Unknown theme.
+979|Unlist
+980|Unlist {name}? Owners keep it and the asset stays stored.
+981|Unlisted
+982|Unlisted.
+983|Unlock
+984|Unlocked.
+985|Unsaved changes only
+986|Unsaved: {added} added, {changed} changed, {removed} removed.
+987|Updated
+988|Updated {when}
+989|Upload
+990|Upload a build
+991|Upload and publish
+992|Upload assets
+993|Upload the build as a .zip.
+994|Uploaded
+995|Uploaded here
+996|Uploaded, publishing now.
+997|Uploading {p}%
+998|Uploads
+999|Uploads and new games
+1000|Uploads, 24 hours
+1001|Upvotes
+1002|User
+1003|User ads
+1004|User ads waiting for review: {n}
+1005|User already owns it.
+1006|User id
+1007|User id.
+1008|User import started.
+1009|User search
+1010|User {id}
+1011|Username
+1012|Username changes
+1013|Username history
+1014|Username, id or link
+1015|Usernames are 3 to 20 letters and numbers with at most one underscore in the middle.
+1016|Users
+1017|Users by age
+1018|Users by gender
+1019|Users by language
+1020|Users by site theme
+1021|Users: {n}
+1022|Uses
+1023|Value
+1024|Version
+1025|Versions
+1026|Visits
+1027|Visits: {n}
+1028|Waist Accessory
+1029|Waiting for review
+1030|Walk Animation
+1031|Wall
+1032|Wall posts
+1033|Warning
+1034|Wayback snapshot
+1035|Wearing
+1036|Wearing it
+1037|Website
+1038|When
+1039|WinAero Dark
+1040|WinAero Light
+1041|Yaw
+1042|Year or timestamp the importer looks for (2021 = latest capture up to the end of 2021).
+1043|You can not moderate yourself.
+1044|You can't disable yourself.
+1045|You can't remove yourself.
+1046|You don't have permission to do that.
+1047|You were kicked by a moderator.
+1048|Zoom
+1049|and {n} more
+1050|automatic
+1051|by {id}
+1052|can be NULL
+1053|contains
+1054|is NULL
+1055|is not NULL
+1056|rbxm, rbxmx, mesh, png, jpg or ogg
+1057|until {when}
+1058|user {name}
+1059|you
+1060|{from}-{to} of {total}
+1061|{kind}, {size}
+1062|{name} is off sale.
+1063|{name} is on sale.
+1064|{n} lines
+1065|{ok} of {all} healthy
+1066|{shown} of {total}
+1067|{size} binary
+1068|{size}, written {when}
+1069|{version} is current.

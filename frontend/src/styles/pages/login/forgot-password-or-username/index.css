@@ -1,0 +1,246 @@
+.security-container {
+  margin:6px auto
+}
+@media (max-width:991px) {
+  .security-container {
+    width:100%;
+    padding:0 12px
+  }
+}
+@media (max-width:767px) {
+  .security-container {
+    padding:0;
+    margin:0
+  }
+}
+.security-container h1 {
+  padding:5px 15px 15px;
+  text-align:center
+}
+.security-password-container {
+  width:400px
+}
+@media (max-width:991px) {
+  .security-password-container {
+    width:100%
+  }
+}
+.form-warning {
+  padding:12px
+}
+.form-warning:after,
+.form-warning:before {
+  content:" ";
+  display:table
+}
+.form-warning:after {
+  clear:both
+}
+.form-warning .icon-warning-orange {
+  background-position:0 -168px;
+  background-size:56px auto;
+  float:left;
+  width:28px;
+  height:28px;
+  margin:6px 0
+}
+.form-warning .form-warning-text {
+  width:90%;
+  width:calc(100% - 28px);
+  float:left;
+  padding:0 0 0 12px;
+  line-height:1.3em
+}
+@media (max-width:543px) {
+  .form-warning .form-warning-text {
+    width:88%;
+    width:calc(100% - 28px)
+  }
+}
+.form-forgot-password-username:after,
+.form-forgot-password-username:before {
+  content:" ";
+  display:table
+}
+.form-forgot-password-username:after {
+  clear:both
+}
+.form-forgot-password-username .forgot-password,
+.form-forgot-password-username .forgot-username {
+  padding:24px 0 0
+}
+.form-forgot-password-username .forgot-password:after,
+.form-forgot-password-username .forgot-password:before,
+.form-forgot-password-username .forgot-username:after,
+.form-forgot-password-username .forgot-username:before {
+  content:" ";
+  display:table
+}
+.form-forgot-password-username .forgot-password:after,
+.form-forgot-password-username .forgot-username:after {
+  clear:both
+}
+.form-forgot-password-username .forgot-password h5,
+.form-forgot-password-username .forgot-username h5 {
+  padding-top:0
+}
+.form-forgot-password-username .forgot-username {
+  border-top:1px solid #e3e3e3
+}
+.form-forgot-password-username .image-security {
+  width:90px;
+  height:90px;
+  float:left
+}
+@media (max-width:767px) {
+  .form-forgot-password-username .image-security {
+    display:none
+  }
+}
+.form-forgot-password-username .forgot-credentials-container {
+  width:78%;
+  width:calc(100% - 90px);
+  float:left;
+  padding:0 0 0 24px
+}
+@media (max-width:991px) {
+  .form-forgot-password-username .forgot-credentials-container {
+    width:88%;
+    width:calc(100% - 90px)
+  }
+}
+@media (max-width:767px) {
+  .form-forgot-password-username .forgot-credentials-container {
+    width:100%;
+    padding:0
+  }
+}
+.form-forgot-password-username .forgot-credentials-container .form-horizontal {
+  margin:12px 0 0
+}
+.form-forgot-password-username .forgot-credentials-container .form-horizontal .form-group {
+  width:68%;
+  width:calc(100% - 102px)
+}
+@media (max-width:991px) {
+  .form-forgot-password-username .forgot-credentials-container .form-horizontal .form-group {
+    width:80%;
+    width:calc(100% - 102px)
+  }
+}
+@media (max-width:543px) {
+  .form-forgot-password-username .forgot-credentials-container .form-horizontal .form-group {
+    width:100%
+  }
+}
+.form-forgot-password-username .forgot-credentials-container .input-group .phone-input-row {
+  display:flex
+}
+.form-forgot-password-username .forgot-credentials-container .input-group .phone-prefix {
+  padding-top:9px;
+  width:auto;
+  flex:0 0 auto
+}
+.form-forgot-password-username .forgot-credentials-container .input-group .phone-input {
+  flex:1 1 auto
+}
+.forgot-credentials-with-email-phone .form-forgot-password-username {
+  margin-top:12px
+}
+.forgot-credentials-with-email-phone .form-forgot-password-username .forgot-credentials-container {
+  padding:0;
+  width:100%
+}
+.forgot-credentials-with-email-phone .form-forgot-password-username .forgot-credentials-container .form-horizontal .form-group {
+  width:100%
+}
+.forgot-credentials-with-email-phone .form-forgot-password-username .forgot-credentials-container .form-horizontal button {
+  margin:0
+}
+.forgot-credentials-with-email-phone .rbx-tab {
+  width:50%
+}
+.forgot-credentials-with-email-phone .credentials-image {
+  height:142px;
+  background-position:50%;
+  background-size:auto 142px;
+  background-repeat:no-repeat;
+  margin:0 0 24px
+}
+.forgot-credentials-with-email-phone .password-image {
+  background-image:url(../../../../assets/images/security-key.png)
+}
+.forgot-credentials-with-email-phone .username-image {
+  background-image:url(../../../../assets/images/security-account.png)
+}
+.forgot-credentials-with-email-phone .form-warning {
+  margin-bottom:12px;
+  border:1px solid #f68802;
+  padding:12px
+}
+.forgot-credentials-with-email-phone .error-message {
+  min-height:18px;
+  margin-top:2px
+}
+.forgot-credentials-with-email-phone .bottom-form-group {
+  margin-bottom:0
+}
+.forgot-credentials-with-email-phone .footer-link {
+  display:block;
+  margin:12px 0 0;
+  text-align:center;
+  white-space:normal
+}
+@media (max-width:767px) {
+  .forgot-credentials-with-email-phone .phone-prefix-list .rbx-select {
+    height:32px
+  }
+}
+.verify-code-body .shield-img {
+  background-repeat:no-repeat;
+  background-size:240px 140px;
+  background-position-x:50%;
+  height:140px;
+  margin-bottom:6px
+}
+.verify-code-body .sms-img {
+  background-image:url(../../../../assets/images/shield-sms.png)
+}
+.verify-code-body .email-img {
+  background-image:url(../../../../assets/images/shield-email.png)
+}
+.verify-code-body .verification-code-input {
+  margin-top:12px;
+  margin-bottom:0;
+  width:100%
+}
+.verify-code-body .code-error {
+  margin-top:2px;
+  height:16px
+}
+.resend-code {
+  margin-top:12px;
+  cursor:pointer;
+  display:inline-block
+}/* reset with discord (email + phone are off for now) */
+.forgot-credentials-with-email-phone .discord-reset { padding: 0 0 12px; }
+.forgot-credentials-with-email-phone .discord-reset-logo { display: flex; justify-content: center; margin: 0 0 24px; }
+.forgot-credentials-with-email-phone .discord-reset-text { margin: 0 0 12px; }
+.forgot-credentials-with-email-phone .discord-reset-form .form-group { margin-bottom: 12px; }
+.forgot-credentials-with-email-phone .discord-reset-error { min-height: 18px; margin-top: 6px; }
+.forgot-credentials-with-email-phone .discord-login-button.discord-override { display: flex; align-items: center; justify-content: center; background-color: #5865f2 !important; border-color: #00000000 !important; color: #fff; }
+.forgot-credentials-with-email-phone .discord-login-button:hover, .forgot-credentials-with-email-phone .discord-login-button:focus { color: #fff; text-decoration: none; }
+.forgot-credentials-with-email-phone .discord-login-button .discord-icon { display: flex; align-items: center; justify-content: center; }
+.forgot-credentials-with-email-phone .discord-login-button .discord-icon svg { flex: none; width: 22px; height: 22px; margin: -3px 0; }
+.forgot-credentials-with-email-phone .discord-login-button .discord-login-text { margin-left: 6px; color: #fff !important; }
+.forgot-credentials-with-email-phone .discord-accounts { list-style: none; margin: 0 0 12px; padding: 0; }
+.forgot-credentials-with-email-phone .discord-accounts .discord-account { display: flex; align-items: center; width: 100%; gap: 12px; padding: 8px 12px; margin-bottom: 8px; text-align: left; background: transparent; border: 1px solid #b8b8b8; border-radius: 3px; cursor: pointer; }
+.forgot-credentials-with-email-phone .discord-accounts .discord-account:hover:not(:disabled) { border-color: #393b3d; }
+.forgot-credentials-with-email-phone .discord-accounts .discord-account:disabled { cursor: default; opacity: .6; }
+.forgot-credentials-with-email-phone .discord-reset-form .discord-accounts .discord-account { cursor: default; }
+.forgot-credentials-with-email-phone .discord-accounts .discord-account-thumb { width: 48px; height: 48px; flex: none; border-radius: 50%; overflow: hidden; background: #e3e3e3; }
+.forgot-credentials-with-email-phone .discord-accounts .discord-account-thumb img { width: 100%; height: 100%; }
+.forgot-credentials-with-email-phone .discord-accounts .discord-account-names { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.forgot-credentials-with-email-phone .discord-accounts .discord-account-default { flex: none; font-size: 12px; padding: 2px 6px; border-radius: 3px; background: #e3e3e3; }
+.forgot-credentials-with-email-phone .discord-reset-hint { font-size: 14px; opacity: .8; }
+.forgot-credentials-with-email-phone .discord-reset-sent { text-align: center; }

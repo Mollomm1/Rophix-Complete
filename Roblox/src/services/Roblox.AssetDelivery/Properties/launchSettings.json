@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Roblox.AssetDelivery": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:32214;http://localhost:32215"
+    }
+  }
+}

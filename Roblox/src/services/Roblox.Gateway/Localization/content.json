@@ -1,0 +1,10 @@
+{
+ "rules": [
+  { "path": "^/v1/games/sorts", "fields": ["displayName"] },
+  { "path": "^/v1/users/\\d+/roblox-badges", "fields": ["name", "description"] },
+  { "path": "^/discovery-api/omni-recommendation", "fields": ["topic"] },
+  { "path": "^/v1/search/navigation-menu-items", "fields": ["name", "shortName"] },
+  { "path": "^/v1/presence/users", "fields": ["lastLocation"] },
+  { "path": "^/v1/games$", "fields": ["genre"] }
+ ]
+}

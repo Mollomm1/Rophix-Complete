@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Roblox.Groups": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:30641;http://localhost:30649"
+    }
+  }
+}

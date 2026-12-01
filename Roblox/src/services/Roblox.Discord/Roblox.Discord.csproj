@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <!-- net10: NetCord (the discord library) only ships for net10. the shared net8 libraries load fine here -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NetCord" Version="1.0.0-beta.30" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\shared\Roblox.ServiceDiscovery\Roblox.ServiceDiscovery.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,6 @@
+{
+	"_locales": ["es_es", "fr_fr", "de_de", "pt_br", "it_it", "ko_kr", "ja_jp", "zh_cn", "zh_tw", "id_id", "ru_ru", "tr_tr", "th_th", "pl_pl", "vi_vn", "sk_sk", "ro_ro", "mt_mt", "hu_hu"],
+	"Rophix.Catalog:Label.BodyPart": ["Parte del cuerpo", "Partie du corps", "Körperteil", "Parte do corpo", "Parte del corpo", "신체 부위", "体のパーツ", "身体部位", "身體部位", "Bagian Tubuh", "Часть тела", "Vücut Parçası", "ส่วนของร่างกาย", "Część ciała", "Bộ phận cơ thể", "Časť tela", "Parte a corpului", "Parti tal-ġisem", "Testrész"],
+	"Rophix.Catalog:Label.Asset": ["Recurso", "Ressource", "Asset", "Recurso", "Risorsa", "에셋", "アセット", "资源", "資源", "Aset", "Ресурс", "Varlık", "แอสเซท", "Zasób", "Tài nguyên", "Položka", "Resursă", "Riżors", "Elem"],
+	"Rophix.Catalog:Label.Costume": ["Disfraz", "Costume", "Kostüm", "Fantasia", "Costume", "코스튬", "コスチューム", "服装", "服裝", "Kostum", "Костюм", "Kostüm", "ชุดแต่งกาย", "Kostium", "Trang phục", "Kostým", "Costum", "Kostum", "Jelmez"]
+}

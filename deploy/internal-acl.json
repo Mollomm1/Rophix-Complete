@@ -1,0 +1,239 @@
+{
+  "_comment": "Who may call each service's internal (/i1) endpoints. Generated from the code's service calls; each service is given only these callers' keys (deploy/nomad_task.py).",
+  "callers": {
+    "accountinformation": [
+      "admin",
+      "auth",
+      "games",
+      "usermoderation",
+      "users",
+      "avatar"
+    ],
+    "accountsettings": [
+      "accountinformation",
+      "admin",
+      "auth",
+      "chat",
+      "economy",
+      "friends",
+      "games",
+      "inventory",
+      "presence",
+      "privatemessages",
+      "usermoderation"
+    ],
+    "admin": [
+      "admin",
+      "assetdelivery",
+      "groups",
+      "usermoderation"
+    ],
+    "apiproxy": [
+      "admin",
+      "usermoderation"
+    ],
+    "assetdelivery": [
+      "admin",
+      "apiproxy",
+      "avatar",
+      "badges",
+      "catalog",
+      "games",
+      "groups",
+      "thumbnails",
+      "usermoderation"
+    ],
+    "auth": [
+      "accountinformation",
+      "accountsettings",
+      "admin",
+      "apiproxy",
+      "assetdelivery",
+      "avatar",
+      "badges",
+      "catalog",
+      "chat",
+      "economy",
+      "followings",
+      "friends",
+      "games",
+      "groups",
+      "inventory",
+      "notifications",
+      "premiumfeatures",
+      "presence",
+      "privatemessages",
+      "realtime",
+      "thumbnails",
+      "usermoderation",
+      "users"
+    ],
+    "avatar": [
+      "admin",
+      "economy",
+      "gateway",
+      "thumbnails",
+      "usermoderation"
+    ],
+    "badges": [
+      "admin",
+      "apiproxy",
+      "thumbnails",
+      "usermoderation"
+    ],
+    "catalog": [
+      "admin",
+      "apiproxy",
+      "economy",
+      "thumbnails",
+      "usermoderation"
+    ],
+    "chat": [
+      "admin",
+      "gateway",
+      "usermoderation"
+    ],
+    "clientsettings": [
+      "admin",
+      "economy",
+      "gateway",
+      "usermoderation"
+    ],
+    "discord": [
+      "auth"
+    ],
+    "economy": [
+      "admin",
+      "apiproxy",
+      "auth",
+      "badges",
+      "catalog",
+      "games",
+      "groups",
+      "inventory",
+      "usermoderation"
+    ],
+    "followings": [
+      "admin",
+      "games",
+      "usermoderation"
+    ],
+    "friends": [
+      "accountinformation",
+      "accountsettings",
+      "admin",
+      "apiproxy",
+      "chat",
+      "games",
+      "presence",
+      "usermoderation",
+      "users"
+    ],
+    "games": [
+      "accountinformation",
+      "admin",
+      "apiproxy",
+      "avatar",
+      "badges",
+      "chat",
+      "economy",
+      "inventory",
+      "thumbnails",
+      "usermoderation",
+      "web"
+    ],
+    "groups": [
+      "admin",
+      "apiproxy",
+      "catalog",
+      "economy",
+      "games",
+      "thumbnails",
+      "usermoderation"
+    ],
+    "inventory": [
+      "admin",
+      "apiproxy",
+      "avatar",
+      "catalog",
+      "economy",
+      "usermoderation"
+    ],
+    "notifications": [
+      "admin",
+      "friends",
+      "games",
+      "groups",
+      "usermoderation"
+    ],
+    "premiumfeatures": [
+      "accountinformation",
+      "admin",
+      "apiproxy",
+      "economy",
+      "usermoderation"
+    ],
+    "presence": [
+      "admin",
+      "games",
+      "gateway",
+      "usermoderation"
+    ],
+    "privatemessages": [
+      "admin",
+      "apiproxy",
+      "usermoderation"
+    ],
+    "realtime": [
+      "admin",
+      "usermoderation"
+    ],
+    "textfilter": [
+      "admin",
+      "games",
+      "usermoderation",
+      "accountinformation",
+      "auth",
+      "avatar",
+      "badges",
+      "catalog",
+      "chat",
+      "groups",
+      "privatemessages",
+      "users"
+    ],
+    "thumbnails": [
+      "admin",
+      "avatar",
+      "economy",
+      "games",
+      "usermoderation",
+      "assetdelivery"
+    ],
+    "usermoderation": [
+      "admin"
+    ],
+    "users": [
+      "accountinformation",
+      "accountsettings",
+      "admin",
+      "apiproxy",
+      "auth",
+      "badges",
+      "catalog",
+      "chat",
+      "economy",
+      "friends",
+      "games",
+      "groups",
+      "inventory",
+      "privatemessages",
+      "thumbnails",
+      "usermoderation"
+    ],
+    "web": [
+      "admin",
+      "usermoderation"
+    ]
+  }
+}

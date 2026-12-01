@@ -1,0 +1,1420 @@
+0|(entfernt)
+2|(wird abgeglichen)
+3|(ohne Namen)
+4|...
+5|12-Stunden
+6|13 und älter
+7|2 bis 32 Buchstaben und Ziffern.
+8|24-Stunden
+9|2D
+10|2FA
+11|3D
+12|3D braucht WebGL, das in diesem Browser ausgeschaltet ist.
+13|Ein .ROBLOSECURITY-Cookie, wird genutzt, wenn die Wayback Machine ein Asset nicht hat.
+14|Ein .zip des Ordners mit {exe}, bereits gepatcht.
+15|Ein Bundle kann höchstens 50 Assets enthalten.
+16|Ein Code, den jeder einmal auf der Einlöseseite einlösen kann, für Rophux, Artikel oder beides, bis er aufgebraucht oder abgelaufen ist.
+17|Ein Geschenk, dessen neue Version noch importiert wird, wartet zur Öffnungszeit darauf.
+18|Eine Rolle mit diesem Namen gibt es schon.
+19|Betrifft
+20|Missbrauchsmeldungen
+21|Offene Missbrauchsmeldungen: {n}
+22|Akzentfarbe
+23|Zugriff
+24|Zugriff verweigert
+25|Konto
+26|Kontodiebstahl
+27|Konten
+28|Verknüpfte Konten: {n}
+29|Bestätigt
+30|Erhalten
+31|Aktion
+32|Aktiv
+33|Nur aktive
+34|Aktive private Server
+35|Aktive Strafen
+36|Aktivität
+37|Originalgröße
+38|Hinzufügen
+39|Admin hinzufügen
+40|Rophux hinzufügen und entfernen
+41|Füge mindestens ein Asset hinzu.
+42|Flag hinzufügen
+43|{hash} hinzufügen
+44|Hinzugefügt
+45|Hinzugefügt.
+46|Adresse
+47|Rophux anpassen
+48|Gruppenkasse anpassen
+49|Admin
+50|Admin-Aktionen
+51|Admin-Aktionen zu diesem Asset
+52|Admin-Aktionen zu diesem Spiel
+53|Admin-Aktionen zu dieser Gruppe
+54|Admin-Aktionen zu diesem Benutzer
+55|Admin-Aktionen, 24 Stunden
+56|Admin-Aktionen, 30 Tage
+57|Admin-Verlauf
+58|Admin-ID
+59|Administrator
+60|Admins
+61|Wirbt für
+62|Alle
+63|Alle Aktionen
+64|Alle Spiele
+65|Alle Gruppen
+66|Alle Angebote
+67|Alle Rollen
+68|Alle Status
+69|Gesamter Zeitraum
+70|Alle Typen
+71|Alle Uploads
+72|Erlaubt
+73|Zugelassene Clients
+74|Bündnisse
+75|Schon gelistet
+76|Betrag
+77|Betrag ($)
+78|Animation
+79|Animationspaket
+80|Anticheat
+81|Beliebig
+82|Jedes Item auf der Seite (hochgeladen oder importiert) oder ein Roblox-Item zum Importieren.
+83|Jeder Prüfstatus
+84|Jeder kann beitreten
+85|Anwenden
+86|Auch auf die verwendeten Bilder anwenden ({ids})
+87|{action} auf {name} anwenden?
+88|Bestätigung nötig
+89|Freigeben
+90|Freigeben ({n})
+91|Freigegeben
+92|Freigegebene Uploads
+93|Freigegeben.
+94|Der Arbiter läuft nicht.
+95|Bitte einen anderen Admin, deine Bestätigung in zwei Schritten zurückzusetzen.
+96|Fragt nach persönlichen Daten
+97|Asset
+98|Asset-ID
+99|Asset-ID ist erforderlich.
+100|Asset-ID oder Link
+101|Asset-IDs
+102|Asset-IDs, optional.
+103|Asset-Prüfung
+104|Asset-Speicher
+105|Asset-Versionen
+106|Asset {id}
+107|Asset {id} existiert nicht. Lade es zuerst hoch oder importiere es.
+108|Asset {id} ist nicht gelistet.
+109|Assets
+110|Assets und Bundles
+111|Assets nach Prüfstatus
+112|Assets nach Typ
+113|Geprüfte Assets
+114|Assets in der Prüfung: {n}
+115|Assets: {n}
+116|Mindestens 8 Zeichen.
+117|Zur Öffnungszeit bekommt das Geschenk eine neue Version: Alle, die es besitzen oder tragen, haben sofort den neuen Look.
+118|Audio
+119|Audit-Log
+120|Avatar
+121|Avatar-Shop
+122|Avatare
+123|Avatare nach Rig
+124|Durchschnittlicher Wiederverkaufspreis
+125|Roblox-Abzeichen vergeben
+126|Vergeben
+127|{badge} vergeben.
+128|Rückenaccessoire
+129|Zurück in die Prüfung
+130|Zurück auf Standard.
+131|Ungültiger Ursprung.
+132|Abzeichen
+133|Abzeichen
+134|Vergebene Abzeichen
+135|Abzeichen nach Vergaben
+136|Kontostand jetzt {robux}.
+137|Sperre beendet, nicht reaktiviert
+138|1 Tag gesperrt
+139|14 Tage gesperrt
+140|3 Tage gesperrt
+141|7 Tage gesperrt
+142|Charge
+143|Charge {batch}
+144|Charge {batch}, {n} Karten, je {worth} wert.
+145|Charge {batch}, {n} Codes, jeder gibt {gives}.
+146|Wird gespielt
+147|Meistverkauft
+148|Bestseller
+149|Gebot
+150|Geburtsdatum
+151|Leer für unbegrenzt.
+152|Leer erstellt ein neues Asset.
+153|Gesperrte Wörter
+154|Blockierungen
+155|Beschreibung
+156|Text
+157|Körperteile
+158|Aufschlüsselungen
+159|Importiert Modelle unter ihren Roblox-IDs mit den Meshes, Bildern und Sounds, die sie nutzen, und den Modulen, die ihre Skripte per ID laden, damit require(id) im Spiel funktioniert. Skripte für neuere Roblox-Versionen laufen auf dieser Version eventuell nicht.
+160|Übernimmt die Spielseite, Orte, Gamepässe, Entwicklerprodukte, Symbol und Vorschaubilder mit ihren Roblox-IDs. Ortsdateien sind nicht öffentlich: Der Besitzer lädt sie auf der Konfigurationsseite des Spiels hoch.
+161|Build
+162|Mobbing
+163|Mobbing oder Belästigung
+164|Bundle
+165|Bundle erstellt.
+166|Bundle nicht gefunden.
+167|Snapshot der Bundle-Seite
+168|Bundle-Käufe
+169|Bundle {id}
+170|Bundles
+171|Bundles gehören in das Feld „Assets und Bundles“.
+172|Bundles: {n}
+173|Käufer
+174|Premium kaufen
+175|Rophux kaufen
+176|Von
+177|CPU-Zeit
+178|Gecachte Renders
+179|Abbrechen
+180|Abgebrochen
+181|Erstellte Karten
+182|Erstellte Karten: {n}.
+183|Ausgeschaltete Karten: {n}.
+184|Karten: {n}
+185|Katalog
+186|Katalog-Link
+187|Katalogangebote
+188|Kategorie
+189|Ändern
+190|Premium ändern
+191|Gruppenkasse ändern
+192|Panel-Einstellungen ändern
+193|Prüfeinstellungen ändern
+194|Benutzer- und Anzeigenamen ändern
+195|Geändert {when}.
+196|Avatare ändern
+197|Diagramm
+198|Chat
+199|Chat-Unterhaltungen
+200|Chatfilter
+201|Chatverlauf
+202|Chatnachrichten
+203|Gesendete Chatnachrichten
+204|Chatnachrichten, 24 Stunden
+205|Wähle die Datei für die nächste Version.
+206|Übernehmen
+207|Konto übernehmen
+208|{name} übernommen.
+209|Leeren
+210|Ruf löschen
+211|Geleert, wird bei der nächsten Anfrage neu gerendert.
+212|Klicks
+213|Client
+214|Client-Flags
+215|Kletteranimation
+216|Uhr
+217|Schließen
+218|Geschlossen
+219|Sperrt die Website und die API für alle außer diesem Panel.
+220|Code
+221|Code oder Notiz
+222|Code, Creator-ID oder Notiz
+223|Erstellte Codes
+224|Codes erstellt: {n}.
+225|Codes ausgeschaltet: {n}.
+226|Codes: {n}
+227|Mitwirkende
+228|Bequem
+229|Kommentar
+230|Kompakt
+231|Abgeschlossene Tauschgeschäfte
+232|Bestätigen
+233|Inhalte
+234|Inhalts-Hash
+235|Weiter
+236|Exemplar
+237|Kopieren
+238|Angebot erstellen
+239|Bundle erstellen
+240|Angebot erstellen
+241|Erstellt
+242|Erstellt das Konto mit demselben Namen ohne Passwort, mit den getragenen Items. Übernimm es auf der Benutzerseite.
+243|Gruppen erstellen
+244|Kreationen
+245|Ersteller
+246|Ersteller von Importen und Uploads
+247|Benutzer-ID des Creators
+248|Ersteller {id}
+249|Guthaben
+250|Ausgezahltes Guthaben
+251|Aktuell
+252|Aktueller Job
+253|Aktuell: {version}
+254|Eigene
+255|Übersicht
+256|Datastore-Einträge
+257|Datum
+258|Dating
+259|Tot
+260|Decal
+261|Entscheidung
+262|Ablehnen
+263|Abgelehnt
+264|Abgelehnt.
+265|Standard
+266|Eingeschränkt
+267|Löschen
+268|„{subject}“ löschen? Der Beitrag verschwindet aus dem News-Tab aller Benutzer.
+269|Bundle löschen
+270|Beitrag löschen
+271|Rolle löschen
+272|Rolle {role} löschen?
+273|Diesen Pinnwandbeitrag löschen?
+274|Version löschen
+275|{name} löschen? Die Items bleiben einzeln gelistet.
+276|{name} löschen? Die Daten werden nach der Haltefrist gelöscht und können nicht wiederhergestellt werden.
+277|{version} vom Setup-Server löschen?
+278|Gelöscht
+279|Gelöscht, bereinigt
+280|Gelöscht.
+281|Verweigert
+282|Verweigerte Admin-Aktionen
+283|Dichte
+284|Deploy-Verlauf
+285|Deployments
+286|Beschreibung
+287|Beschreibung nach dem Öffnen
+288|Details
+289|Käufe von Entwicklerprodukten
+290|Entwicklerprodukte
+291|Deaktivieren
+292|Deaktiviert
+293|Discord
+294|Discord-Konten
+295|Discord-ID
+296|Discord-ID {id}
+297|Mit Discord verknüpft
+298|Der Discord-Login wählt standardmäßig dieses Konto.
+299|Discord-Name
+300|Discord-Name oder -ID, oder ein verknüpfter Benutzername bzw. eine Benutzer-ID
+301|Discord {id}
+302|Diskriminierung
+303|Schließen
+304|Verworfen
+305|Verworfen.
+306|Anzeigename
+307|Verlauf der Anzeigenamen
+308|Anzeigenamen haben 3 bis 20 Zeichen.
+309|Fertig
+310|Ausgefallen
+311|Ausgefallen: {names}
+312|Herunterladen
+313|CSV herunterladen
+314|Erneut herunterladen, wenn schon gespeichert
+315|Downloadgröße
+316|Dislikes
+317|Die Vorschaubilder dieses Elements neu zeichnen
+319|Alle gecachten Emote-Thumbnails verwerfen, damit sie neu gerendert werden?
+320|Diese Liste verwerfen? Nichts davon wird importiert.
+321|Wirtschaft
+322|Bearbeiten
+323|Bundles bearbeiten
+324|Client-Flags bearbeiten
+325|Geschenk bearbeiten
+326|Angebote bearbeiten
+327|Website-Flags bearbeiten
+328|Chatfilter bearbeiten
+329|{role} bearbeiten
+330|Profile bearbeiten
+331|Emblem
+332|Emote
+333|Die Emote-Kalibrierung ist deaktiviert.
+334|Emote-Kamera kalibrieren
+335|Emote-Thumbnail-Kamera
+336|Leer.
+337|Leer: nie.
+338|Aktivieren
+339|Aktiviert
+340|Beendet
+341|Endet
+342|Endet {when}
+343|Gib einen Spiel-Link oder eine ID ein.
+344|Gib einen Roblox-Benutzernamen, eine Benutzer-ID oder einen Profillink ein.
+345|Gib eine Benutzer-, Place- oder Outfit-ID ein.
+346|Gib einen Betrag ein.
+347|Gib eine ID oder einen Link für das Roblox-Item der nächsten Version ein.
+348|Gib eine ID oder einen Link für das Geschenk ein.
+349|Gib den Code aus deiner Authenticator-App ein.
+350|Einträge: {n}
+351|Fehler
+353|Alle
+354|Alles
+355|Exe-MD5
+356|Abgelaufen
+357|Läuft ab
+358|Exploiting
+359|Exploits, Schummeln oder Betrug
+360|FPS
+361|Gesicht
+362|Gesichtsaccessoire
+363|Fehlgeschlagen
+364|Nur fehlgeschlagene und verweigerte
+365|Fallanimation
+366|Falsch
+367|Favoriten
+368|Empfohlen
+369|Weiblich
+370|Abrufen
+371|Sichtfeld
+372|Datei
+373|Datei ist erforderlich.
+374|Dateiversion
+375|Dateien
+376|Filtern
+377|Die Filter im Link bleiben erhalten. Zu neue Artikel für 2021 (Layered Clothing, dynamische Köpfe, Make-up) und schon gelistete Artikel werden ausgelassen.
+378|Erste
+379|Einpassen
+380|Flag
+381|Flags
+382|Flags müssen ein JSON-Objekt sein.
+383|Flags: {n}
+384|Mitlaufen
+385|Follower
+386|Folgt
+387|Folgen
+388|Zum Verkauf
+389|Gefunden
+391|Kostenlos
+392|Freundschaftsanfragen
+393|Freunde
+394|Nur Freunde
+395|Freundschaften
+396|Von
+397|Aus Uploads
+398|Frontaccessoire
+399|Kasse
+400|Spiel
+401|Gamepass
+402|Spielimport gestartet.
+403|Spiel-Link oder ID
+404|Gamepässe
+405|Verkaufte Gamepässe
+406|Game-Server-Prozesse
+407|Game-Server
+408|Spiel-Update
+409|Spiel-Updates
+410|Spiel {id}
+411|Spiele
+412|Spiele nach Favoriten
+413|Spiele nach Genre
+414|Spiele nach Spielrunden, 7 Tage
+415|Spiele nach Besuchen
+416|Gespielte Spiele
+417|Spiele: {n}
+418|Ausrüstung
+419|Geschlecht
+420|Allgemein
+421|Genre
+422|Geschenkkarten
+423|Geschenk
+424|Geschenk entfernt.
+425|Geschenk gespeichert.
+426|Geschenk gespeichert. Es öffnet sich {when}.
+427|Geschenk gespeichert. Es öffnet sich {when}. Import von Roblox: {n}.
+428|Geschenke
+429|Geben
+430|Star-Code vergeben
+431|Items geben und nehmen
+432|Item geben
+433|Gegeben.
+434|Gibt
+435|Asset {id} an {name} gegeben.
+436|Gruppe
+437|Gruppen-Audit-Log
+438|Gruppenkasse
+439|Gruppenkasse jetzt {robux}.
+440|Gruppen-ID
+441|Gruppen-ID (optional)
+442|Nur Gruppenmitglieder
+443|Gruppennamen haben 2 bis 50 Zeichen.
+444|Gruppe nicht gefunden.
+445|Nur Gruppe
+446|Gruppenauszahlungen
+447|Gruppenpinnwände
+448|Gruppe {id}
+449|Gruppen
+450|Gruppen nach Kasse
+451|Gruppen nach Mitgliedern
+452|Gruppen: {n}
+453|Haaraccessoire
+454|Missbrauchsmeldungen bearbeiten
+455|Belästigung
+456|Hat Premium
+457|Hat ein Passwort
+458|Hashes haben 32 Hex-Zeichen.
+459|Hut
+460|Kopf
+461|In Ordnung
+462|Heartbeat
+463|Zurückgehaltene Uploads erscheinen auf der Website als in Prüfung, bis sie freigegeben sind. Game-Server laden sie trotzdem.
+464|Ausblenden
+465|Log ausblenden
+466|Netzwerk-Audit-Zeilen ausblenden
+467|Höchster Preis
+468|Neue Uploads zur Prüfung zurückhalten
+469|Wie viele
+470|Wie viele Konten ihn einlösen können. Leer: unbegrenzt.
+471|Wie viele Ebenen von Meshes und Texturen ein Import verfolgt.
+472|Symbol
+473|ID
+474|ID oder Name
+475|Id, Benutzername, Anzeigename oder Discord
+476|Leerlauf
+477|Ruheanimation
+478|IDs oder Links
+479|Wenn es nicht auf der Seite ist
+480|Bild
+482|Identitätsbetrug
+483|Importieren
+484|Importieren ({n})
+485|Roblox-Assets importieren
+486|Roblox-Spiele importieren
+487|Roblox-Benutzer importieren
+488|Spiel importieren
+489|Von Roblox importieren
+490|Import gestartet. Items: {n}.
+491|Benutzer importieren
+492|Importierte Assets
+493|Von Roblox importiert
+494|Importiert, kein Passwort
+495|Importiert, nicht übernommen
+496|Wird importiert...
+497|Impressionen
+498|Im Spiel
+499|Inaktiv
+500|Unangemessene Inhalte
+501|Unangemessener Benutzername
+502|Unangemessene Inhalte
+503|Geschlossene Server einbeziehen
+504|Verwendete Meshes und Texturen einbeziehen
+505|Reserveprozesse einbeziehen
+506|Enthalten
+507|Instanzen
+508|Ungültiger Zugriffsschlüssel
+509|Inventar
+510|Item
+511|Artikel oder Spiel
+512|Item {id}
+513|Items
+514|Getragene Items
+515|Items nach Besitzern
+516|Items nach Verkäufen
+517|Verkaufte Items
+518|Inhalt und Item-Art werden die nächste Version des Geschenks (ein Gear kann sich in einen Hut öffnen). Wird importiert, falls es noch nicht auf der Seite ist, und bleibt versteckt, bis sich das Geschenk öffnet.
+519|JSON
+520|Job-ID
+521|Job-ID, Spiel, Place- oder Universe-ID
+522|Der Job läuft nicht.
+523|Job nicht gefunden.
+524|Jobs
+525|Erledigte Jobs
+526|Beigetreten
+527|Beitritt
+528|Spielen beitreten
+529|Gruppen beitreten
+530|Sprunganimation
+531|Roblox-Preis beibehalten
+532|Aktuelle Beschreibung behalten
+533|Aktuellen Namen behalten
+534|Suchbegriff
+535|Kicken
+536|Aus Spielen kicken
+537|Spieler kicken
+538|Gekickt.
+539|Art
+540|Sprache
+541|Verfallen
+542|Letzte
+543|Letzte 4 des Codes, Code- oder Benutzer-ID
+544|Letzte 4 des Codes, Notiz, Charge, Karten- oder Benutzer-ID
+545|Zuletzt gesehen
+546|Zuletzt genutzt
+547|Zuletzt geschrieben
+548|Letzte {n} Tage
+549|Launcher
+550|Launcher-Anticheat
+551|Linker Arm
+552|Linkes Bein
+553|Bibliothek
+554|Limited
+555|Limited U
+556|Nur Limiteds
+557|Zeilen
+558|Link
+559|Verknüpfte Discord-Konten: {n}
+560|Verknüpfte Konten: {n}
+561|Im Avatar-Shop listen
+562|Gelistet
+563|Gelistet.
+564|Angebot
+565|Angebote
+566|Angebote nach Typ
+567|Angebote: {n}
+568|Für Live-Roblox ist kein Login gesetzt, daher schlagen Assets fehl, die in der Wayback Machine fehlen. Setze ihn in den Einstellungen.
+569|Live-Roblox-Login
+570|Mehr laden
+571|Wird geladen...
+572|Ort
+573|Sperren
+574|Gruppe sperren
+575|{name} sperren? Mitglieder können sie erst nach dem Entsperren nutzen.
+576|Gesperrt
+577|Gesperrt.
+578|Log
+579|Log nicht gefunden.
+580|Anmelden
+581|Anmelden mit Discord
+582|Anmeldung
+583|Logs
+584|Logs: {n}
+585|Benutzer nachschlagen
+586|Niedrigster Preis
+587|Lua
+588|Erstellt
+589|Wartung
+590|Wartung endet
+591|Die Wartung ist an.
+592|Wartungsmeldung
+593|Promo-Code erstellen
+594|Promo-Codes erstellen und ändern
+595|Star-Codes erstellen und ausschalten
+596|Karte erstellen
+597|Karten erstellen
+598|Code erstellen
+599|Als aktuell setzen
+600|Geschenkkarten erstellen
+601|Promo-Code erstellen
+602|Star-Code erstellen
+603|Spielzeug-Codes erstellen
+604|Version {v} zur aktuellen Version machen? Dabei entsteht eine neue Version mit ihrem Inhalt.
+605|{n} Karten erstellen
+606|{n} Codes erstellen
+607|{version} zum aktuellen {product} machen? Launcher aktualisieren beim nächsten Start darauf.
+608|Männlich
+609|Admins und Rollen verwalten
+610|Thumbnail-Cache verwalten
+611|Als erledigt markieren
+612|Zum Entfernen markiert: {n}
+613|Als erledigt markiert.
+615|Max. Spieler
+616|Messgröße
+617|Mitglieder
+618|Mitgliedschaft
+619|Mitgliedschaften
+620|Speicher
+621|Mesh
+622|Mesh-Teil
+623|Nachricht
+624|Nachricht gesendet.
+625|Nachricht {id}
+626|Metro Dunkel
+627|Metro Hell
+628|Min.
+629|Fehlt
+630|Modell
+631|Modelle
+632|Moderieren
+633|Spiel moderieren
+634|Spiele moderieren
+635|Gruppe moderieren
+636|Gruppen moderieren
+637|{name} moderieren
+638|Moderiert
+639|Moderierte Konten
+640|Jetzt moderiert
+641|Moderation
+642|Moderation auf {name} angewendet.
+643|Moderationsverlauf
+644|Moderationslog
+645|Moderator
+646|Meiste Rophux
+647|Meiste verdiente Rophux
+648|Meiste ausgegebene Rophux
+649|Meiste Konten zuerst
+650|Meiste Chatnachrichten, 7 Tage
+651|Am häufigsten favorisiert
+652|Meiste Follower
+653|Meiste Freunde
+654|Meiste Items
+655|Meiste Spielrunden, 7 Tage
+656|Max. Renderprozesse
+657|Meiste Uploads
+658|Verschiebe die Admins dieser Rolle zuerst in eine andere Rolle.
+659|Name
+660|Ein Name ist erforderlich.
+661|Der Name ist zu lang.
+662|Name nach dem Öffnen
+663|Name oder Asset-ID
+664|Name oder Bundle-ID
+665|Name oder Gruppen-ID
+666|Name, Typ, Ersteller und Angebot bleiben, wie sie sind.
+667|Name, Universe-ID oder Place-ID
+668|Namen
+669|Halsaccessoire
+670|Nie
+671|Nie geändert.
+672|Neu
+673|Neues Bundle
+674|Neue Karten
+675|Neue Freundschaften
+676|Neue Spiele
+677|Neues Geschenk
+678|Neue Gruppen
+679|Neues Angebot
+680|Neues Passwort
+681|Neuer Beitrag
+682|Neue Rolle
+683|Neue Spielzeug-Codes
+684|Neue Version
+685|Neue Version aus
+686|Neue Version von
+687|Neu, 24 Stunden
+688|Neu, 30 Tage
+689|Neu, 7 Tage
+690|Neuestes Konto erstellt
+691|Neueste zuerst
+692|Neueste Benutzer
+693|News
+694|News-Beiträge
+695|Weiter
+696|Keine passenden Discord-Konten.
+697|Mit diesem Discord-Konto sind keine Konten verknüpft.
+698|Keine Admin-Aktionen aufgezeichnet.
+699|Keine Asset- oder Bundle-IDs gefunden.
+700|Keine passenden Assets.
+701|Keine passenden Bundles.
+702|Keine Karten.
+703|Keine Codes.
+704|Kein Inhalt.
+705|Noch keine Daten.
+706|Keine Details.
+707|Keine passenden Spiele.
+708|Keine Spiele.
+709|Noch keine Geschenke.
+710|Keine passenden Gruppen.
+711|Noch keine Importe.
+712|Noch keine Items.
+713|Keine Items.
+714|Keine Grenze
+715|Keine passenden Angebote.
+716|Keine Mitglieder.
+717|Keine Modell-IDs gefunden.
+718|Kein Moderationsverlauf.
+719|Keine offenen Meldungen.
+720|Kein Besitzer
+721|Keine Beiträge.
+722|Keine Promo-Codes.
+723|Gerade läuft keine Umdatierung.
+724|Keine Umdatierung seit dem Start des Admins.
+725|Keine Renderprozesse, der erste startet bei Bedarf.
+726|Kein Durchlauf mit dieser ID.
+727|Noch keine Durchläufe.
+728|Keine Server-Logs.
+729|Es laufen keine Server.
+730|Keine Star-Codes.
+731|Keine Abos.
+732|Kein solches Asset: {ids}
+733|Diesen Benutzer gibt es nicht.
+734|Kein Thumbnail.
+735|Keine Spielzeug-Codes.
+736|Keine Tauschgeschäfte.
+737|Keine Transaktionen.
+738|Noch keine Uploads.
+739|Kein Benutzer mit dieser ID.
+740|Keine passenden Benutzer.
+742|Solange sie aus ist, kann sie niemand einlösen.
+743|Niemand kann {code} einlösen, solange er aus ist.
+744|Solange {code} aus ist, kann ihn niemand nutzen.
+745|Noch niemand.
+746|Keine
+747|Keine laufen.
+748|Noch keine.
+749|Keine.
+750|Kein Admin.
+751|Gerade in keinem Spiel.
+752|In keiner Gruppe.
+753|Nicht verknüpft
+754|Nicht angemeldet.
+755|Nicht erreichbar
+756|Nicht registriert
+757|Läuft nicht
+758|Nicht festgelegt
+759|Nicht eingerichtet
+760|Notiz
+761|Notiz an den Benutzer
+762|Hier ist nichts.
+763|Nichts wartet auf Prüfung.
+764|Nichts Neues zu importieren.
+765|Nichts veröffentlicht.
+766|Nichts veröffentlicht.
+767|Noch nichts.
+768|Nichts.
+769|Benachrichtigungen
+770|Numerisch
+771|OK
+772|Aus
+773|Nicht im Verkauf
+774|Aus zeigt beim Bezahlen und Einlösen die Wartungsseite für Zahlungen.
+775|Aus: Codes können nicht eingegeben werden und niemand wird dafür bezahlt.
+776|Aus: Vergessene Passwörter können nicht über die Discord-Bestätigung zurückgesetzt werden.
+777|Aus: Promo-Codes können nicht eingelöst werden.
+778|Aus: Die Schaltfläche „Weiter mit Discord“ auf der Anmeldeseite funktioniert nicht mehr. Die Anmeldung mit Passwort bleibt unberührt.
+779|Aus: Spielzeug-Codes können nicht eingelöst werden.
+780|Anstößiges Item
+781|Versatz X
+782|Versatz Y
+783|Ältestes Konto
+784|Älteste zuerst
+785|An
+786|Im Verkauf
+787|Im Verkauf, {price}
+788|Auf der Website
+789|Eine oder mehrere, getrennt durch Leerzeichen oder Kommas.
+790|Eine pro Zeile. Game-Server lehnen Clients ab, deren Exe-Hash nicht gelistet ist.
+791|Ein Wort oder eine Wortgruppe pro Zeile. Zeilen, die mit # beginnen, sind Kommentare. Die Syntax wird oben in der Liste erklärt.
+792|Nur Zeilen mit
+793|Nur Besitzer können Besitzer ändern.
+794|Nur Benutzer {id}
+795|Offen
+796|Wieder öffnen
+797|Asset öffnen
+798|Geschenk jetzt öffnen
+799|In Discord öffnen
+800|In Authenticator-App öffnen
+801|Offene Jobs
+802|Jetzt öffnen
+803|Offene Wiederverkaufsangebote
+805|Geöffnet
+806|Wieder geöffnet.
+807|Wird geöffnet
+808|Das Geschenk wird geöffnet.
+809|Öffnet sich als
+810|Öffnet am
+811|Optional.
+812|Optional. Nicht eingelöste Karten funktionieren danach nicht mehr.
+813|Optional. Nicht eingelöste Codes funktionieren dann nicht mehr.
+814|Optionen
+815|Oder ein Katalog-Link
+816|Herkunft
+817|Sonstiges
+818|Gegenseite
+819|Outfit-ID
+820|Outfits
+821|Übersicht
+822|Besessene Exemplare
+823|Besitzer
+824|Benutzer-ID des Besitzers
+825|Besitzer
+826|PIN-Format
+827|Paket
+828|Seite {page} von {pages}
+829|Seiten
+830|Seiten mit je 120 Artikeln.
+831|Kostenpflichtig
+832|Bezahlter Zugang
+833|Panel-Zugriff
+834|Hose
+835|Begnadigen
+836|Diese Strafe aufheben? Der Benutzer erhält sofort wieder Zugriff.
+837|Begnadigt
+838|Begnadigt.
+839|Passwort
+840|Passwort für {name} geändert.
+841|Passwort mit Discord zurücksetzen
+842|Passwörter haben mindestens 8 Zeichen.
+843|Letzter Tag
+844|Letzte Woche
+845|Füge einen Link zu einer Roblox-Katalogsuche ein.
+846|Zahlungen
+847|Ausstehend
+848|Offene Freundschaftsanfragen
+849|Offene Beitrittsanfragen
+850|Wartet auf Prüfung
+851|Zeitraum
+852|Berechtigungen
+853|Berechtigungen: {n}
+854|Persönliche Daten
+855|Auswählen
+856|Alle auswählen
+857|Wähle ein Emote.
+858|Wähle eine andere Art, um sie beim Öffnen zu ändern, z. B. ein Gear, das sich in einen Hut öffnet.
+859|Wähle zwischen 1 und 200 Meldungen.
+860|Wähle, welche Art von Item die nächste Version ist.
+861|Ping
+862|Neigung
+863|Place
+864|Place-ID
+865|Place {id}
+866|Places
+867|Tarif
+868|Hat gespielt, 7 Tage
+869|Spieler
+870|Exe-MD5 des Players
+871|Spieler
+872|Spielt
+873|Spielen gerade
+874|Spielrunden
+875|Spielrunden, 24 Stunden
+876|Spielrunden, 7 Tage
+877|Spielrunden, letzte 14 Tage
+878|Plugin
+879|Port
+880|Veröffentlichen
+881|News veröffentlichen
+882|Beitrag nicht gefunden.
+883|Veröffentlicht
+884|Veröffentlicht.
+885|Einstellungen
+886|Einstellungen gespeichert.
+887|Premium
+888|Premium aus.
+889|Premium an.
+890|Premium seit {when}
+891|Premium-Abos
+892|Vorschau
+893|Zurück
+894|Frühere Namen
+895|Preis
+896|Preis (R$)
+897|Preis (absteigend)
+898|Preis (aufsteigend)
+899|Der Preis kann nicht negativ sein.
+900|Primär
+901|Privat
+902|Private Nachrichten
+903|Gesendete private Nachrichten
+904|Privater Server
+905|Private Server
+906|Prozess
+907|Prozesse
+908|Produkt-ID
+909|Produktkäufe
+910|Produktumsatz
+911|Vulgäre Sprache
+912|Profil
+913|Promo-Code {code} erstellt.
+914|Promo-Codes
+915|Öffentlich
+916|Client-Builds veröffentlichen
+917|Auch ohne Änderungen veröffentlichen
+918|Veröffentlichungsjobs
+919|Veröffentlicht
+920|Veröffentlichen aus Studio
+921|Benutzer bestrafen und begnadigen
+922|{name} bestrafen
+923|Strafen
+924|Strafen nach Typ
+925|Strafen, 7 Tage
+926|Käufe
+927|Käufe mit einem Star-Code zahlen dem Creator {pct} des Preises als Roblox-Guthaben, zusätzlich zu dem, was der Käufer bekommt.
+928|Käufe, 24 Stunden
+929|Bereinigt {when}
+930|Wird bereinigt {when}
+931|In den Verkauf
+932|Exemplare zum Weiterverkauf anbieten.
+933|QR-Code für deine Authenticator-App
+934|Warteschlange
+935|In Warteschlange
+936|Rang
+937|Bewertung
+938|Neu rendern
+939|Neu rendern ({n})
+940|Gelesen von
+941|Dienst-Logs lesen
+943|Bereit
+944|Drohungen im echten Leben
+945|Grund
+946|Grund: {reason}
+947|Empfänger
+948|Empfänger gibt
+949|Letzte Admin-Aktionen
+950|Letzte Fehler: {n}
+951|Kürzlich veröffentlicht
+952|Kürzlich aktualisiert
+953|Wiederkehrende Auszahlungen
+954|Eingelöst
+955|Eingelöst von
+956|{code} eingelöst
+957|Roblox-Karten einlösen
+958|Neu zeichnen
+959|Emote-Thumbnails neu zeichnen
+960|Verweistiefe
+961|Aktualisieren
+962|Ablehnen
+963|Abgelehnt
+964|Abgelehnt.
+965|Beziehungen
+966|Übrig
+967|Erinnerung
+968|Entfernen
+969|Admin entfernen
+970|Geschenk entfernen
+971|Entfernt
+972|{badge} entfernt.
+973|Entfernt.
+974|Assets umbenennen, ausblenden und zurücksetzen
+975|Render-Arbiter
+976|Größe des Render-Cache
+977|Rendern fehlgeschlagen.
+978|Render-Worker bereit: {ready} von {all}. Offene Jobs: {jobs}
+979|Neu gerendert.
+980|Rendering
+981|Wird gerendert...
+982|Verworfene Renders: {n}.
+983|Laufende Renders
+984|Verlängerung
+985|Verlängerungen bestehender Abos laufen weiter.
+986|Verlängert sich
+987|Den Inhalt von Version {v} durch {file} ersetzen? Die alten Versionen bleiben erhalten und können wiederhergestellt werden.
+988|Meldung {id}
+989|Gemeldet
+990|Meldungen bestrafen niemanden von selbst. Öffne den Benutzer, um ihn zu bestrafen, und markiere die Meldung dann als erledigt.
+991|Anfrage fehlgeschlagen ({status}).
+992|Wiederverkauf
+993|Wiederverkaufsangebote
+994|Wiederverkaufskäufe
+995|Wiederverkaufsvolumen
+996|Wiederverkäufer
+997|Zurücksetzen
+998|2FA zurücksetzen
+999|Bestätigung in zwei Schritten zurücksetzen
+1000|Erledigt
+1001|Neu starten
+1002|Dienste neu starten
+1003|{name} neu starten
+1004|{name} neu starten? Anfragen daran schlagen ein paar Sekunden lang fehl.
+1005|Ein Neustart des Arbiters stoppt auch alle laufenden Game-Server.
+1006|{name} wird neu gestartet.
+1007|Ergebnis
+1008|Jetzt erneut versuchen
+1009|Neuer Versuch: {error}
+1010|Umsatz
+1011|Zurücksetzen
+1012|Zurückgesetzt.
+1013|Prüfung
+1014|Assets prüfen
+1015|Prüfeinstellungen
+1016|Benutzeranzeigen prüfen
+1017|Geprüft von
+1018|Asset-Links umschreiben wie beim Hochladen
+1019|Rechter Arm
+1020|Rechtes Bein
+1021|Risiko {score} von {max}
+1022|Roblox
+1023|Roblox-Spiel
+1024|Roblox-Import
+1025|Roblox-Item
+1026|Roblox-Item (importiert)
+1027|Name des Roblox-Items
+1028|Roblox-Scraper
+1029|Roblox-Benutzer
+1030|Rolle
+1031|Rolle nicht gefunden.
+1032|Rollen
+1033|Roblox-Guthaben ($)
+1034|Roblox Dunkel
+1035|Roblox Hell
+1036|Roblox-Abzeichen
+1037|Rophux
+1038|Von Admins hinzugefügte Rophux
+1039|Mit Verkäufen verdiente Rophux
+1040|Vergebene Rophux
+1041|Rophux bei Gruppen
+1042|Rophux bei Benutzern
+1043|Rophux im Umlauf
+1044|Von Admins entfernte Rophux
+1045|Ausgegebene Rophux
+1046|Zeilen pro Seite
+1047|Ausführen
+1048|Laufanimation
+1049|Skript ausführen
+1050|Skript auf {job} ausführen
+1051|Skripte auf Game-Servern ausführen
+1052|Läuft
+1053|Laufende Server
+1054|Läuft seit
+1055|Laufend: {servers}. Spielend: {players}
+1056|Verkauf
+1057|Verkäufe
+1058|Gleiche Art wie das Geschenk
+1059|Speichern
+1060|Flags speichern
+1061|Geschenk speichern
+1062|Preis speichern
+1063|Speichere diese Codes jetzt: Sie werden nicht gespeichert und können nicht erneut angezeigt werden.
+1064|{file} speichern? Clients übernehmen das beim nächsten Start, Game-Server bei ihrem nächsten Start.
+1065|Gespeichert {when}
+1066|Gespeichert, Emote-Thumbnails werden neu gerendert.
+1067|Gespeichert.
+1068|Gespeichert. Ab jetzt gestartete Game-Server nutzen die neue Liste.
+1069|Gespeichert. Der Filter lädt die Liste selbst neu.
+1070|Gespeichert. Die Website übernimmt das innerhalb weniger Sekunden.
+1071|Betrug
+1072|Durchsuchen
+1073|Scanne diesen QR-Code mit deiner Authenticator-App oder füge den Schlüssel von Hand hinzu und gib dann den angezeigten Code ein.
+1074|Durchläufe
+1075|Geplant
+1076|Den Roblox-Katalog durchsuchen
+1078|Skript
+1079|Suchen
+1080|Details, Pfade und Namen durchsuchen
+1081|Flags durchsuchen
+1082|Suchen in
+1083|Bereiche
+1084|Assets ansehen
+1085|Deployments ansehen
+1086|Flags ansehen
+1087|Game-Server ansehen
+1088|Spiele ansehen
+1089|Geschenkkarten ansehen
+1090|Gruppen ansehen
+1091|Angebote ansehen
+1092|Promo-Codes ansehen
+1093|Dienste ansehen
+1094|Star-Codes ansehen
+1095|Statistiken ansehen
+1096|Audit-Log ansehen
+1097|Übersicht ansehen
+1098|Spielzeug-Codes ansehen
+1099|Transaktionen und Tauschgeschäfte ansehen
+1100|Verkäufer
+1101|Limiteds verkaufen
+1102|Senden
+1103|Systemnachricht senden
+1104|Systemnachrichten senden
+1105|Absender
+1106|Absender gibt
+1107|Zurück in die Prüfung geschickt.
+1108|Seriennummer
+1109|Server-Log
+1110|Server-Logs
+1111|Server heruntergefahren.
+1112|Server
+1113|Server nach Art
+1114|Aus Servern gekickt: {n}.
+1115|Heruntergefahrene Server: {n}.
+1116|Gestartete Server
+1117|Server: {n}
+1118|Dienst
+1119|Dienst nicht verfügbar.
+1120|Dienste
+1121|Gesetzt
+1122|Lege eine Öffnungszeit fest.
+1123|Setze sie, damit stattdessen eine Gruppe hier das Spiel besitzt.
+1124|Passwort setzen
+1125|Passwörter setzen und Konten übernehmen
+1126|Einrichten
+1127|Gesetzt, gib einen neuen Wert ein, um ihn zu ersetzen
+1128|Einstellungen
+1129|Shirt
+1130|Schulteraccessoire
+1131|Ruf
+1132|Ruf gelöscht.
+1133|Alle anzeigen
+1134|Mehr anzeigen
+1135|Aktionen zu {type} {id}.
+1136|Wird oben auf jeder Seite als Leiste gezeigt, solange gesetzt.
+1137|Angezeigt: {n}
+1138|Zeigt einen Countdown auf der Wartungsseite.
+1139|Zeigt die Emote-Thumbnail-Kamera auf der Rendering-Seite.
+1140|Herunterfahren
+1141|Alle herunterfahren
+1142|Alle Server herunterfahren
+1143|Alle Server von {name} herunterfahren? Spieler sehen die Herunterfahren-Meldung des Entwicklers.
+1144|Server herunterfahren
+1145|Server herunterfahren und Spieler kicken
+1146|Diesen Server herunterfahren? Spieler darauf: {n}.
+1147|Anmelden
+1148|Melde dich zuerst auf der Website an, das Panel nutzt diese Sitzung.
+1149|Registrierungen
+1150|Registrierungen, letzte 14 Tage
+1151|Registrieren
+1152|Seit
+1153|Einmal-Codes, in Chargen erstellt, wie die in einer Spielzeugpackung. Jeder Code einer Charge gibt dieselben Rophux und Artikel.
+1154|Website
+1155|Website-Hinweis
+1156|Website-Flags
+1157|Website-Design
+1158|Größe
+1159|Wayback Machine überspringen
+1160|Soziales
+1161|Verkauft
+1162|Sortieren
+1163|Quelltext
+1164|Spam
+1165|Reserve-Game-Server-Prozesse
+1166|Reserveprozess
+1167|Ausgegeben
+1168|Gesponserte Spielkampagnen
+1169|Star-Code {code} erstellt.
+1170|Star-Codes
+1171|Startplace
+1172|Gestartet
+1173|Startet
+1174|Status
+1175|Statistiken
+1176|Status
+1177|Bestand
+1178|Stoppen
+1179|Aufhören nach
+1180|Shop
+1181|Gespeichert als Asset {id}.
+1182|Studio
+1183|Betreff
+1184|Betreff und Text sind erforderlich.
+1185|Betreff und Nachricht sind erforderlich.
+1186|Support
+1187|Fluchen oder Inhalte für Erwachsene
+1188|Schwimmanimation
+1189|System
+1190|Systemnachrichten
+1191|T-Shirt
+1192|Tabelle
+1193|Nehmen
+1194|Item nehmen
+1195|Aus dem Verkauf nehmen
+1196|{name} den Panel-Zugriff entziehen?
+1197|{name} das Item {item} wegnehmen?
+1198|Genommen.
+1199|Ziel
+1200|Team Create
+1201|Team Test
+1202|Test
+1203|Text
+1204|Der Text ist zu lang.
+1205|Textur
+1206|Texturen
+1207|Der Code stimmt nicht.
+1209|Dieser Name ist vergeben.
+1210|Dieser Dienst kann nicht von hier neu gestartet werden.
+1211|Dieser Benutzer existiert nicht.
+1212|Das 3D-Rendering dauert zu lange.
+1213|Der Info-Text.
+1214|Die Wayback Machine ist nicht erreichbar. Importe nutzen Live-Roblox, bis sie wieder da ist.
+1215|Das Geschenk und seine nächste Version müssen verschiedene Items sein.
+1216|Der Job stoppt nach dem aktuellen Item.
+1217|Der niedrigste Preis liegt über dem höchsten.
+1218|Die Nachricht ist zu lang.
+1219|Die Besitzer-Rolle kann nicht geändert werden.
+1220|Die Besitzer-Rolle kann nicht gelöscht werden.
+1221|Das Panel konnte den Server nicht erreichen.
+1222|Das Panel ist aus diesem Netzwerk nicht erreichbar.
+1223|Das Panel braucht einen Code aus einer Authenticator-App. Richte eine ein, um weiterzumachen.
+1224|Das Panel braucht mindestens einen Besitzer.
+1225|Das Rendern dauert zu lange, es erscheint, sobald es fertig ist.
+1226|Der Durchlauf läuft nicht.
+1227|Der Server hat es nicht ausgeführt.
+1228|Der Server hat es ausgeführt.
+1229|Die Spielzeugreihe, ein Gewinnspiel ...
+1230|Das Universe existiert nicht.
+1231|Der Benutzer hat dieses Exemplar nicht.
+1232|Design
+1233|Standard des Designs
+1234|Dieses Konto ist kein Admin.
+1235|Diese Gruppe ist gesperrt.
+1236|Dieses Bild konnte nicht geladen werden.
+1237|Dieses Item hat kein 3D-Rendering.
+1238|Dieser Durchlauf wurde schon geprüft.
+1239|Threads
+1240|Thumbnail
+1241|Thumbnail-Cache
+1242|Zeitraum
+1243|Bis
+1244|Heute: {n}
+1245|Zu viele falsche Codes, versuch es in ein paar Minuten noch mal.
+1246|Zu neu
+1247|Toplisten
+1248|Torso
+1249|Gesamt {n}
+1250|Summen
+1251|Spielzeug-Code-Charge
+1252|Spielzeug-Codes
+1253|Tauschgeschäfte
+1254|Tauschgeschäfte nach Status
+1255|Tauschen
+1256|Transaktionen
+1257|Transaktionen nach Typ
+1258|Wahr
+1259|Erneut versuchen
+1260|Charge ausschalten
+1261|Karte ausschalten
+1262|Geschenkkarten ausschalten
+1263|Wartung einschalten? Alle außer diesem Panel verlieren den Zugriff auf die Website.
+1264|Ausschalten
+1265|Alle unbenutzten Karten der Charge {batch} ausschalten?
+1266|Alle ungenutzten Codes dieser Charge ausschalten?
+1267|Einschalten
+1268|Promo-Code ausschalten
+1269|Star-Code ausschalten
+1270|Spielzeug-Codes ausschalten
+1271|Ausgeschaltet.
+1272|Eingeschaltet.
+1273|Bestätigung in zwei Schritten
+1274|Bestätigung in zwei Schritten ist schon eingerichtet.
+1275|Bestätigung in zwei Schritten ist erforderlich.
+1276|Typ
+1277|Typ {id}
+1278|Typen
+1279|Unverändert
+1280|Nicht übernommen
+1281|Unter 13
+1282|Universe-ID
+1283|Unbekannt
+1284|Unbekannte Akzentfarbe.
+1285|Unbekannte Uhr.
+1286|Unbekannte Dichte.
+1287|Unbekannte Sprache.
+1288|Unbekanntes Produkt.
+1289|Unbekannte Rolle.
+1290|Unbekannter Dienst.
+1291|Unbekannte Einstellung.
+1292|Unbekannter Status.
+1293|Unbekanntes Design.
+1294|Entlisten
+1295|{name} entlisten? Besitzer behalten es und das Asset bleibt gespeichert.
+1296|Nicht gelistet
+1297|Entlistet.
+1298|Entsperren
+1299|Entsperrt.
+1300|Nur ungespeicherte Änderungen
+1301|Ungespeichert: {added} hinzugefügt, {changed} geändert, {removed} entfernt.
+1302|Unbenutzt
+1303|Bis zu 1000 auf einmal.
+1304|Bis zu {n} Artikel.
+1305|Aktualisiert
+1306|Aktualisiert {when}
+1307|Hochladen
+1308|Build hochladen
+1309|Datei hochladen
+1310|Hochladen und veröffentlichen
+1311|Assets hochladen
+1312|Neue Version hochladen
+1313|Lade den Build als .zip hoch.
+1314|Hochgeladen
+1315|Hochgeladene Datei
+1316|Hier hochgeladen
+1317|Hochgeladen, wird veröffentlicht.
+1318|Lädt hoch {p}%
+1319|Uploads
+1320|Uploads und neue Spiele
+1321|Uploads, 24 Stunden
+1322|Likes
+1324|Name und Beschreibung des Roblox-Items verwenden, wenn diese leer sind
+1325|Aufgebraucht
+1326|Bisher {n}-mal benutzt. Leer: unbegrenzt.
+1327|Benutzer
+1328|Benutzeranzeigen
+1329|Benutzeranzeigen in der Prüfung: {n}
+1330|Der Benutzer besitzt es schon.
+1331|Benutzer-ID
+1332|Benutzer-ID.
+1333|Benutzerimport gestartet.
+1334|Benutzersuche
+1335|Benutzer {id}
+1336|Benutzername
+1337|Benutzernamensänderungen
+1338|Verlauf der Benutzernamen
+1339|Benutzername, ID oder Link
+1340|Benutzernamen haben 3 bis 20 Buchstaben und Ziffern mit höchstens einem Unterstrich in der Mitte.
+1341|Benutzer
+1342|Benutzer nach Alter
+1343|Benutzer nach Geschlecht
+1344|Benutzer nach Sprache
+1345|Benutzer nach Website-Design
+1346|Benutzer: {n}
+1347|Verwendet
+1348|Wert
+1349|Version
+1350|Version {n}
+1351|Version {v} ist jetzt aktuell.
+1352|Versionen
+1353|Ansehen
+1354|Besuche
+1355|Besuche: {n}
+1356|Hüftaccessoire
+1357|Warte, bis der Durchlauf fertig ist.
+1358|Wartet
+1359|Wartet auf Prüfung
+1360|Gehanimation
+1361|Pinnwand
+1362|Pinnwandbeiträge
+1363|Verwarnung
+1365|Wayback-Snapshot
+1366|Trägt
+1367|Tragen es
+1368|Website
+1369|Wann
+1370|Für wen sie sind, ein Gewinnspiel ...
+1371|Ganze Nachricht ausgeblendet
+1372|WinAero Dunkel
+1373|WinAero Hell
+1374|Wert
+1375|Falsche Altersfreigabe
+1376|Gieren
+1377|Jahr oder Zeitstempel, den der Importer sucht (2021 = letzte Aufnahme bis Ende 2021).
+1378|Du kannst dich nicht selbst moderieren.
+1379|Du kannst keine Rolle mit Berechtigungen ändern, die du nicht hast.
+1380|Du kannst keine Teammitglieder mit gleichem oder höherem Zugang ändern.
+1381|Du kannst deinen eigenen Zugang nicht ändern.
+1382|Du kannst keine Bundles erstellen.
+1383|Du kannst dich nicht selbst deaktivieren.
+1384|Du kannst keine Berechtigungen vergeben, die du nicht hast.
+1385|Du kannst dich nicht selbst entfernen.
+1386|Dazu hast du keine Berechtigung.
+1387|Du darfst nicht von Roblox importieren.
+1388|Du wurdest von einem Moderator gekickt.
+1389|Deine Ortszeit. Eine Zeit in der Vergangenheit öffnet es sofort.
+1390|Deine Ortszeit. Das Geschenk geht beim Öffnen aus dem Verkauf.
+1391|Zoom
+1392|und {n} weitere
+1393|automatisch
+1394|von {id}
+1395|Spiel {name}
+1396|Meldung im Spiel ohne Sitzung, die ID des Meldenden stammt vom Client
+1397|rbxm oder rbxmx.
+1398|rbxm, rbxmx, mesh, png, jpg oder ogg
+1399|eingelöst
+1400|bis {when}
+1401|nicht bestätigt
+1402|Benutzer {name}
+1403|du
+1404|{from} wird zu {to}
+1405|{from}-{to} von {total}
+1406|{gift} bekommt sofort seine neue Version, für alle, die es besitzen oder tragen, und geht aus dem Verkauf. Das lässt sich nicht rückgängig machen.
+1407|{gift} behält seine aktuelle Version, und die neue ist nicht mehr versteckt.
+1408|{kind}, {size}
+1409|{name} ist nicht mehr im Verkauf.
+1410|{name} ist im Verkauf.
+1411|{name} richtet beim nächsten Besuch einen neuen Authenticator ein.
+1412|{n} Zeilen
+1413|{n} aus
+1414|{n} ausgewählt
+1415|{n} Meldungen
+1416|{ok} von {all} in Ordnung
+1417|{shown} von {total}
+1418|{size}, geschrieben {when}
+1419|{version} ist aktuell.
+1|(kein solcher Benutzer)
+318|Bild hier ablegen, einfügen oder klicken, um eine Datei zu wählen.
+352|Jede Seite des Panels trägt die Benutzer-ID des ansehenden Admins in einem unsichtbaren Muster. Lege einen Screenshot oder einen Ausschnitt davon (mindestens 30 x 30 px) ab, um sie auszulesen.
+390|Gefunden in
+481|Bildmaßstab
+614|Übereinstimmung
+741|Kein Wasserzeichen in diesem {w} x {h} Bild gefunden. Sehr kleine Ausschnitte von Text sowie stark komprimierte oder verkleinerte Bilder können es verlieren; nimm die größte, am wenigsten bearbeitete Kopie, die du hast.
+804|Benutzer öffnen
+942|Wasserzeichen wird gelesen...
+1077|Screenshot
+1208|Die Datei konnte nicht als Bild gelesen werden.
+1323|Nutzbare Fläche
+1364|Wasserzeichen

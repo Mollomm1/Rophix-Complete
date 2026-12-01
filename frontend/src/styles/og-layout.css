@@ -1,0 +1,447 @@
+/* OG layout components (components/og). Values from the 2016 ECS react-jss styles. */
+
+/* the site wraps everything in .gotham-font, whose "div" and "h2" rules (0,1,1) beat single-class rules:
+   reset our trees to Source Sans with bootstrap 5 body metrics, like the ECS site had */
+body.og-theme .og-navbar-wrapper,
+body.og-theme .og-navbar-wrapper *,
+body.og-theme .og-footer,
+body.og-theme .og-footer * {
+    font-family: "Source Sans Pro", Arial, Helvetica, sans-serif;
+}
+
+body.og-theme .og-navbar-wrapper,
+body.og-theme .og-footer {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: normal;
+}
+
+body.og-theme .og-footer * { line-height: normal; }
+
+body.og-theme .og-navbar-wrapper div,
+body.og-theme .og-footer div {
+    font-size: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+}
+
+body.og-theme .og-footer h2.og-footer-link-h {
+    font-size: 21px;
+    font-weight: 300;
+    line-height: normal;
+    margin: 0 0 .5rem;
+}
+
+.og-navbar-wrapper {
+    font-family: "Source Sans Pro", Arial, Helvetica, sans-serif;
+}
+
+/* ---- top bar ---- */
+.og-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1030;
+    height: 40px;
+    background-color: #0074bd;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+}
+
+.og-nav-left {
+    display: flex;
+    align-items: center;
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.og-menu-btn {
+    cursor: pointer;
+    margin-right: 8px;
+    flex: none;
+}
+
+.og-logo-link {
+    display: block;
+    flex: none;
+    margin-right: 24px;
+}
+
+.og-logo {
+    display: block;
+    width: 118px;
+    height: 32px;
+    background: url(../assets/images/og/rophix_logo_og.png) no-repeat 0 50% / contain;
+}
+
+.og-logo-r {
+    display: block;
+    width: 30px;
+    height: 30px;
+    background: url(../assets/images/og/rophix_r_og.png) no-repeat 0 0 / contain;
+}
+
+.og-links {
+    display: flex;
+    flex: none;
+}
+
+.og-link,
+.og-link:link,
+.og-link:visited {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 400;
+    text-decoration: none;
+    padding: 4px 8px;
+    margin-right: 2rem;
+    border-radius: 4px;
+}
+
+.og-link:hover,
+.og-link:focus {
+    color: #fff;
+    text-decoration: none;
+    background: rgba(25, 25, 25, .1);
+}
+
+@media (max-width: 1300px) { .og-link { margin-right: 1.25rem; } }
+@media (max-width: 1175px) { .og-link { margin-right: .5rem; } }
+
+/* ---- search ---- */
+.og-search {
+    position: relative;
+    flex: 0 1 420px;
+    min-width: 140px;
+    margin: 0 12px 0 0;
+}
+
+.og-search-box {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #c3c3c3;
+    border-radius: 2px;
+    height: 28px;
+    padding: 0 2px 0 6px;
+}
+
+.og-search-input {
+    flex: 1;
+    border: 0;
+    outline: 0;
+    font-size: 14px;
+    color: #343434;
+    background: transparent;
+    min-width: 0;
+}
+
+.og-search-btn {
+    border: 0;
+    background: none;
+    padding: 0;
+    height: 26px;
+    width: 26px;
+    overflow: hidden;
+}
+
+.og-search-suggest {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 29px;
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, .15);
+    border-radius: 3px;
+    box-shadow: 0 -5px 20px rgba(25, 25, 25, .15);
+    z-index: 1040;
+}
+
+.og-search-entry,
+.og-search-entry:link,
+.og-search-entry:visited {
+    display: block;
+    padding: .5rem 15px;
+    font-size: 16px;
+    color: #343434;
+    text-decoration: none;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.og-search-entry:hover {
+    color: #343434;
+    text-decoration: none;
+    box-shadow: 4px 0 0 0 #00a2ff inset;
+}
+
+/* ---- right side ---- */
+.og-right {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex: none;
+}
+
+.og-right-item,
+.og-right-item:link,
+.og-right-item:visited {
+    display: flex;
+    align-items: center;
+    color: #fff;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.og-right-item:hover { color: #fff; text-decoration: none; }
+
+.og-right-text {
+    font-size: 16px;
+    margin: 0 10px 0 5px;
+    white-space: nowrap;
+}
+
+.og-right-link,
+.og-right-link:link,
+.og-right-link:visited {
+    color: #fff;
+    font-size: 16px;
+    padding: 4px 8px;
+    margin-left: 8px;
+    border-radius: 4px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.og-right-link:hover {
+    color: #fff;
+    text-decoration: none;
+    background: rgba(25, 25, 25, .1);
+}
+
+.og-dropdown {
+    position: absolute;
+    top: 38px;
+    right: 0;
+    width: 125px;
+    background: #fff;
+    box-shadow: 0 -5px 20px rgba(25, 25, 25, .15);
+    user-select: none;
+    z-index: 1040;
+}
+
+.og-dropdown-item,
+.og-dropdown-item:link,
+.og-dropdown-item:visited {
+    display: block;
+    padding: 10px;
+    font-size: 16px;
+    color: #343a40;
+    text-decoration: none;
+    border-left: 4px solid transparent;
+}
+
+.og-dropdown-item:hover {
+    background: #eaeaea;
+    border-left-color: #0074bd;
+    color: #343a40;
+    text-decoration: none;
+}
+
+/* ---- sidebar ---- */
+.og-sidebar {
+    position: fixed;
+    top: 40px;
+    left: 0;
+    bottom: 0;
+    width: 175px;
+    z-index: 1020;
+    background: #f2f2f2;
+    padding: 0 10px;
+    overflow-y: auto;
+}
+
+.og-side-username {
+    font-size: 18px;
+    color: #1e1e1f;
+    padding-top: 8px;
+    padding-bottom: 5px;
+    margin: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.og-side-divider {
+    border-bottom: 2px solid #c3c3c3;
+    height: 2px;
+    width: 100%;
+}
+
+.og-side-entry,
+.og-side-entry:link,
+.og-side-entry:visited {
+    display: flex;
+    align-items: center;
+    padding-top: 5px;
+    color: #1e1e1f;
+    text-decoration: none;
+}
+
+.og-side-entry:hover { color: #00a2ff; text-decoration: none; }
+.og-side-entry.og-hover-green:hover { color: #02b757; }
+.og-side-entry.og-hover-orange:hover { color: #f68802; }
+
+.og-side-name {
+    font-size: 16px;
+    margin-left: 4px;
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.og-side-count {
+    background: #01a2fd;
+    color: #fff;
+    border-radius: 10px;
+    padding: 2px 7px;
+    font-size: 12px;
+}
+
+.og-upgrade,
+.og-upgrade:link,
+.og-upgrade:visited {
+    display: block;
+    margin-top: 10px;
+    background: #01a2fd;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    text-align: center;
+    padding: 8px 0;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.og-upgrade:hover { background: #3ab8ff; color: #fff; text-decoration: none; }
+
+/* ---- 2016 nav sprite (2 cols: idle / hover) ---- */
+.og-icon {
+    background-image: url(../assets/images/og/navigation_02012016.svg);
+    background-repeat: no-repeat;
+    width: 28px;
+    height: 28px;
+    display: inline-block;
+    vertical-align: middle;
+    flex: none;
+}
+
+.og-icon-menu { background-position: -28px 0; }
+.og-icon-robux { background-position: -28px -28px; }
+.og-icon-settings { background-position: -28px -84px; }
+.og-icon-search { background-position: 0 -112px; }
+.og-icon-home { background-position: 0 -140px; }
+.og-icon-profile { background-position: 0 -168px; }
+.og-icon-message { background-position: 0 -196px; }
+.og-icon-friends { background-position: 0 -224px; }
+.og-icon-character { background-position: 0 -252px; }
+.og-icon-inventory { background-position: 0 -280px; }
+.og-icon-trade { background-position: 0 -308px; }
+.og-icon-group { background-position: 0 -336px; }
+.og-icon-blog { background-position: 0 -392px; }
+
+.og-side-entry:hover .og-icon-home { background-position: -28px -140px; }
+.og-side-entry:hover .og-icon-profile { background-position: -28px -168px; }
+.og-side-entry:hover .og-icon-message { background-position: -28px -196px; }
+.og-side-entry:hover .og-icon-friends { background-position: -28px -224px; }
+.og-side-entry:hover .og-icon-character { background-position: -28px -252px; }
+.og-side-entry:hover .og-icon-inventory { background-position: -28px -280px; }
+.og-side-entry:hover .og-icon-trade { background-position: -28px -308px; }
+.og-side-entry:hover .og-icon-group { background-position: -28px -336px; }
+.og-side-entry:hover .og-icon-blog { background-position: -28px -392px; }
+.og-search-btn:hover .og-icon-search { background-position: -28px -112px; }
+
+/* ---- footer: bootstrap 5 container / row / col-2 as the ECS footer used them ---- */
+.og-footer {
+    background: #fff;
+    font-family: "Source Sans Pro", Arial, Helvetica, sans-serif;
+    text-align: left;
+}
+
+.og-footer-container {
+    width: 100%;
+    margin: 1.5rem auto 0;
+    padding: 5px .75rem 20px;
+}
+/* bootstrap 5 container widths, capped at 970 like the ECS globals.css "html div.container" */
+@media (min-width: 576px) { .og-footer-container { max-width: 540px; } }
+@media (min-width: 768px) { .og-footer-container { max-width: 720px; } }
+@media (min-width: 992px) { .og-footer-container { max-width: 970px; } }
+
+.og-footer-row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -.75rem;
+}
+
+.og-footer-col {
+    flex: 0 0 auto;
+    width: 16.66666667%;
+    padding: 0 .75rem;
+    margin-bottom: .5rem;
+}
+
+.og-footer-legal {
+    flex: 0 0 auto;
+    width: 100%;
+    padding: 0 .75rem;
+}
+@media (min-width: 992px) {
+    .og-footer-legal { width: 83.33333333%; margin-left: 8.33333333%; }
+}
+
+.og-footer-link-h {
+    margin: 0 0 .5rem;
+    line-height: 1.2;
+    text-align: center;
+    font-size: 21px;
+    font-weight: 300;
+    color: #b8b8b8;
+}
+
+.og-footer-link,
+.og-footer-link:link,
+.og-footer-link:visited {
+    color: #b8b8b8;
+    font-size: 21px;
+    font-weight: 300;
+    text-decoration: none;
+}
+
+.og-footer-link:hover { color: #191919; text-decoration: none; }
+
+.og-footer-text {
+    color: #b8b8b8;
+    font-size: 12px;
+    font-weight: 400;
+    margin: 0 0 1rem;
+}
+
+body.og-theme .og-footer .og-footer-text a,
+body.og-theme .og-footer .og-footer-text a:hover { color: #0055b3; text-decoration: none; }
+
+/* page sits under the 40px bar; like the 2016 site it stays centered and the sidebar uses the left gutter */
+body.og-theme .container-main { margin-top: 40px; }
+@media (max-width: 991px) { body.og-theme .container-main { margin-top: 40px; } }
+body.og-theme .container-footer,
+body.og-theme .container-footer.light-theme { background: #fff; }
+
+/* 2016 pages were plain white, not the light theme grey */
+body.og-theme,
+body.og-theme .content,
+body.og-theme .container-main { background-color: #fff; }

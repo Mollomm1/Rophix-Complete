@@ -1,0 +1,17 @@
+{
+	"DFFlagRbxFormatMultiByteSizeFix": true,
+	"DFStringHttpInfluxDatabase": "roblox_bootstrapper",
+	"FFlagBootstrapperTryAsset": true,
+	"FFlagMacBootstrapperCanRunRecovery": true,
+	"FFlagMacBootstrapperFixRelaunchClientFromDock": true,
+	"FFlagMacBootstrapperPreserveBaseUrlPort": true,
+	"FFlagMOBLUAPP2991": true,
+	"FFlagRemoveDepracatedSetFrontProcessCalls": true,
+	"FFlagRobloxApplicationDeployedByChannel": true,
+	"FFlagWindowsBootstrapperCanRunRecovery": true,
+	"FIntBootstrapper64BitStudioPercentage": 5,
+	"FIntBootstrapperLaunchBehaviorABTest": 3,
+	"FIntInfluxReportExceptionPermyriad": 0,
+	"InfluxInstallHundredthsPercentage": 0,
+	"UseCdn": true
+}

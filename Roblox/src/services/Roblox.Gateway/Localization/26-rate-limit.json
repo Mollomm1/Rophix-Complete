@@ -1,0 +1,42 @@
+{
+ "_locales": [
+  "es_es",
+  "fr_fr",
+  "de_de",
+  "pt_br",
+  "it_it",
+  "ko_kr",
+  "ja_jp",
+  "zh_cn",
+  "zh_tw",
+  "id_id",
+  "tr_tr",
+  "th_th",
+  "pl_pl",
+  "vi_vn",
+  "ru_ru",
+  "sk_sk",
+  "ro_ro",
+  "mt_mt"
+ ],
+ "Too many requests, try again in {0} seconds.": [
+  "Demasiadas solicitudes. Vuelve a intentarlo en {0} segundos.",
+  "Trop de requêtes. Réessaie dans {0} secondes.",
+  "Zu viele Anfragen. Versuche es in {0} Sekunden erneut.",
+  "Muitas solicitações. Tente novamente em {0} segundos.",
+  "Troppe richieste. Riprova tra {0} secondi.",
+  "요청이 너무 많아요. {0}초 후에 다시 시도하세요.",
+  "リクエストが多すぎます。{0}秒後にもう一度お試しください。",
+  "请求过多。请在 {0} 秒后重试。",
+  "請求過多。請在 {0} 秒後重試。",
+  "Terlalu banyak permintaan. Coba lagi dalam {0} detik.",
+  "Çok fazla istek. {0} saniye sonra tekrar dene.",
+  "มีคำขอมากเกินไป โปรดลองอีกครั้งใน {0} วินาที",
+  "Zbyt wiele żądań. Spróbuj ponownie za {0} s.",
+  "Quá nhiều yêu cầu. Hãy thử lại sau {0} giây.",
+  "Слишком много запросов. Повторите попытку через {0} с.",
+  "Príliš veľa požiadaviek. Skús to znova o {0} s.",
+  "Prea multe cereri. Încearcă din nou peste {0} secunde.",
+  "Wisq talbiet. Erġa' pprova fi {0} sekondi."
+ ]
+}

@@ -1,0 +1,18 @@
+#private-server-configure { max-width: 970px; margin: 0 auto; }
+#private-server-configure .private-server-container .container-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+#private-server-configure .private-server-container .container-header h1 { float: none; margin: 0; }
+#private-server-configure .private-server-container .container-header::before,
+#private-server-configure .private-server-container .container-header::after { display: none; }
+#private-server-configure .section-content { padding: 15px; margin-bottom: 12px; }
+#private-server-configure .form-group { display: flex; align-items: center; justify-content: space-between; min-height: 36px; margin: 0 0 6px; }
+#private-server-configure .form-group .text-label { margin: 0; }
+#private-server-configure .private-server-value { text-align: right; display: inline-flex; align-items: center; gap: 6px; }
+#private-server-configure .private-server-name-edit { cursor: pointer; }
+#private-server-configure .btn-toggle.disabled { cursor: default; }
+#private-server-configure .private-server-subscription-text { font-size: 12px; line-height: 18px; opacity: .8; margin-top: 6px; }
+#private-server-configure .private-server-members { list-style: none; padding: 0; margin: 0 0 12px; display: flex; flex-wrap: wrap; gap: 12px; }
+#private-server-configure .private-server-member { display: flex; flex-direction: column; align-items: center; gap: 6px; width: 100px; }
+#private-server-configure .private-server-member .text-name { max-width: 100%; }
+#private-server-configure .input-group { display: flex; }
+#private-server-configure .input-group .input-group-btn { width: auto; }
+#private-server-configure .input-group .form-control { flex: 1; min-width: 0; }

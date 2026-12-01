@@ -1,0 +1,19 @@
+{
+ "_locales": ["es_es", "fr_fr", "de_de", "pt_br", "it_it", "ko_kr", "ja_jp", "zh_cn", "zh_tw", "id_id", "tr_tr", "th_th", "pl_pl", "vi_vn"],
+ "Common.VisitGame:Response.Dialog.PcChromeFourthInstruction": [
+  "Una vez instalado, haz clic en {startBold}Jugar{endBold} a continuación para entrar en acción.",
+  "Une fois l'installation terminée, clique sur {startBold}Jouer{endBold} ci-dessous pour plonger dans l'action !",
+  "Klicke nach der Installation unten auf {startBold}Spielen{endBold} und stürze dich ins Abenteuer!",
+  "Depois da instalação, clique em {startBold}Jogar{endBold}, abaixo, para entrar na ação!",
+  "Dopo l'installazione, fai clic su {startBold}Gioca{endBold} qui sotto per partecipare all'azione!",
+  "설치가 완료되면 하단의 {startBold}플레이{endBold}를 클릭해 시작하세요!",
+  "インストール後、以下の「{startBold}プレイ{endBold}」をクリックして参加しましょう！",
+  "安装完毕后，点按下面的{startBold}开始{endBold}即可加入游戏！",
+  "安裝後，按下下方的{startBold}開始{endBold}即可加入行動！",
+  "Setelah penginstalan, klik {startBold}Main{endBold} di bawah untuk ikut beraksi!",
+  "Yüklemeden sonra aksiyona katılmak için aşağıdaki {startBold}Oyna{endBold} düğmesine tıkla!",
+  "หลังจากติดตั้งแล้ว ให้คลิก{startBold}เล่น{endBold}ที่ด้านล่าง แล้วไปร่วมสนุกกันได้เลย!",
+  "Po zainstalowaniu kliknij {startBold}Graj{endBold} poniżej, aby dołączyć do akcji!",
+  "Sau khi cài đặt, nhấp vào nút {startBold}Chơi{endBold} bên dưới để bắt đầu hành động!"
+ ]
+}

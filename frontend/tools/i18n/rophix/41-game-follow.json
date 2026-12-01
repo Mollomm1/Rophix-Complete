@@ -1,0 +1,6 @@
+{
+ "_locales": ["es_es", "fr_fr", "de_de", "pt_br", "it_it", "ko_kr", "ja_jp", "zh_cn", "zh_tw", "id_id", "tr_tr", "th_th", "pl_pl", "vi_vn", "ru_ru", "sk_sk", "ro_ro", "mt_mt"],
+ "Rophix.Games:Action.Follow": ["Seguir", "Suivre", "Folgen", "Seguir", "Segui", "팔로우", "フォロー", "关注", "追蹤", "Ikuti", "Takip Et", "ติดตาม", "Obserwuj", "Theo Dõi", "Подписаться", "Sledovať", "Urmărește", "Segwi"],
+ "Rophix.Games:Action.Unfollow": ["Dejar de seguir", "Ne plus suivre", "Nicht mehr folgen", "Deixar de seguir", "Non seguire più", "언팔로우", "フォローをやめる", "取消关注", "取消追蹤", "Berhenti Mengikuti", "Takipten Çık", "เลิกติดตาม", "Przestań obserwować", "Hủy Theo Dõi", "Отписаться", "Prestať sledovať", "Nu mai urmări", "Tibqax issegwi"],
+ "Rophix.Games:Label.Following": ["Siguiendo", "Suivi", "Folge ich", "Seguindo", "Segui già", "팔로우 중", "フォロー中", "已关注", "追蹤中", "Mengikuti", "Takip Ediliyor", "กำลังติดตาม", "Obserwujesz", "Đang Theo Dõi", "Вы подписаны", "Sledujete", "Urmărești", "Qed issegwi"]
+}

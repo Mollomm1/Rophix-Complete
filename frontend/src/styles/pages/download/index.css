@@ -1,0 +1,114 @@
+/* /download, scoped under .download-page (a .gotham-font div beats single-class rules) */
+.download-page {
+    max-width: 970px;
+    margin: 0 auto;
+    padding: 0 0 40px;
+}
+
+.download-page .download-header {
+    margin: 0 0 18px;
+    text-align: left;
+}
+
+.download-page .download-header h1 {
+    margin: 0 0 6px;
+    text-align: left;
+}
+
+.download-page .download-subtitle {
+    margin: 0;
+    font-size: 16px;
+}
+
+.download-page .download-version {
+    margin-top: 4px;
+    font-size: 12px;
+}
+
+.download-page .rbx-tab-content {
+    padding-top: 18px;
+}
+
+.download-page .nav-tabs {
+    display: flex;
+}
+
+.download-page .nav-tabs > .rbx-tab {
+    flex: 1 1 0;
+    float: none;
+    width: auto;
+    text-align: center;
+}
+
+.download-page .nav-tabs > .rbx-tab > .rbx-tab-heading {
+    display: block;
+    padding: 12px 6px;
+}
+
+.download-page .download-cards {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -9px;
+}
+
+.download-page .download-card {
+    flex: 1 1 400px;
+    margin: 0 9px 18px;
+    padding: 24px;
+}
+
+.download-page .download-cards-single > .download-card {
+    max-width: 600px;
+}
+
+.download-page .download-card h3 {
+    margin: 0 0 8px;
+}
+
+.download-page .download-card p {
+    margin: 0 0 16px;
+    font-size: 14px;
+}
+
+.download-page .download-button {
+    display: inline-block;
+    min-width: 220px;
+    text-align: center;
+}
+
+.download-page .download-button.disabled {
+    opacity: .5;
+    cursor: default;
+}
+
+.download-page .download-small {
+    margin-top: 6px;
+    font-size: 12px;
+    word-break: break-word;
+}
+
+.download-page .download-small + .download-small {
+    margin-top: 2px;
+}
+
+.download-page .download-error {
+    margin-bottom: 18px;
+    padding: 12px;
+}
+
+@media (max-width: 767px) {
+    .download-page {
+        padding: 0 12px 30px;
+    }
+}
+
+@media (max-width: 543px) {
+    .download-page .download-card {
+        padding: 18px;
+    }
+
+    .download-page .download-button {
+        display: block;
+        min-width: 0;
+    }
+}

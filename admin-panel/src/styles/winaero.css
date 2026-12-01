@@ -1,0 +1,345 @@
+/* WinAero: Windows 7 Aero. Glass caption bar with the Explorer search box, address-bar breadcrumbs, command bar,
+   navigation pane, details-view lists, glossy push buttons, IE8 information bar, Aero message boxes.
+   The accent is the glass colorization (Personalize > Window Color): it tints the glass and the selection blue. */
+
+[data-family="winaero"] {
+	--font: "Segoe UI", Tahoma, "Microsoft Sans Serif", sans-serif;
+	--fs: 12px;
+	--fs-small: 11px;
+	--radius: 3px;
+	--top-h: 42px;
+	--nav-w: 200px;
+	--row-pad: 3px 7px;
+	--tint: 0%;
+}
+[data-theme="winaero-light"] {
+	--accent: #4580c4;
+	--bg-base: #ffffff;
+	--panel: #ffffff;
+	--sunken: #f9fbfd;
+	--fg: #1e1e1e;
+	--muted: #6d6d6d;
+	--border: #d5dfe9;
+	--border-strong: #abadb3;
+	--link: #0066cc;
+	--glass: color-mix(in srgb, var(--accent) 34%, #e6eef8);
+	--glass-edge: color-mix(in srgb, var(--accent) 55%, #6c86a6);
+	--sel-top: color-mix(in srgb, var(--accent) 12%, #f4f9ff);
+	--sel-bot: color-mix(in srgb, var(--accent) 28%, #d6e8fd);
+	--sel-border: color-mix(in srgb, var(--accent) 55%, #9cbce4);
+	--hot-top: color-mix(in srgb, var(--accent) 5%, #fbfdff);
+	--hot-bot: color-mix(in srgb, var(--accent) 14%, #eaf3fd);
+	--hot-border: color-mix(in srgb, var(--accent) 35%, #c8dcf4);
+	--heading: #1e395b;
+	--cmd-top: #fafcfe;
+	--cmd-bot: color-mix(in srgb, var(--accent) 12%, #e3ecf6);
+	--nav-bg: color-mix(in srgb, var(--accent) 4%, #ffffff);
+	--content-bg: #ffffff;
+	--chart: color-mix(in srgb, var(--accent) 85%, #10325c);
+	--good: #2b7d2b;
+	--warn: #9a6a00;
+	--bad: #c0281d;
+	--blue: #2a64b0;
+	--row-hover: var(--hot-bot);
+	--row-sel: var(--sel-bot);
+	--focus: 0 0 0 1px #fff, 0 0 0 2px color-mix(in srgb, var(--accent) 70%, #000);
+}
+[data-theme="winaero-dark"] {
+	--accent: #4f8fd6;
+	--bg-base: #1b1d21;
+	--panel: #202227;
+	--sunken: #1a1c20;
+	--fg: #e6e6e6;
+	--muted: #a0a4ab;
+	--border: #363a42;
+	--border-strong: #50555e;
+	--link: color-mix(in srgb, var(--accent) 55%, #fff);
+	--glass: color-mix(in srgb, var(--accent) 30%, #1e2633);
+	--glass-edge: color-mix(in srgb, var(--accent) 40%, #0d1117);
+	--sel-top: color-mix(in srgb, var(--accent) 30%, #253246);
+	--sel-bot: color-mix(in srgb, var(--accent) 42%, #1d2a3c);
+	--sel-border: color-mix(in srgb, var(--accent) 70%, #20324a);
+	--hot-top: color-mix(in srgb, var(--accent) 12%, #262b33);
+	--hot-bot: color-mix(in srgb, var(--accent) 20%, #222832);
+	--hot-border: color-mix(in srgb, var(--accent) 45%, #2a3646);
+	--heading: color-mix(in srgb, var(--accent) 30%, #e7eef8);
+	--cmd-top: #2b2f36;
+	--cmd-bot: color-mix(in srgb, var(--accent) 10%, #1f2228);
+	--nav-bg: color-mix(in srgb, var(--accent) 5%, #1e2025);
+	--content-bg: #202227;
+	--chart: color-mix(in srgb, var(--accent) 80%, #fff);
+	--row-hover: var(--hot-bot);
+	--row-sel: var(--sel-bot);
+	--bad-bg: color-mix(in srgb, var(--bad) 12%, var(--panel));
+	--focus: 0 0 0 1px #000, 0 0 0 2px color-mix(in srgb, var(--accent) 70%, #fff);
+}
+
+/* the whole app sits in an Aero window frame */
+[data-family="winaero"] body { background: var(--glass); }
+[data-family="winaero"] .app { background: var(--glass); }
+
+/* caption area: glass with the sheen band, search box on the right like Explorer */
+[data-family="winaero"] .topbar {
+	background:
+		linear-gradient(180deg, rgba(255, 255, 255, .55) 0%, rgba(255, 255, 255, .18) 48%, rgba(255, 255, 255, 0) 52%, rgba(255, 255, 255, .12) 100%),
+		radial-gradient(120% 140% at 20% -40%, rgba(255, 255, 255, .6), transparent 60%),
+		var(--glass);
+	border-bottom: 1px solid var(--glass-edge);
+	color: var(--heading);
+	box-shadow: inset 0 1px 0 rgba(255, 255, 255, .55);
+}
+[data-theme="winaero-dark"] .topbar {
+	background:
+		linear-gradient(180deg, rgba(255, 255, 255, .16) 0%, rgba(255, 255, 255, .05) 48%, rgba(255, 255, 255, 0) 52%, rgba(255, 255, 255, .04) 100%),
+		var(--glass);
+	box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12);
+	color: #f0f4fa;
+}
+[data-family="winaero"] .topbar-user, [data-family="winaero"] .topbar-link { color: inherit; padding: 3px 8px; border: 1px solid transparent; border-radius: 3px; text-shadow: 0 0 10px rgba(255, 255, 255, .9); }
+[data-theme="winaero-dark"] .topbar-user, [data-theme="winaero-dark"] .topbar-link { text-shadow: 0 0 8px rgba(0, 0, 0, .9); }
+[data-family="winaero"] .topbar-user:hover, [data-family="winaero"] .topbar-link:hover {
+	text-decoration: none; border-color: rgba(255, 255, 255, .55);
+	background: linear-gradient(rgba(255, 255, 255, .45), rgba(255, 255, 255, .15) 50%, rgba(255, 255, 255, .05) 51%, rgba(255, 255, 255, .25));
+	box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .3);
+}
+[data-family="winaero"] .topbar-role { color: inherit; opacity: .75; }
+
+/* Explorer search box */
+[data-family="winaero"] .lookup {
+	height: 24px; border-radius: 3px; background: #fff;
+	border: 1px solid; border-color: #8e8f8f #cfd4db #dfe3e8 #b5b9bf;
+	box-shadow: 0 0 0 1px rgba(255, 255, 255, .45);
+}
+[data-theme="winaero-dark"] .lookup { background: #15171b; border-color: #0b0c0e #3a3f47 #454a52 #2a2e34; box-shadow: 0 0 0 1px rgba(255, 255, 255, .08); }
+[data-family="winaero"] .lookup:focus-within { border-color: color-mix(in srgb, var(--accent) 80%, #2a4f7c); }
+[data-family="winaero"] .lookup-input { font-style: normal; }
+[data-family="winaero"] .lookup-input::placeholder { font-style: italic; color: #8a8a8a; }
+[data-family="winaero"] .lookup-kind { border-right-color: #e0e4ea; }
+[data-theme="winaero-dark"] .lookup-kind { border-right-color: #2d3138; }
+
+/* frame below the caption: navigation pane + content, inside the window border */
+[data-family="winaero"] .frame { margin: 0 6px 6px; border: 1px solid var(--glass-edge); border-top: 0; background: var(--content-bg); box-shadow: 0 0 0 1px rgba(255, 255, 255, .35); }
+[data-family="winaero"] .sidenav {
+	background: var(--nav-bg); border-right: 1px solid var(--border); padding-top: 6px;
+	height: calc(100vh - var(--top-h) - 6px);
+}
+[data-family="winaero"] .nav-title { color: var(--heading); font-weight: normal; padding: 5px 10px 3px 8px; }
+[data-family="winaero"] .nav-title::before { border-left-color: #a8a8a8; }
+[data-family="winaero"] .nav-group.open .nav-title::before { border-left-color: #595959; }
+[data-family="winaero"] .sidenav li a {
+	margin: 0 4px 1px 6px; padding: 2px 6px 2px 22px; border: 1px solid transparent; border-radius: 3px; color: var(--fg);
+}
+[data-family="winaero"] .sidenav li a:hover { background: linear-gradient(var(--hot-top), var(--hot-bot)); border-color: var(--hot-border); }
+[data-family="winaero"] .sidenav li a.active {
+	font-weight: normal; border-color: var(--sel-border);
+	background: linear-gradient(var(--sel-top), var(--sel-bot)); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .5);
+}
+[data-theme="winaero-dark"] .sidenav li a.active { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08); }
+
+[data-family="winaero"] .content { background: var(--content-bg); padding: 0 16px 40px; }
+
+/* address bar (breadcrumbs) + command bar (title and actions) */
+[data-family="winaero"] .page-head { margin: 0 -16px 14px; }
+[data-family="winaero"] .crumbs {
+	margin: 0; padding: 5px 10px; gap: 0; font-size: var(--fs);
+	background: linear-gradient(var(--cmd-top), var(--cmd-bot)); border-bottom: 1px solid color-mix(in srgb, var(--border) 60%, var(--glass-edge));
+	color: var(--fg);
+}
+[data-family="winaero"] .crumbs::before {
+	content: ""; width: 16px; height: 13px; margin-right: 6px; border-radius: 2px;
+	background: linear-gradient(#ffe68f, #f2c94c); border: 1px solid #c79a2a; box-shadow: inset 0 3px 0 -1px #fff3c4;
+}
+[data-family="winaero"] .crumb { display: inline-flex; align-items: center; }
+[data-family="winaero"] .crumb + .crumb::before {
+	content: ""; margin: 0 6px 0 4px; width: 0; height: 0;
+	border-left: 4px solid #6d6d6d; border-top: 4px solid transparent; border-bottom: 4px solid transparent;
+}
+[data-family="winaero"] .crumb a, [data-family="winaero"] .crumb-here { color: var(--fg); padding: 1px 4px; border: 1px solid transparent; border-radius: 2px; }
+[data-family="winaero"] .crumb a:hover { text-decoration: none; background: linear-gradient(var(--hot-top), var(--hot-bot)); border-color: var(--hot-border); }
+[data-family="winaero"] .page-title {
+	padding: 8px 16px; align-items: center; background: var(--content-bg); border-bottom: 1px solid var(--border);
+}
+[data-family="winaero"] .page-title h1 { font-size: 16px; font-weight: normal; color: var(--heading); }
+[data-family="winaero"] .page-head > .flash { margin: 8px 16px 0; }
+
+/* IE8 information bar */
+[data-family="winaero"] .flash {
+	border-radius: 0; background: #ffffe1; border: 1px solid #c7c6a6; color: #000; padding: 5px 8px; gap: 8px;
+}
+[data-family="winaero"] .flash-err { background: #fde8e6; border-color: #e3aaa4; }
+[data-family="winaero"] .flash-warn { background: #ffffe1; border-color: #d6c681; }
+[data-family="winaero"] .flash-info { background: #e8f1fb; border-color: #a8c6e8; }
+[data-family="winaero"] .flash a { color: #0033aa; }
+[data-theme="winaero-dark"] .flash { background: #36341f; border-color: #57532c; color: #f2efd2; }
+[data-theme="winaero-dark"] .flash-err { background: #3d2220; border-color: #6b3a35; color: #f6dcd8; }
+[data-theme="winaero-dark"] .flash-info { background: #1f2c3d; border-color: #33506f; color: #dbe8f7; }
+[data-theme="winaero-dark"] .flash a { color: #9ec7ff; }
+[data-family="winaero"] .flash-x { color: inherit; }
+[data-family="winaero"] .flash-x:hover { background: rgba(0, 0, 0, .08); }
+
+/* group boxes */
+[data-family="winaero"] .box { border-radius: 4px; border-color: var(--border); box-shadow: 0 1px 0 rgba(255, 255, 255, .6) inset; }
+[data-family="winaero"] .box-head {
+	padding: 5px 10px; border-bottom-color: var(--border);
+	background: linear-gradient(color-mix(in srgb, var(--accent) 3%, #fdfeff), color-mix(in srgb, var(--accent) 9%, #eef3fa));
+	border-radius: 4px 4px 0 0;
+}
+[data-theme="winaero-dark"] .box-head { background: linear-gradient(#2a2e35, color-mix(in srgb, var(--accent) 8%, #23272d)); }
+[data-family="winaero"] .box-head h2 { font-size: 12px; font-weight: normal; color: var(--heading); }
+
+/* push buttons */
+[data-family="winaero"] .btn {
+	min-height: 23px; padding: 2px 12px; border-radius: 3px; color: #000;
+	border: 1px solid #707070;
+	background: linear-gradient(#f2f2f2 0%, #ebebeb 49%, #dddddd 50%, #cfcfcf 100%);
+	box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .75);
+}
+[data-family="winaero"] .btn:hover:not([disabled]) {
+	border-color: #3c7fb1;
+	background: linear-gradient(#eaf6fd 0%, #d9f0fc 49%, #bee6fd 50%, #a7d9f5 100%);
+}
+[data-family="winaero"] .btn:active:not([disabled]) {
+	border-color: #2c628b;
+	background: linear-gradient(#e5f4fc 0%, #c4e5f6 49%, #98d1ef 50%, #68b3db 100%);
+	box-shadow: inset 1px 1px 2px rgba(0, 0, 0, .25);
+}
+[data-family="winaero"] .btn[disabled] { opacity: 1; color: #838383; border-color: #adb2b5; background: #f4f4f4; box-shadow: none; }
+/* default button: the blue focus glow Windows draws around the button Enter presses */
+[data-family="winaero"] .btn-primary { border-color: color-mix(in srgb, var(--accent) 60%, #2a4f7c); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 35%, #c3e3fa), inset 0 0 0 2px rgba(255, 255, 255, .6); }
+[data-family="winaero"] .btn-danger { color: #8c1d14; }
+[data-family="winaero"] .btn-link { border-color: transparent; background: transparent; box-shadow: none; color: var(--link); }
+[data-family="winaero"] .btn-link:hover:not([disabled]) { border-color: transparent; background: transparent; text-decoration: underline; }
+[data-family="winaero"] .btn-sm { min-height: 19px; padding: 0 8px; }
+[data-theme="winaero-dark"] .btn {
+	color: #f0f0f0; border-color: #111214;
+	background: linear-gradient(#53575e 0%, #45494f 49%, #383b40 50%, #2e3135 100%);
+	box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .1);
+}
+[data-theme="winaero-dark"] .btn:hover:not([disabled]) {
+	border-color: color-mix(in srgb, var(--accent) 70%, #000);
+	background: linear-gradient(color-mix(in srgb, var(--accent) 35%, #4c5a6b) 0%, color-mix(in srgb, var(--accent) 28%, #3a4757) 49%, color-mix(in srgb, var(--accent) 30%, #2a3a4d) 50%, color-mix(in srgb, var(--accent) 38%, #24364c) 100%);
+}
+[data-theme="winaero-dark"] .btn:active:not([disabled]) { background: linear-gradient(#1f3247, #2b4864 50%, #24435f 51%, #1d3a55); }
+[data-theme="winaero-dark"] .btn[disabled] { color: #7b7e83; background: #2a2c30; border-color: #1a1b1e; }
+[data-theme="winaero-dark"] .btn-danger { color: #ffb4ab; }
+[data-theme="winaero-dark"] .btn-link { color: var(--link); background: transparent; box-shadow: none; border-color: transparent; }
+
+/* text boxes and combo boxes */
+[data-family="winaero"] .input {
+	min-height: 22px; padding: 2px 5px; border-radius: 2px; background: #fff;
+	border: 1px solid; border-color: #abadb3 #dbdfe6 #e3e9ef #e2e3ea;
+}
+[data-family="winaero"] .input:hover { border-color: #5794bf #b7d5ea #c7e2f1 #c5daed; }
+[data-family="winaero"] .input:focus { border-color: #3d7bad #a4c9e3 #b7d9ed #b5cfe7; box-shadow: none; }
+[data-family="winaero"] select.input { background: linear-gradient(#f2f2f2, #ebebeb 49%, #dddddd 50%, #cfcfcf); border: 1px solid #707070; border-radius: 3px; }
+[data-family="winaero"] select.input:hover { background: linear-gradient(#eaf6fd, #d9f0fc 49%, #bee6fd 50%, #a7d9f5); border-color: #3c7fb1; }
+[data-theme="winaero-dark"] .input { background: #15171b; border-color: #0b0c0e #3a3f47 #454a52 #2e3238; }
+[data-theme="winaero-dark"] .input:hover, [data-theme="winaero-dark"] .input:focus { border-color: color-mix(in srgb, var(--accent) 70%, #000); }
+[data-theme="winaero-dark"] select.input { background: linear-gradient(#53575e, #45494f 49%, #383b40 50%, #2e3135); border-color: #111214; }
+
+/* check boxes: 13px sunken box, dark tick */
+[data-family="winaero"] .check-box {
+	width: 13px; height: 13px; border-radius: 0; border: 1px solid #8e8f8f;
+	background: linear-gradient(135deg, #dcdcdc, #fbfbfb 70%); box-shadow: inset 0 0 0 1px #f4f4f4;
+}
+[data-family="winaero"] .radio .check-box { border-radius: 50%; }
+[data-family="winaero"] .check:hover .check-box { border-color: #3c7fb1; background: linear-gradient(135deg, #cfe8f8, #f4fbff 70%); }
+[data-family="winaero"] .check input:checked + .check-box { background: linear-gradient(135deg, #dcdcdc, #fbfbfb 70%); border-color: #8e8f8f; }
+[data-family="winaero"] .check input:checked + .check-box::after { left: 3px; top: 0; width: 4px; height: 7px; border-color: #3b4a5e; border-width: 0 2px 2px 0; }
+[data-family="winaero"] .radio input:checked + .check-box::after { left: 2px; top: 2px; width: 7px; height: 7px; background: radial-gradient(circle at 35% 35%, #9fd0f2, #1a5b9a); }
+[data-theme="winaero-dark"] .check-box { border-color: #111; background: linear-gradient(135deg, #2a2d32, #3b3f45 70%); box-shadow: inset 0 0 0 1px #24272b; }
+[data-theme="winaero-dark"] .check input:checked + .check-box { background: linear-gradient(135deg, #2a2d32, #3b3f45 70%); border-color: #111; }
+[data-theme="winaero-dark"] .check input:checked + .check-box::after { border-color: #cfe3ff; }
+
+/* details view */
+[data-family="winaero"] .content > .grid, [data-family="winaero"] .content > .scroll-x, [data-family="winaero"] .split, [data-family="winaero"] .content > .flags { border-color: var(--border); border-radius: 0; }
+[data-family="winaero"] .grid th, [data-family="winaero"] .grid td { border-bottom: 0; }
+[data-family="winaero"] .grid thead th {
+	font-weight: normal; color: #4c607a; padding: 4px 7px;
+	background: linear-gradient(#ffffff, #f6f7f8 60%, #f0f2f5); border-bottom: 1px solid #d5d5d5; border-right: 1px solid #e5e5e5;
+}
+[data-family="winaero"] .grid thead th:hover { background: linear-gradient(#f3f8fd, #e3f0fb); }
+[data-family="winaero"] th.sortable button { font-weight: normal; color: inherit; }
+[data-family="winaero"] th.sorted-asc button::after, [data-family="winaero"] th.sorted-desc button::after { opacity: .55; }
+[data-theme="winaero-dark"] .grid thead th { color: #b9c6d6; background: linear-gradient(#2c3037, #24272d); border-color: #3a3e45; }
+[data-theme="winaero-dark"] .grid thead th:hover { background: linear-gradient(#323b48, #2a323d); }
+[data-family="winaero"] .grid tbody tr { box-shadow: inset 0 0 0 1px transparent; }
+[data-family="winaero"] .grid tbody tr:hover { background: linear-gradient(var(--hot-top), var(--hot-bot)); box-shadow: inset 0 0 0 1px var(--hot-border); }
+[data-family="winaero"] .grid tr.row-sel { background: linear-gradient(var(--sel-top), var(--sel-bot)); box-shadow: inset 0 0 0 1px var(--sel-border); }
+[data-family="winaero"] .grid tr.row-bad { background: var(--bad-bg); }
+
+/* property sheet tabs */
+[data-family="winaero"] .tabs { border-bottom: 1px solid #898c95; gap: 0; padding-left: 2px; }
+[data-family="winaero"] .tab {
+	margin: 2px -1px -1px 0; padding: 3px 10px; color: var(--fg); border: 1px solid #898c95; border-radius: 3px 3px 0 0;
+	background: linear-gradient(#f2f2f2, #ebebeb 50%, #dddddd 51%, #cfcfcf);
+}
+[data-family="winaero"] .tab:hover { background: linear-gradient(#eaf6fd, #d9f0fc 50%, #bee6fd 51%, #a7d9f5); border-color: #3c7fb1; position: relative; z-index: 1; }
+[data-family="winaero"] .tab.active { font-weight: normal; background: #fff; border-bottom-color: #fff; margin-top: 0; padding-top: 5px; position: relative; z-index: 2; }
+[data-theme="winaero-dark"] .tabs { border-bottom-color: #4a4f57; }
+[data-theme="winaero-dark"] .tab { border-color: #4a4f57; background: linear-gradient(#3e4248, #34373c 50%, #2b2d31 51%, #26282c); }
+[data-theme="winaero-dark"] .tab:hover { background: linear-gradient(#3e4d60, #34465b 50%, #2b3d52 51%, #26394f); }
+[data-theme="winaero-dark"] .tab.active { background: var(--content-bg); border-bottom-color: var(--content-bg); }
+[data-family="winaero"] .tab-count { background: rgba(0, 0, 0, .07); color: inherit; }
+[data-family="winaero"] .page-actions .tab, [data-family="winaero"] .filters .tab { margin-top: 0; }
+
+/* Aero message box: glass frame, red close button, grey button band */
+[data-family="winaero"] .dlg-backdrop { background: rgba(0, 0, 0, .18); }
+[data-family="winaero"] .dlg {
+	padding: 0 7px 7px; border-radius: 7px; border: 1px solid var(--glass-edge);
+	background:
+		linear-gradient(180deg, rgba(255, 255, 255, .5), rgba(255, 255, 255, .1) 30px, rgba(255, 255, 255, 0) 31px),
+		var(--glass);
+	box-shadow: 0 0 0 1px rgba(255, 255, 255, .5) inset, 0 8px 30px rgba(0, 0, 0, .45);
+}
+[data-family="winaero"] .dlg-title { padding: 5px 0 6px 4px; font-weight: normal; color: var(--heading); text-shadow: 0 0 10px #fff, 0 0 10px #fff; }
+[data-theme="winaero-dark"] .dlg-title { color: #f1f5fb; text-shadow: 0 0 8px #000; }
+[data-family="winaero"] .dlg-x {
+	width: 43px; height: 18px; border-radius: 0 0 4px 4px; margin: -6px 0 0; border: 1px solid rgba(60, 20, 20, .55); color: #fff;
+	background: linear-gradient(#e8a493, #d47561 45%, #c4341a 46%, #d4673a);
+	box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .35);
+}
+[data-family="winaero"] .dlg-x:hover { background: linear-gradient(#f7b8a6, #ec8a73 45%, #e0401d 46%, #f08c4f); }
+[data-family="winaero"] .dlg-x::before, [data-family="winaero"] .dlg-x::after { width: 12px; height: 2.5px; background: #fff; box-shadow: 0 0 1px rgba(0, 0, 0, .6); }
+[data-family="winaero"] .dlg-body { background: var(--content-bg); border: 1px solid color-mix(in srgb, var(--glass-edge) 70%, #000); border-bottom: 0; }
+[data-family="winaero"] .dlg-foot { background: #f0f0f0; border: 1px solid color-mix(in srgb, var(--glass-edge) 70%, #000); border-top: 1px solid #dfdfdf; border-radius: 0; }
+[data-theme="winaero-dark"] .dlg-foot { background: #2a2c30; border-top-color: #3a3c40; }
+[data-family="winaero"] .dlg-foot .btn { min-width: 73px; }
+[data-family="winaero"] .dlg-icon { background: radial-gradient(circle at 35% 30%, #8ec8ff, #1e66c4 60%, #0f4796); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .5), 0 1px 2px rgba(0, 0, 0, .35); }
+[data-family="winaero"] .dlg-icon-warn { background: none; box-shadow: none; }
+[data-family="winaero"] .dlg-icon-warn::before { border-bottom-color: #f5c400; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .35)); }
+
+/* status orbs */
+[data-family="winaero"] .status::before { width: 9px; height: 9px; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .25); background-image: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, .85), transparent 55%); }
+[data-family="winaero"] .status-bad { color: inherit; }
+
+/* figures look like the Windows Experience Index cells */
+[data-family="winaero"] .figure { border-radius: 4px; background: linear-gradient(#fff, color-mix(in srgb, var(--accent) 6%, #f4f8fc)); }
+[data-theme="winaero-dark"] .figure { background: linear-gradient(#272a30, color-mix(in srgb, var(--accent) 8%, #202328)); }
+[data-family="winaero"] .figure-value { color: var(--heading); font-weight: normal; font-size: 22px; }
+[data-family="winaero"] a.figure:hover { background: linear-gradient(var(--hot-top), var(--hot-bot)); border-color: var(--hot-border); }
+
+[data-family="winaero"] .rank-bar span, [data-family="winaero"] .chart-bar { fill: var(--chart); }
+/* progress-bar green like Explorer's drive bars for ranked lists */
+[data-family="winaero"] .rank-bar span {
+	height: 12px; border-radius: 0; border: 1px solid color-mix(in srgb, var(--accent) 60%, #1c3d63);
+	background: linear-gradient(color-mix(in srgb, var(--accent) 45%, #fff), var(--chart) 50%, color-mix(in srgb, var(--chart) 85%, #000) 51%, var(--chart));
+}
+
+[data-family="winaero"] .split-item.active { background: linear-gradient(var(--sel-top), var(--sel-bot)); box-shadow: inset 0 0 0 1px var(--sel-border); }
+[data-family="winaero"] .split-item:hover:not(.active) { background: linear-gradient(var(--hot-top), var(--hot-bot)); }
+[data-family="winaero"] .log { border-radius: 0; background: #fff; border-color: #abadb3; }
+[data-theme="winaero-dark"] .log { background: #15171b; border-color: #3a3f47; }
+[data-family="winaero"] .empty { border-radius: 0; }
+[data-family="winaero"] .viewer, [data-family="winaero"] .emotecam-img { background: linear-gradient(#fdfeff, color-mix(in srgb, var(--accent) 10%, #e5eef8)); }
+[data-theme="winaero-dark"] .viewer, [data-theme="winaero-dark"] .emotecam-img { background: linear-gradient(#262a31, #1a1c20); }
+[data-family="winaero"] .perm-group { border-color: #d5dfe5; border-radius: 3px; }
+[data-family="winaero"] .perm-group legend { font-weight: normal; color: var(--heading); }
+[data-family="winaero"] .kv th { color: #5a5a5a; }
+[data-theme="winaero-dark"] .kv th { color: var(--muted); }
+[data-family="winaero"] .spinner { border-color: #c9d9ec; border-top-color: #2f7fd7; }
+
+@media (max-width: 760px) {
+	[data-family="winaero"] .frame { margin: 0; border: 0; }
+	[data-family="winaero"] .sidenav { height: calc(100vh - var(--top-h)); }
+}

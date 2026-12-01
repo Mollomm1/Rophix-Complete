@@ -1,0 +1,10 @@
+{
+  "name": "rophix-relay",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Wisp relay for the web client at play.rophix.lol, reaches Rophix only",
+  "main": "relay.js",
+  "dependencies": {
+    "ws": "8.18.0"
+  }
+}

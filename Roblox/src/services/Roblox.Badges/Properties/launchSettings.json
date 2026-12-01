@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Roblox.Badges": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:30631;http://localhost:30639"
+    }
+  }
+}

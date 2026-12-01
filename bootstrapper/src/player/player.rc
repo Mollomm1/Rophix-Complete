@@ -1,0 +1,42 @@
+#include <winres.h>
+#include "../common/resource.h"
+
+IDI_APP ICON "../../res/player.ico"
+
+IDB_BTN_OK          BITMAP "../../res/btn_ok.bmp"
+IDB_BTN_OK_ON       BITMAP "../../res/btn_ok-ON.bmp"
+IDB_BTN_CANCEL      BITMAP "../../res/btn_cancel.bmp"
+IDB_BTN_CANCEL_ON   BITMAP "../../res/btn_cancel-ON.bmp"
+IDB_LOGO            BITMAP "../../res/logo_player2021@1x.bmp"
+IDB_SUCCESS_TEXT    BITMAP "../../res/txt_success-player@1x.bmp"
+IDB_BTN_OK_2X       BITMAP "../../res/btn_ok@2x.bmp"
+IDB_BTN_OK_ON_2X    BITMAP "../../res/btn_ok-ON@2x.bmp"
+IDB_BTN_CANCEL_2X   BITMAP "../../res/btn_cancel@2x.bmp"
+IDB_BTN_CANCEL_ON_2X BITMAP "../../res/btn_cancel-ON@2x.bmp"
+IDB_LOGO_2X         BITMAP "../../res/logo_player2021@2x.bmp"
+IDB_SUCCESS_TEXT_2X BITMAP "../../res/txt_success-player@2x.bmp"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 2,0,0,0
+ PRODUCTVERSION 2,0,0,0
+ FILEOS 0x40004
+ FILETYPE 0x1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904b0"
+    BEGIN
+      VALUE "CompanyName", "Rophix"
+      VALUE "FileDescription", "Rophix Player Launcher"
+      VALUE "FileVersion", "2.0.0.0"
+      VALUE "InternalName", "RophixPlayerLauncher"
+      VALUE "OriginalFilename", "RophixPlayerLauncher.exe"
+      VALUE "ProductName", "Rophix"
+      VALUE "ProductVersion", "2.0.0.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END

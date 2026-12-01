@@ -1,0 +1,6 @@
+{
+  "name": "rophix-meshdecode",
+  "private": true,
+  "description": "decodes draco compressed roblox COREMESH chunks for the importer",
+  "dependencies": { "draco3d": "1.5.7" }
+}

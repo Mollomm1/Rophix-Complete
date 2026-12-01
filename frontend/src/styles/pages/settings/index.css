@@ -1,0 +1,516 @@
+:where(.settings-page) .themes-choose-container .rbx-select-group .rbx-select{
+  border-width:0 0 0 1px
+}@media (max-width:543px){:where(.settings-page) .table-container{
+    padding:0
+  }
+}:where(.settings-page) .table .date-column{
+  width:135px;
+  padding-left:15px
+}:where(.settings-page) .table .cost-column{
+  width:120px
+}@media (max-width:767px) and (min-width:543px){:where(.settings-page) .table .cost-column{
+    width:200px
+  }
+}@media (max-width:767px){:where(.settings-page) .table .cost-column{
+    padding-right:15px
+  }
+}@media (max-width:543px){:where(.settings-page) .table .product-column{
+    padding-left:15px
+  }
+}:where(.settings-page) .table .payment-column{
+  width:200px
+}@media (max-width:767px){:where(.settings-page) .table .right-in-small{
+    text-align:right
+  }
+}:where(.settings-page) .inline-show-tiny{
+  display:none
+}@media (max-width:543px){:where(.settings-page) .inline-show-tiny{
+    display:inline-block
+  }
+}:where(.settings-page) .inline-hide-tiny{
+  display:inline-block
+}@media (max-width:543px){:where(.settings-page) .inline-hide-tiny{
+    display:none
+  }
+}:where(.settings-page) .column-hide-tiny{
+  display:table-cell
+}@media (max-width:543px){:where(.settings-page) .column-hide-tiny{
+    display:none
+  }
+}:where(.settings-page) .column-show-tiny{
+  display:none
+}@media (max-width:543px){:where(.settings-page) .column-show-tiny{
+    display:table-cell
+  }
+}:where(.settings-page) .column-hide-medium{
+  display:table-cell
+}@media (max-width:767px){:where(.settings-page) .column-hide-medium{
+    display:none
+  }
+}:where(.settings-page) .column-show-medium{
+  display:none
+}@media (max-width:767px){:where(.settings-page) .column-show-medium{
+    display:table-cell
+  }
+}@media (max-width:543px){:where(.settings-page) .product-description{
+    font-size:12px;
+    font-weight:400;
+    color:#757575;
+    line-height:1.4em;
+    margin-top:6px
+  }
+}@media (max-width:767px){:where(.settings-page) .cost-label{
+    text-align:right
+  }
+}@media (max-width:543px){:where(.settings-page) .cost-label{
+    line-height:1.4em
+  }
+}:where(.settings-page) .card-last-four-label{
+  margin-left:4px;
+  font-size:12px;
+  font-weight:400;
+  color:#757575;
+  line-height:1.4em
+}@media (max-width:543px){:where(.settings-page) .card-last-four-label{
+    line-height:1.4em;
+    margin-left:1px
+  }
+}:where(.settings-page) .payment-info{
+  vertical-align:top;
+  top:0;
+  float:none
+}@media (max-width:767px){:where(.settings-page) .payment-info{
+    float:right;
+    transform:translateY(-15%)
+  }
+}@media (max-width:767px){:where(.settings-page) .payment-method-image{
+    transform:translate(30%,10%) scale(.58);
+    margin-right:2px
+  }
+}:where(.settings-page) .change-display-name-feedback-container{
+  display:flex;
+  justify-content:space-between;
+  margin:3px 0
+}:where(.settings-page) .important-description{
+  width:90%;
+  min-width:260px;
+  margin:0 auto;
+  text-align:center
+}.dark-theme :where(.container-main.settings-mode) .content .page-content .rbx-tab-content .personal-settings-refactor-enabled .form-group.birthday-container .rbx-select-group .rbx-select{
+  border-color:#656668
+}.dark-theme :where(.container-main.settings-mode) .content .page-content .rbx-tab-content .safety-on .form-group label,.dark-theme :where(.container-main.settings-mode) .content .page-content .rbx-tab-content .safety-on .form-group select{
+  color:#bdbebe
+}.dark-theme :where(.container-main.settings-mode) .content .page-content .rbx-tab-content .safety-on .form-group select:hover{
+  background-color:rgba(0,0,0,.7)
+}.dark-theme :where(.container-main.settings-mode) .content .page-content .rbx-tab-content .safety-on .form-group select[disabled],.dark-theme :where(.container-main.settings-mode) .content .page-content .rbx-tab-content .safety-on .form-group select[readonly]{
+  background-color:hsla(0,0%,100%,.3)
+}.dark-theme :where(.container-main.settings-mode) .content .page-content select[disabled],.dark-theme :where(.container-main.settings-mode) .content .page-content select[disabled]:hover{
+  background-color:hsla(0,0%,100%,.3);
+  color:#bdbebe
+}.light-theme :where(.container-main.settings-mode) .content .page-content .rbx-tab-content .personal-settings-refactor-enabled .form-group.birthday-container .rbx-select-group .rbx-select{
+  border-color:#bdbebe
+}.light-theme :where(.container-main.settings-mode) .content .page-content .rbx-tab-content .safety-on .form-group label,.light-theme :where(.container-main.settings-mode) .content .page-content .rbx-tab-content .safety-on .form-group select{
+  color:#606162
+}.light-theme :where(.container-main.settings-mode) .content .page-content .rbx-tab-content .safety-on .form-group select:hover{
+  background-color:rgba(0,0,0,.3)
+}.light-theme :where(.container-main.settings-mode) .content .page-content .rbx-tab-content .safety-on .form-group select[disabled],.light-theme :where(.container-main.settings-mode) .content .page-content .rbx-tab-content .safety-on .form-group select[readonly]{
+  background-color:rgba(0,0,0,.1)
+}.light-theme :where(.container-main.settings-mode) .content .page-content select[disabled],.light-theme :where(.container-main.settings-mode) .content .page-content select[disabled]:hover{
+  background-color:rgba(0,0,0,.1);
+  color:#606162
+}:where(.settings-page) .pin-fields-email{
+  text-align:center
+}:where(.settings-page) .pin-fields-label{
+  text-align:center;
+  margin:6px 0
+}:where(.settings-page) .pin-fields{
+  text-align:center
+}:where(.settings-page) .pin-fields .pin-field{
+  display:inline-block;
+  width:76px;
+  height:38px;
+  margin:0 6px;
+  text-align:center;
+  -webkit-text-security:disc
+}:where(.settings-page) .pin-fields-error{
+  margin-top:6px
+}:where(.settings-page) .pin-submit{
+  margin-top:12px
+}:where(.settings-page) .pin-toggle-button{
+  width:40px;
+  text-align:right;
+  padding:0;
+  float:right;
+  position:relative;
+  top:-84px;
+  margin-bottom:0
+}:where(.settings-page) .pin-toggle-button .icon-locked{
+  background-position:0 -1160px
+}:where(.settings-page) .pin-toggle-button .icon-locked,:where(.settings-page) .pin-toggle-button .icon-unlocked{
+  vertical-align:bottom;
+  background-size:40px auto;
+  width:20px;
+  height:20px
+}:where(.settings-page) .pin-toggle-button .icon-unlocked{
+  background-position:0 -1180px
+}:where(.settings-page) .pin-time-remaining{
+  float:right;
+  top:-87px;
+  text-align:right;
+  position:relative
+}:where(.settings-page) .text-new-line{
+  margin-bottom:12px
+}:where(.container-main.settings-mode) .content{
+  max-width:970px
+}:where(.container-main.settings-mode) .content .btn-toggle{
+  float:right
+}@media (max-width:991px){:where(.container-main.settings-mode) .content .page-content{
+    margin:0 6px
+  }
+}@media (max-width:767px){:where(.container-main.settings-mode) .content .page-content{
+    margin:0
+  }
+}:where(.container-main.settings-mode) .content .page-content .tab-dropdown{
+  display:none
+}:where(.container-main.settings-mode) .content .page-content .rbx-tabs-horizontal .rbx-tab{
+  width:25%
+}@media (max-width:991px){:where(.container-main.settings-mode) .content .page-content .section .container-header{
+    padding:0
+  }
+}@media (max-width:767px){:where(.container-main.settings-mode) .content .page-content .section .container-header{
+    padding:0 15px
+  }
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .personal-settings-refactor-enabled .form-group .fake-input-lg{
+  border:none
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .personal-settings-refactor-enabled .form-group.birthday-container .rbx-select-group .rbx-select{
+  border-width:1px
+}@media (min-width:543px) and (max-width:767px){:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .personal-settings-refactor-enabled .form-group.birthday-container .rbx-select-group.day,:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .personal-settings-refactor-enabled .form-group.birthday-container .rbx-select-group.month,:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .personal-settings-refactor-enabled .form-group.birthday-container .rbx-select-group.year{
+    width:22.22%
+  }
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .personal-settings-refactor-enabled .form-group.themes-choose-container .rbx-select-group .rbx-select{
+  border-width:1px
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .personal-settings-refactor-enabled .form-group.gender-container #FemaleButton{
+  border-right-width:1px
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .personal-settings-refactor-enabled .form-group.gender-container .gender-button{
+  border:1px solid #b8b8b8;
+  border-right-width:0
+}.light-theme :where(.container-main.settings-mode) .content .page-content .rbx-tab-content .personal-settings-refactor-enabled .form-group.gender-container .gender-button{
+  border-color:#bdbebe
+}.dark-theme :where(.container-main.settings-mode) .content .page-content .rbx-tab-content .personal-settings-refactor-enabled .form-group.gender-container .gender-button{
+  border-color:#656668
+}@media (max-width:543px){:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .personal-settings-refactor-enabled .form-group.gender-container .gender-button{
+    width:50%
+  }
+}@media (max-width:543px){:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .personal-settings-refactor-enabled .form-group .rbx-select-group{
+    width:100%
+  }
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .personal-settings-refactor-enabled .form-group .label-mobile{
+  display:none
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .personal-settings-refactor-enabled .form-group .label-desktop{
+  display:block
+}@media (max-width:543px){:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .personal-settings-refactor-enabled .form-group .label-mobile{
+    display:block
+  }:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .personal-settings-refactor-enabled .form-group .label-desktop{
+    display:none
+  }
+}@media (max-width:767px){:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .account-settings-label{
+    display:block
+  }
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .acct-settings-btn{
+  float:right
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .acct-settings-btn.acct-cancel-renewal{
+  margin-left:12px
+}@media (max-width:543px){:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .acct-settings-btn{
+    width:100%
+  }
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .text-error .icon-lock{
+  vertical-align:middle
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content h3{
+  display:inline-block;
+  vertical-align:middle
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .safety-on .form-group select{
+  background-image:none
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .safety-on .form-group select[disabled],:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .safety-on .form-group select[readonly]{
+  cursor:not-allowed
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .privacy-mode-info{
+  cursor:pointer
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-billing-container .form-group p,:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-privacy-container .form-group p,:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-social-networks-container .form-group p{
+  margin:0
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-personal-container .save-settings-container{
+  float:right;
+  margin:9px 0 0
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-change-displayname,:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-change-email,:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-change-password,:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-change-phone,:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-change-username{
+  background-position:0 -84px;
+  vertical-align:middle;
+  cursor:pointer;
+  float:right
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-change-displayname:hover,:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-change-email:hover,:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-change-password:hover,:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-change-phone:hover,:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-change-username:hover{
+  background-position:-28px -84px
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-field-email-add-address,:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-field-email-verify,:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-field-phone-add-phone,:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-field-phone-verify{
+  float:right
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-field-verified-icon{
+  background-position:-16px -480px;
+  vertical-align:middle
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-field-email-add-msg .icon-warning,:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-field-email-verify-msg .icon-warning{
+  vertical-align:bottom
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .text-name{
+  cursor:pointer
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-privacy-blocked-users .blocked-users-item{
+  width:62%;
+  padding:12px
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-privacy-blocked-users .blocked-users-item .blocked-user-name{
+  width:50%;
+  float:left;
+  padding-right:12px
+}:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-privacy-blocked-users .blocked-users-btn{
+  float:left
+}:where(.container-main.settings-mode) .content .page-content .form-group .fake-input-lg{
+  padding:0;
+  overflow:hidden
+}:where(.container-main.settings-mode) .content .page-content .form-group .fake-input-lg:after,:where(.container-main.settings-mode) .content .page-content .form-group .fake-input-lg:before{
+  content:" ";
+  display:table
+}:where(.container-main.settings-mode) .content .page-content .form-group .fake-input-lg:after{
+  clear:both
+}:where(.container-main.settings-mode) .content .page-content .form-group .fake-input-lg label{
+  padding:9px 10px;
+  float:left;
+  width:50%
+}@media (max-width:767px){:where(.container-main.settings-mode) .content .page-content .form-group .fake-input-lg label{
+    width:33.33%
+  }
+}:where(.container-main.settings-mode) .content .page-content .form-group.gender-container .gender-button{
+  display:inline-block;
+  height:38px;
+  width:25%;
+  padding-top:5px;
+  cursor:pointer;
+  float:left;
+  text-align:center
+}@media (max-width:767px){:where(.container-main.settings-mode) .content .page-content .form-group.gender-container .gender-button{
+    width:33.33%
+  }
+}:where(.container-main.settings-mode) .content .page-content .form-group.gender-container .gender-button .icon-female.selected{
+  background-position:-28px -168px
+}:where(.container-main.settings-mode) .content .page-content .form-group.gender-container .gender-button .icon-male.selected{
+  background-position:-28px -140px
+}:where(.container-main.settings-mode) .content .page-content .form-group.language-container .rbx-select-group{
+  margin-right:6px
+}:where(.container-main.settings-mode) .content .page-content .form-group.birthday-container .birthday-label{
+  width:50%
+}:where(.container-main.settings-mode) .content .page-content .form-group.birthday-container .birthday-label-mobile{
+  display:none
+}:where(.container-main.settings-mode) .content .page-content .form-group.birthday-container .rbx-select-group{
+  float:left
+}:where(.container-main.settings-mode) .content .page-content .form-group.birthday-container .rbx-select-group.date,:where(.container-main.settings-mode) .content .page-content .form-group.birthday-container .rbx-select-group.day,:where(.container-main.settings-mode) .content .page-content .form-group.birthday-container .rbx-select-group.month,:where(.container-main.settings-mode) .content .page-content .form-group.birthday-container .rbx-select-group.year{
+  width:16.66%
+}:where(.container-main.settings-mode) .content .page-content .form-group.birthday-container .rbx-select-group .rbx-select{
+  border:solid #b8b8b8
+}.light-theme :where(.container-main.settings-mode) .content .page-content .form-group.birthday-container .rbx-select-group .rbx-select{
+  border-color:#bdbebe
+}.dark-theme :where(.container-main.settings-mode) .content .page-content .form-group.birthday-container .rbx-select-group .rbx-select{
+  border-color:#656668
+}:where(.container-main.settings-mode) .content .page-content .form-group.birthday-container .rbx-select-group .rbx-select{
+  background-position-x:89%;
+  background-position-x:calc(100% - 10px);
+  background-position-y:5px;
+  border-radius:0;
+  height:36px;
+  border-width:0 0 0 1px;
+  min-width:80px;
+  width:100%
+}:where(.container-main.settings-mode) .content .page-content .form-group.birthday-container .account-more-info{
+  display:block;
+  padding-top:6px
+}@media (max-width:543px){:where(.container-main.settings-mode) .content .page-content .form-group.birthday-container .birthday-label{
+    display:none
+  }:where(.container-main.settings-mode) .content .page-content .form-group.birthday-container .birthday-label-mobile{
+    display:block
+  }:where(.container-main.settings-mode) .content .page-content .form-group.birthday-container .rbx-select-group.day,:where(.container-main.settings-mode) .content .page-content .form-group.birthday-container .rbx-select-group.month,:where(.container-main.settings-mode) .content .page-content .form-group.birthday-container .rbx-select-group.year{
+    width:33.33%
+  }
+}:where(.container-main.settings-mode) .content .page-content .form-group .personal-field-describe{
+  height:80px
+}:where(.container-main.settings-mode) .content .page-content .acct-upgrade-membership{
+  margin-bottom:12px
+}:where(.container-main.settings-mode) .content .page-content .icon-moreinfo{
+  background-position:0 -200px;
+  vertical-align:bottom;
+  background-size:40px auto;
+  width:20px;
+  height:20px
+}:where(.container-main.settings-mode) .content .page-content .icon-moreinfo:hover{
+  background-position:-20px -200px
+}:where(.container-main.settings-mode) .content .page-content select[disabled]{
+  background-image:none
+}:where(.container-main.settings-mode) .content .page-content .accuracy-section,:where(.container-main.settings-mode) .content .page-content .notifications-section,:where(.container-main.settings-mode) .content .page-content .privacy-section{
+  padding-top:10px
+}:where(.container-main.settings-mode) .content .page-content .accuracy-section h4,:where(.container-main.settings-mode) .content .page-content .notifications-section h4,:where(.container-main.settings-mode) .content .page-content .privacy-section h4{
+  padding-top:0;
+  display:inline-block
+}:where(.container-main.settings-mode) .content .page-content .accuracy-section .rbx-divider,:where(.container-main.settings-mode) .content .page-content .notifications-section .rbx-divider,:where(.container-main.settings-mode) .content .page-content .privacy-section .rbx-divider{
+  margin-top:15px;
+  margin-bottom:12px
+}:where(.container-main.settings-mode) .content .page-content .accuracy-section .contact-settings-locked,:where(.container-main.settings-mode) .content .page-content .privacy-section .contact-settings-locked{
+  margin-bottom:12px
+}@media (max-width:767px){:where(.container-main.settings-mode) .content .page-content .accuracy-section .account-settings-label,:where(.container-main.settings-mode) .content .page-content .privacy-section .account-settings-label{
+    display:inline-block
+  }
+}:where(.container-main.settings-mode) .content .page-content .accuracy-section .rbx-select-group,:where(.container-main.settings-mode) .content .page-content .privacy-section .rbx-select-group{
+  margin-top:6px
+}:where(.container-main.settings-mode) .content .page-content .accuracy-section .tooltip-container,:where(.container-main.settings-mode) .content .page-content .privacy-section .tooltip-container{
+  float:right
+}:where(.settings-page) #settings-container .pin-toggle-button{
+  top:-54px
+}:where(.settings-page) #settings-container .pin-time-remaining{
+  top:-57px
+}:where(.settings-page) #settings-container .rbx-tab-content{
+  width:"794px";
+  width:calc(100% - 176px);
+  margin-left:12px;
+  float:left
+}:where(.settings-page) #settings-container .left-navigation{
+  width:160px;
+  float:left;
+  margin-top:12px
+}:where(.settings-page) .notifications-section .notifications-section-title{
+  padding-bottom:5px;
+  display:inline-block
+}:where(.settings-page) .notifications-section .info-text{
+  padding-bottom:10px
+}:where(.settings-page) .notifications-section .notification-settings-checkbox-container{
+  width:50%;
+  display:inline-block;
+  padding-bottom:3px
+}@media (max-width:767px){:where(.settings-page) .notifications-section .notification-settings-checkbox-container{
+    width:100%
+  }:where(.settings-page) .notifications-section .notification-settings-checkbox-container .notification-settings-checkbox.checkbox input[type=checkbox]+label{
+    padding-top:2px
+  }
+}:where(.settings-page) .notifications-section .notification-settings-checkbox-container .notification-settings-checkbox.checkbox{
+  padding-top:5px
+}:where(.settings-page) .connected-accounts-section .provider-label{
+  display:inline-block;
+  width:100px
+}:where(.settings-page) .modal-content .change-username-important-info,:where(.settings-page) .rbx-modal-dialog .change-username-important-info{
+  padding-top:20px;
+  text-align:left
+}:where(.settings-page) .modal-content .icon-robux,:where(.settings-page) .rbx-modal-dialog .icon-robux{
+  background-position:0 -80px;
+  vertical-align:bottom;
+  background-size:40px auto;
+  width:20px;
+  height:20px
+}:where(.settings-page) .modal-content .modal-insufficient-funds .modal-body,:where(.settings-page) .rbx-modal-dialog .modal-insufficient-funds .modal-body{
+  text-align:left
+}:where(.settings-page) .modal-content .modal-body .form-horizontal .form-group,:where(.settings-page) .rbx-modal-dialog .modal-body .form-horizontal .form-group{
+  width:100%
+}:where(.settings-page) .modal-content .modal-body .form-horizontal .form-group .form-control-label,:where(.settings-page) .rbx-modal-dialog .modal-body .form-horizontal .form-group .form-control-label{
+  display:block;
+  text-align:left;
+  margin:0
+}:where(.settings-page) .modal-content .modal-body .form-horizontal .form-group .change-username-message,:where(.settings-page) .modal-content .modal-body .form-horizontal .form-group .modal-error-message,:where(.settings-page) .rbx-modal-dialog .modal-body .form-horizontal .form-group .change-username-message,:where(.settings-page) .rbx-modal-dialog .modal-body .form-horizontal .form-group .modal-error-message{
+  white-space:normal
+}:where(.settings-page) .modal-content .modal-body .form-horizontal .form-group .change-email-message,:where(.settings-page) .rbx-modal-dialog .modal-body .form-horizontal .form-group .change-email-message{
+  height:auto;
+  min-height:21px
+}:where(.settings-page) .two-step-warning{
+  margin-bottom:12px;
+  padding:5px;
+  display:flex;
+  align-items:center
+}:where(.settings-page) .two-step-warning .icon-warning-orange{
+  margin:0 8px 0 0;
+  flex-shrink:0
+}:where(.settings-page) .two-step-warning .text-warning{
+  white-space:normal
+}:where(.settings-page) .update-two-step .form-group{
+  width:100%
+}:where(.settings-page) .membership-info{
+  margin-top:24px
+}:where(.settings-page) .update-phone .sms-img{
+  width:240px;
+  height:140px;
+  background-repeat:no-repeat;
+  background-size:240px 140px;
+  background-position-x:50%;
+  margin:auto;
+}:where(.settings-page) .update-phone .verification-code-input{
+  margin-top:12px
+}:where(.settings-page) .update-phone .remove-phone,:where(.settings-page) .update-phone .resend-code{
+  margin-top:12px;
+  cursor:pointer;
+  display:inline-block
+}:where(.settings-page) .update-phone .form-group{
+  width:100%
+}:where(.settings-page) .input-group .phone-input-row{
+  display:flex
+}:where(.settings-page) .input-group .phone-prefix{
+  padding-top:9px;
+  width:auto;
+  flex:0 0 auto
+}:where(.settings-page) .input-group .phone-input{
+  flex:1 1 auto
+}:where(.settings-page) .modal-dialog .modal-content .modal-body .form-group.phone-number-group{
+  display:block
+}@media (max-width:767px){:where(.settings-page) .phone-prefix-list .rbx-select{
+    height:32px
+  }
+}:where(.settings-page) .account-change-phone-info,:where(.settings-page) .account-delete-phone-info,:where(.settings-page) .current-phone{
+  margin-bottom:12px
+}:where(.settings-page) .clear-phone{
+  position:absolute;
+  top:12px;
+  right:6px;
+  z-index:10;
+  cursor:pointer
+}@media (max-width:767px){:where(.settings-page) .clear-phone{
+    top:9px
+  }
+}@media (max-width:767px){:where(.container-main.settings-mode) .content .page-content .rbx-tabs-horizontal .nav-tabs{
+    display:none
+  }:where(.container-main.settings-mode) .content .page-content .tab-dropdown{
+    display:block
+  }:where(.container-main.settings-mode) .content .page-content .acct-cancel-renewal,:where(.container-main.settings-mode) .content .page-content .acct-upgrade-membership{
+    width:100%
+  }:where(.settings-page) #settings-container .pin-toggle-button{
+    top:-94px;
+    right:15px
+  }:where(.settings-page) #settings-container .pin-time-remaining{
+    top:-96px;
+    right:15px
+  }:where(.settings-page) #settings-container .rbx-tab-content{
+    width:100%;
+    margin-left:0;
+    float:left
+  }:where(.settings-page) #settings-container .left-navigation{
+    display:none
+  }
+}
+
+
+.settings-page #user-account { max-width: 970px; margin: 0 auto; }
+.settings-page .settings-account-info-container .icon-edit { cursor: pointer; }
+.settings-page .privacy-section .rbx-select-group { max-width: 360px; }
+.settings-page .settings-privacy-blocked-users ul { list-style: none; padding: 0; margin: 0; }
+.settings-page .settings-billing-container .acct-settings-btn { float: none; display: inline-block; }
+.settings-page .text-footer { display: block; margin-top: 4px; }
+.settings-page .gender-container .gender-button { background-color: transparent; }
+.settings-page .account-security-settings-container{overflow:hidden;margin:0}
+.settings-page .security-settings-text{line-height:28px}
+.settings-page #themes-list .rbx-select,.settings-page #visible-to .rbx-select{border-radius:0!important}
+
+.gotham-font .account-birthday-error,
+.account-birthday-error {
+    margin-top: 6px;
+    font-size: 14px;
+}
+
+/* discord row: "Link now" sits after "Not linked" like the edit icons */
+:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-link-discord{margin-left:12px;vertical-align:middle}
+:where(.container-main.settings-mode) .content .page-content .rbx-tab-content .settings-account-info-container .form-group .account-field-muted{opacity:.6}
+
+/* where you're logged in (security tab): the sign out row's layout, one row per session */
+.settings-page .account-session{padding:12px 0}
+.settings-page .account-session .text-label{display:block;margin:0}
+.settings-page .account-session-more{margin:12px 0}

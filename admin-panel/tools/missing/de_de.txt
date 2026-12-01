@@ -1,0 +1,13 @@
+1|(no such user)
+318|Drop an image here, paste it, or click to choose a file.
+352|Every page of the panel carries the viewing admin's user id in an invisible pattern. Drop a screenshot, or any crop of one at least 30 x 30 px, to read it back.
+390|Found in
+481|Image scale
+614|Match
+741|No watermark found in this {w} x {h} image. Very small crops of text, heavily compressed or shrunk images can lose it; use the largest, least edited copy you have.
+804|Open user
+942|Reading the watermark...
+1077|Screenshot
+1208|That file could not be read as an image.
+1323|Usable area
+1364|Watermark

@@ -1,0 +1,5 @@
+{
+ "_locales": ["ru_ru", "sk_sk", "ro_ro", "mt_mt"],
+ "Feature.Favorites:Label.Favorite": ["В избранное", "Obľúbiť", "Favorit", "Favorit"],
+ "Feature.Favorites:Label.Favorited": ["В избранном", "Obľúbené", "La favorite", "Fil-favoriti"]
+}

@@ -1,0 +1,6 @@
+@Roblox.Authentication_HostAddress = http://localhost:5008
+
+GET {{Roblox.Authentication_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

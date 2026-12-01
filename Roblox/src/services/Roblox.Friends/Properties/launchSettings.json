@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Roblox.Friends": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:30570;http://localhost:30573"
+    }
+  }
+}

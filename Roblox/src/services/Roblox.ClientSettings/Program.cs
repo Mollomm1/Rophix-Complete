@@ -1,0 +1,59 @@
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.OpenApi.Models;
+using Roblox.ClientSettings.Services;
+using Roblox.ServiceDiscovery;
+using Roblox.ServiceDiscovery.Extensions;
+using Roblox.ServiceDiscovery.Registrars;
+using Roblox.ServiceDiscovery.Resolvers;
+using System.Reflection;
+
+var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddControllers();
+builder.Services.Configure<ApiBehaviorOptions>(o => o.InvalidModelStateResponseFactory = ctx =>
+{
+	var msg = string.Join(" ", ctx.ModelState.Values.SelectMany(v => v.Errors).Select(e => e.ErrorMessage));
+	if (string.IsNullOrWhiteSpace(msg)) msg = "An unexpected error occurred.";
+	return new BadRequestObjectResult(new { errors = new[] { new { code = 0, message = msg } } });
+});
+builder.Services.AddSingleton<FlagStore>();
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen(c =>
+{
+	c.SupportNonNullableReferenceTypes();
+	c.CustomSchemaIds(type => type.FullName);
+	var xmlFile = $"{Assembly.GetExecutingAssembly().GetName().Name}.xml";
+	var xmlPath = Path.Combine(AppContext.BaseDirectory, xmlFile);
+
+	c.IncludeXmlComments(xmlPath);
+	c.SwaggerDoc("v1", new() { Title = "ClientSettings Api", Version = "v1" });
+	c.SwaggerDoc("v2", new() { Title = "ClientSettings Api", Version = "v2" });
+	c.AddServer(new OpenApiServer
+	{
+		Url = "clientsettings.rophix.lol"
+	});
+});
+builder.Services.AddHttpClient();
+builder.Services.AddTransient<IServiceResolver, ConsulServiceResolver>();
+builder.Services.AddServiceDiscovery();
+
+var app = builder.Build();
+
+app.UseSwagger(c =>
+{
+	c.RouteTemplate = "docs/{documentName}/json";
+});
+
+app.UseSwaggerUI(c =>
+{
+	c.RoutePrefix = "docs";
+	c.SwaggerEndpoint("/docs/v1/json", "ClientSettings Api v1");
+	c.SwaggerEndpoint("/docs/v2/json", "ClientSettings Api v2");
+});
+
+app.UseAuthorization();
+
+app.MapControllers();
+app.MapServiceDiscovery();
+
+await app.RunService("clientsettings", "http://127.0.0.1:0");

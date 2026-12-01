@@ -1,0 +1,45 @@
+.not-approved-page {
+	max-width: 800px;
+	margin: 0 auto 24px;
+	padding: 12px 12px 18px;
+}
+.not-approved-page h1 {
+	font-size: 32px;
+	font-weight: 400;
+	margin: 0 0 12px;
+	padding: 0;
+}
+.not-approved-page p {
+	font-size: 16px;
+	line-height: 1.4;
+	margin: 0 0 9px;
+}
+.not-approved-page .moderator-note {
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+.not-approved-page .bad-utterances {
+	border: 1px solid currentColor;
+	padding: 9px 9px 0;
+	margin: 0 0 18px;
+}
+.not-approved-page .bad-utterance p { margin-bottom: 9px; }
+.not-approved-page .bad-utterance img { max-width: 100%; margin-bottom: 9px; }
+.not-approved-page .agree {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 4px;
+	margin: 12px 0 18px;
+	font-size: 16px;
+}
+.not-approved-page .agree input { margin: 0; }
+.not-approved-page .agree label { margin: 0; font-weight: 400; cursor: pointer; }
+.not-approved-page .actions {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 12px;
+	margin-top: 6px;
+}
+.not-approved-page .text-error { color: #d86868; text-align: center; }

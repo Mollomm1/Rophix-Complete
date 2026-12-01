@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Roblox.Thumbnails": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:30671;http://localhost:30679"
+    }
+  }
+}

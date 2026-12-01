@@ -1,0 +1,238 @@
+/* OG theme: the 2016 site look over the normal light theme.
+   body keeps light-theme so every page stays readable, og-theme only restyles the shell
+   (header, left nav, logo, nav icons, page background). Scoped under .og-theme throughout. */
+
+html.rophix-og,
+body.og-theme {
+    background-color: #fff;
+}
+
+.og-theme,
+.og-theme .gotham-font,
+.og-theme.gotham-font div {
+    font-family: "Source Sans Pro", Arial, Helvetica, sans-serif;
+}
+
+/* ---- header: flat 2016 blue bar ---- */
+.og-theme .rbx-header,
+.og-theme .rbx-header.light-theme,
+.og-theme.light-theme .rbx-header,
+.og-theme .light-theme .rbx-header {
+    background-color: #0074bd;
+    border: 0;
+    box-shadow: none;
+}
+
+.og-theme .rbx-header .text-header,
+.og-theme .rbx-header .text-header:link,
+.og-theme .rbx-header .text-header:visited,
+.og-theme .rbx-header .text-header:hover,
+.og-theme .rbx-header .text-header:focus,
+.og-theme .rbx-header .text-header:active,
+.og-theme .rbx-header .rbx-text-navbar-right {
+    color: #fff;
+}
+
+.og-theme .rbx-header .rbx-navbar-login,
+.og-theme .rbx-header .rbx-navbar-login:hover,
+.og-theme .rbx-header .rbx-navbar-right-nav .nav-menu-title {
+    color: #fff;
+}
+
+.og-theme .rbx-header .rbx-navbar li .nav-menu-title {
+    font-weight: 400;
+    font-size: 16px;
+    border-radius: 4px;
+    padding: 4px 8px;
+}
+
+.og-theme .rbx-header .rbx-navbar li:hover,
+.og-theme.light-theme .rbx-header .rbx-navbar li:hover,
+.og-theme .rbx-header.light-theme .rbx-navbar li:hover {
+    border: 0;
+}
+
+.og-theme .rbx-header .rbx-navbar li .nav-menu-title:hover,
+.og-theme .rbx-header .rbx-navbar li .nav-menu-title:focus,
+.og-theme.light-theme .rbx-header .rbx-navbar li .nav-menu-title:hover,
+.og-theme.light-theme .rbx-header .rbx-navbar li .nav-menu-title:focus {
+    background-color: rgba(25, 25, 25, .1);
+}
+
+/* white square search box with a thin grey edge */
+.og-theme .rbx-header .navbar-search,
+.og-theme.light-theme .rbx-header .navbar-search {
+    background-color: #fff;
+    border: 1px solid #c3c3c3;
+    border-radius: 2px;
+}
+
+.og-theme .rbx-header .navbar-search .input-field {
+    color: #343434;
+    background: #fff;
+}
+
+.og-theme .rbx-header .navbar-search .dropdown-menu {
+    border-radius: 3px;
+    box-shadow: 0 -5px 20px rgba(25, 25, 25, .15);
+}
+
+/* logo: the attached ROPHIX wordmark at every width */
+.og-theme .rbx-header .icon-logo,
+.og-theme.light-theme .rbx-header .icon-logo,
+.og-theme .rbx-header .icon-logo-r,
+.og-theme.light-theme .rbx-header .icon-logo-r {
+    background-image: url(../assets/images/og/rophix_logo_og.png);
+    background-size: contain;
+    background-position: 0 50%;
+    background-repeat: no-repeat;
+}
+
+.og-theme .rbx-header .icon-logo {
+    width: 118px;
+    height: 32px;
+}
+
+/* small form: the original R mark */
+.og-theme .rbx-header .icon-logo-r,
+.og-theme.light-theme .rbx-header .icon-logo-r {
+    background-image: url(../assets/images/og/rophix_r_og.png);
+    width: 30px;
+    height: 30px;
+}
+
+/* ---- left nav: grey 2016 sidebar ---- */
+.og-theme .rbx-left-col,
+.og-theme .rbx-left-col.light-theme,
+.og-theme.light-theme .rbx-left-col,
+.og-theme .light-theme .rbx-left-col {
+    background-color: #f2f2f2;
+    color: #1e1e1f;
+    box-shadow: none;
+    border-right: 1px solid #e3e3e3;
+}
+
+.og-theme .rbx-left-col .text-nav,
+.og-theme .rbx-left-col .text-nav:hover,
+.og-theme.light-theme .rbx-left-col .text-nav,
+.og-theme.light-theme .rbx-left-col .text-nav:hover {
+    color: #1e1e1f;
+}
+
+.og-theme .rbx-left-col .font-header-2 {
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.og-theme .rbx-left-col .nav-username .text-nav {
+    font-size: 18px;
+}
+
+.og-theme .rbx-left-col .rbx-divider {
+    border-bottom: 2px solid #c3c3c3;
+    height: 2px;
+    background: none;
+    margin-right: 10px;
+}
+
+/* the 2016 nav hover tints */
+.og-theme .rbx-left-col a[href="/"]:hover,
+.og-theme .rbx-left-col a[href$="/inventory"]:hover { color: #02b757; }
+.og-theme .rbx-left-col a[href$="/profile"]:hover,
+.og-theme .rbx-left-col a[href="/my/avatar"]:hover { color: #f68802; }
+.og-theme .rbx-left-col .text-nav:hover { color: #00a2ff; }
+
+.og-theme .rbx-left-col .notification-blue,
+.og-theme .rbx-left-col .notification {
+    background: #01a2fd;
+    color: #fff;
+    border-radius: 10px;
+}
+
+/* bright blue "Upgrade Now" */
+.og-theme .rbx-upgrade-now .btn-secondary-md,
+.og-theme .rbx-upgrade-now .btn-secondary-md:link,
+.og-theme.light-theme .rbx-upgrade-now .btn-secondary-md,
+.og-theme.light-theme .rbx-upgrade-now .btn-secondary-md:link {
+    background-color: #01a2fd;
+    border-color: #01a2fd;
+    color: #fff;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.og-theme .rbx-upgrade-now .btn-secondary-md:hover,
+.og-theme .rbx-upgrade-now .btn-secondary-md:focus,
+.og-theme.light-theme .rbx-upgrade-now .btn-secondary-md:hover,
+.og-theme.light-theme .rbx-upgrade-now .btn-secondary-md:focus {
+    background-color: #3ab8ff;
+    border-color: #3ab8ff;
+    color: #fff;
+}
+
+/* ---- 2016 navigation sprite (navigation_02012016.svg, 2 cols: idle / hover) ---- */
+.og-theme .icon-nav-menu,
+.og-theme .icon-nav-robux,
+.og-theme .icon-nav-settings,
+.og-theme .icon-nav-search,
+.og-theme .icon-nav-home,
+.og-theme .icon-nav-profile,
+.og-theme .icon-nav-message,
+.og-theme .icon-nav-friends,
+.og-theme .icon-nav-charactercustomizer,
+.og-theme .icon-nav-inventory,
+.og-theme .icon-nav-trade,
+.og-theme .icon-nav-group,
+.og-theme .icon-nav-forum,
+.og-theme .icon-nav-blog,
+.og-theme .icon-nav-search-white,
+.og-theme .icon-nav-shop {
+    background-image: url(../assets/images/og/navigation_02012016.svg);
+    background-size: auto auto;
+    width: 28px;
+    height: 28px;
+}
+
+.og-theme .icon-nav-menu { background-position: 0 0; }
+.og-theme .icon-nav-robux { background-position: 0 -28px; }
+.og-theme .icon-nav-settings { background-position: 0 -84px; }
+.og-theme .icon-nav-search { background-position: 0 -112px; }
+.og-theme .icon-nav-home { background-position: 0 -140px; }
+.og-theme .icon-nav-profile { background-position: 0 -168px; }
+.og-theme .icon-nav-message { background-position: 0 -196px; }
+.og-theme .icon-nav-friends { background-position: 0 -224px; }
+.og-theme .icon-nav-charactercustomizer { background-position: 0 -252px; }
+.og-theme .icon-nav-inventory { background-position: 0 -280px; }
+.og-theme .icon-nav-trade { background-position: 0 -308px; }
+.og-theme .icon-nav-group { background-position: 0 -336px; }
+.og-theme .icon-nav-forum { background-position: 0 -364px; }
+.og-theme .icon-nav-blog { background-position: 0 -392px; }
+.og-theme .icon-nav-search-white { background-position: 0 -420px; }
+.og-theme .icon-nav-shop { background-position: 0 -448px; }
+
+/* header icons sit on blue, so they use the white (hover) column all the time */
+.og-theme .rbx-header .icon-nav-menu { background-position: -28px 0; }
+.og-theme .rbx-header .icon-nav-settings { background-position: -28px -84px; }
+.og-theme .rbx-header .icon-nav-search-white { background-position: -28px -420px; }
+
+.og-theme a:hover .icon-nav-home, .og-theme .icon-nav-home:hover { background-position: -28px -140px; }
+.og-theme a:hover .icon-nav-profile, .og-theme .icon-nav-profile:hover { background-position: -28px -168px; }
+.og-theme a:hover .icon-nav-message, .og-theme .icon-nav-message:hover { background-position: -28px -196px; }
+.og-theme a:hover .icon-nav-friends, .og-theme .icon-nav-friends:hover { background-position: -28px -224px; }
+.og-theme a:hover .icon-nav-charactercustomizer, .og-theme .icon-nav-charactercustomizer:hover { background-position: -28px -252px; }
+.og-theme a:hover .icon-nav-inventory, .og-theme .icon-nav-inventory:hover { background-position: -28px -280px; }
+.og-theme a:hover .icon-nav-trade, .og-theme .icon-nav-trade:hover { background-position: -28px -308px; }
+.og-theme a:hover .icon-nav-group, .og-theme .icon-nav-group:hover { background-position: -28px -336px; }
+.og-theme a:hover .icon-nav-forum, .og-theme .icon-nav-forum:hover { background-position: -28px -364px; }
+.og-theme a:hover .icon-nav-blog, .og-theme .icon-nav-blog:hover { background-position: -28px -392px; }
+.og-theme a:hover .icon-nav-shop, .og-theme .icon-nav-shop:hover { background-position: -28px -448px; }
+
+/* ---- page ---- */
+.og-theme .container-main {
+    background-color: #fff;
+}
+
+.og-theme a.text-link,
+.og-theme .text-link {
+    color: #0055b3;
+}

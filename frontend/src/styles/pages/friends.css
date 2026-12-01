@@ -1,0 +1,39 @@
+#friends-container{max-width:970px;margin:0 auto}
+#friends-container .friends-subtitle{margin:0 0 0 6px;display:inline-block}
+#friends-container .tooltip-container .icon-moreinfo{background-position:0 -200px;background-size:40px auto;width:20px;height:20px;position:relative;padding:0}
+#friends-container .ignore-button{float:right}
+@media (max-width:543px){#friends-container .ignore-button{width:100%;margin:0 0 6px}
+}
+#friends-container .find-friends-button{float:right;margin:6px 0 0}
+@media (max-width:543px){#friends-container .find-friends-button{margin:0 0 6px}
+}
+#friends-container .hide-template{opacity:0;transition:all,.2s,ease-in-out}
+#friends-container .horizontal-tabs{margin-bottom:12px}
+#friends-container .nav-tabs{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;margin-bottom:12px}
+#friends-container .rbx-tab{min-width:25%}
+#friends-container .rbx-tab.subtract-item{min-width:33.33333%}
+#friends-container .empty-content-message{color:#757575;margin:48px 24px 24px;text-align:center}
+.friends-content .accept-friend,.friends-content .ignore-friend{width:calc(50% - 12px);margin:0 6px}
+.friends-content .avatar-card-fullbody .avatar-card-image{display:inline-block}
+@media (max-width:767px){.modal:before{height:20%}
+}
+.light-theme .avatar-card-btns .accept-friend{background-color:#393b3d;border-color:#393b3d;color:#f2f4f5;border-radius:8px}
+.light-theme .avatar-card-btns .accept-friend:link{color:#f2f4f5}
+.light-theme .avatar-card-btns .accept-friend:focus,.light-theme .avatar-card-btns .accept-friend:hover{background-color:#393b3d;border-color:#393b3d;color:#f2f4f5}
+.light-theme .avatar-card-btns .accept-friend:focus{outline:none}
+.light-theme .avatar-card-btns .accept-friend.active,.light-theme .avatar-card-btns .accept-friend:active{background-color:#393b3d;color:#f2f4f5}
+.light-theme .avatar-card-btns .accept-friend:visited{color:#f2f4f5}
+.light-theme .avatar-card-btns .accept-friend.disabled,.light-theme .avatar-card-btns .accept-friend.disabled.active,.light-theme .avatar-card-btns .accept-friend.disabled:active,.light-theme .avatar-card-btns .accept-friend.disabled:focus,.light-theme .avatar-card-btns .accept-friend.disabled:hover,.light-theme .avatar-card-btns .accept-friend[disabled],.light-theme .avatar-card-btns .accept-friend[disabled].active,.light-theme .avatar-card-btns .accept-friend[disabled]:active,.light-theme .avatar-card-btns .accept-friend[disabled]:focus,.light-theme .avatar-card-btns .accept-friend[disabled]:hover{background-color:#393b3d;border-color:#393b3d;color:#f2f4f5;opacity:.5}
+.dark-theme .avatar-card-btns .accept-friend{background-color:#fff;border-color:#fff;color:#232527;border-radius:8px}
+.dark-theme .avatar-card-btns .accept-friend:link{color:#232527}
+.dark-theme .avatar-card-btns .accept-friend:focus,.dark-theme .avatar-card-btns .accept-friend:hover{background-color:#fff;border-color:#fff;color:#232527}
+.dark-theme .avatar-card-btns .accept-friend:focus{outline:none}
+.dark-theme .avatar-card-btns .accept-friend.active,.dark-theme .avatar-card-btns .accept-friend:active{background-color:#fff;color:#232527}
+.dark-theme .avatar-card-btns .accept-friend:visited{color:#232527}
+.dark-theme .avatar-card-btns .accept-friend.disabled,.dark-theme .avatar-card-btns .accept-friend.disabled.active,.dark-theme .avatar-card-btns .accept-friend.disabled:active,.dark-theme .avatar-card-btns .accept-friend.disabled:focus,.dark-theme .avatar-card-btns .accept-friend.disabled:hover,.dark-theme .avatar-card-btns .accept-friend[disabled],.dark-theme .avatar-card-btns .accept-friend[disabled].active,.dark-theme .avatar-card-btns .accept-friend[disabled]:active,.dark-theme .avatar-card-btns .accept-friend[disabled]:focus,.dark-theme .avatar-card-btns .accept-friend[disabled]:hover{background-color:#fff;border-color:#fff;color:#232527;opacity:.5}
+.light-theme .touch .avatar-card-btns .accept-friend.active,.light-theme .touch .avatar-card-btns .accept-friend:active,.light-theme .touch .avatar-card-btns .accept-friend:focus,.light-theme .touch .avatar-card-btns .accept-friend:hover,.light-theme .touch .avatar-card-btns .accept-friend:visited{color:#f2f4f5;background-color:#393b3d;border-color:#393b3d}
+.dark-theme .touch .avatar-card-btns .accept-friend.active,.dark-theme .touch .avatar-card-btns .accept-friend:active,.dark-theme .touch .avatar-card-btns .accept-friend:focus,.dark-theme .touch .avatar-card-btns .accept-friend:hover,.dark-theme .touch .avatar-card-btns .accept-friend:visited{color:#232527;background-color:#fff;border-color:#fff}
+
+#friends-container .avatar-card-container{position:relative}
+#friends-container .avatar-card-menu{cursor:pointer}
+#friends-container .avatar-card-menu .dropdown-menu{display:block;right:0;left:auto;top:22px;min-width:120px}
